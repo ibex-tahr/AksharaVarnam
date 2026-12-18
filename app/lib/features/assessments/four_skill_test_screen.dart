@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../core/data/curriculum_models.dart';
 import '../../core/data/curriculum_repository.dart';
+import '../../core/roles/role_models.dart';
 import '../../core/telugu/akshara_utils.dart';
 import '../../core/theme/app_theme.dart';
 
@@ -94,11 +95,18 @@ class _FourSkillTestScreenState extends ConsumerState<FourSkillTestScreen> {
         l >= _pack.minSkill &&
         m >= _pack.minSkill;
 
-    if (passed) {
-      ref.read(progressProvider.notifier).markNodeMastered(_pack.nodeId, bonusXp: 80);
-    } else {
-      ref.read(progressProvider.notifier).addXp(20);
-    }
+    ref.read(progressProvider.notifier).recordFourSkillResult(
+          FourSkillRecord(
+            nodeId: _pack.nodeId,
+            pronunciation: p,
+            reading: r,
+            listening: l,
+            matching: m,
+            overall: overall,
+            passed: passed,
+            completedAt: DateTime.now().toUtc(),
+          ),
+        );
     setState(() => _stage = 4);
   }
 

@@ -1,12 +1,12 @@
 {
-    "name": "AksharaVarnam",
+    "name": "AksharaVarnam (అక్షరవర్ణం)",
     "short_name": "AksharaVarnam",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
-    "orientation": "portrait-primary",
+    "background_color": "#FAF7F2",
+    "theme_color": "#C84B31",
+    "description": "Adaptive Grade 1–10 Telugu Self-Learning App with Learning Graph, Crosswords, Games, Handwriting, 4-Skill Tests & Multi-Role Publishing.",
+    "orientation": "any",
     "prefer_related_applications": false,
     "icons": [
         {

@@ -434,6 +434,204 @@ class AssessmentPack {
       );
 }
 
+class SentenceTrainItem {
+  const SentenceTrainItem({
+    required this.id,
+    required this.grade,
+    required this.nodeId,
+    required this.english,
+    required this.tokensCorrect,
+    required this.vibhaktiNote,
+    required this.spoken,
+    required this.formal,
+  });
+
+  final String id;
+  final int grade;
+  final String nodeId;
+  final String english;
+  final List<String> tokensCorrect;
+  final String vibhaktiNote;
+  final String spoken;
+  final String formal;
+
+  factory SentenceTrainItem.fromJson(Map<String, dynamic> j) =>
+      SentenceTrainItem(
+        id: j['id'] as String,
+        grade: j['grade'] as int,
+        nodeId: j['node_id'] as String,
+        english: j['english'] as String,
+        tokensCorrect: List<String>.from(j['tokens_correct'] as List),
+        vibhaktiNote: j['vibhakti_note'] as String,
+        spoken: j['spoken'] as String,
+        formal: j['formal'] as String,
+      );
+}
+
+class SandhiNinjaItem {
+  const SandhiNinjaItem({
+    required this.id,
+    required this.grade,
+    required this.nodeId,
+    required this.compound,
+    required this.part1,
+    required this.part2,
+    required this.ruleTe,
+    required this.ruleEn,
+    required this.distractorRules,
+  });
+
+  final String id;
+  final int grade;
+  final String nodeId;
+  final String compound;
+  final String part1;
+  final String part2;
+  final String ruleTe;
+  final String ruleEn;
+  final List<String> distractorRules;
+
+  factory SandhiNinjaItem.fromJson(Map<String, dynamic> j) => SandhiNinjaItem(
+        id: j['id'] as String,
+        grade: j['grade'] as int,
+        nodeId: j['node_id'] as String,
+        compound: j['compound'] as String,
+        part1: j['part1'] as String,
+        part2: j['part2'] as String,
+        ruleTe: j['rule_te'] as String,
+        ruleEn: j['rule_en'] as String,
+        distractorRules: List<String>.from(j['distractor_rules'] as List),
+      );
+}
+
+class VerbFormRow {
+  const VerbFormRow({
+    required this.pronoun,
+    required this.past,
+    required this.present,
+    required this.future,
+    required this.formalPresent,
+  });
+
+  final String pronoun;
+  final String past;
+  final String present;
+  final String future;
+  final String formalPresent;
+
+  factory VerbFormRow.fromJson(Map<String, dynamic> j) => VerbFormRow(
+        pronoun: j['pronoun'] as String,
+        past: j['past'] as String,
+        present: j['present'] as String,
+        future: j['future'] as String,
+        formalPresent: j['formal_present'] as String,
+      );
+}
+
+class VerbConjugationGroup {
+  const VerbConjugationGroup({
+    required this.verbRoot,
+    required this.meaning,
+    required this.translit,
+    required this.forms,
+  });
+
+  final String verbRoot;
+  final String meaning;
+  final String translit;
+  final List<VerbFormRow> forms;
+
+  factory VerbConjugationGroup.fromJson(Map<String, dynamic> j) =>
+      VerbConjugationGroup(
+        verbRoot: j['verb_root'] as String,
+        meaning: j['meaning'] as String,
+        translit: j['translit'] as String,
+        forms: (j['forms'] as List)
+            .map((e) => VerbFormRow.fromJson(e as Map<String, dynamic>))
+            .toList(),
+      );
+}
+
+class ChandassuAlankaramItem {
+  const ChandassuAlankaramItem({
+    required this.id,
+    required this.type,
+    required this.grade,
+    required this.nodeId,
+    required this.sampleTe,
+    required this.explanation,
+    this.syllables = const [],
+    this.marks = const [],
+    this.ganaName = '',
+    this.answer = '',
+    this.options = const [],
+  });
+
+  final String id;
+  final String type; // 'chandassu' | 'alankaram'
+  final int grade;
+  final String nodeId;
+  final String sampleTe;
+  final String explanation;
+  final List<String> syllables;
+  final List<String> marks;
+  final String ganaName;
+  final String answer;
+  final List<String> options;
+
+  factory ChandassuAlankaramItem.fromJson(Map<String, dynamic> j) =>
+      ChandassuAlankaramItem(
+        id: j['id'] as String,
+        type: j['type'] as String,
+        grade: j['grade'] as int,
+        nodeId: j['node_id'] as String,
+        sampleTe: j['sample_te'] as String,
+        explanation: j['explanation'] as String,
+        syllables: j['syllables'] == null
+            ? const []
+            : List<String>.from(j['syllables'] as List),
+        marks: j['marks'] == null
+            ? const []
+            : List<String>.from(j['marks'] as List),
+        ganaName: (j['gana_name'] as String?) ?? '',
+        answer: (j['answer'] as String?) ?? '',
+        options: j['options'] == null
+            ? const []
+            : List<String>.from(j['options'] as List),
+      );
+}
+
+class GrammarLabsData {
+  const GrammarLabsData({
+    required this.sentenceTrain,
+    required this.sandhiNinja,
+    required this.verbConjugations,
+    required this.chandassuAndAlankaram,
+  });
+
+  final List<SentenceTrainItem> sentenceTrain;
+  final List<SandhiNinjaItem> sandhiNinja;
+  final List<VerbConjugationGroup> verbConjugations;
+  final List<ChandassuAlankaramItem> chandassuAndAlankaram;
+
+  factory GrammarLabsData.fromJson(Map<String, dynamic> j) => GrammarLabsData(
+        sentenceTrain: (j['sentence_train'] as List)
+            .map((e) => SentenceTrainItem.fromJson(e as Map<String, dynamic>))
+            .toList(),
+        sandhiNinja: (j['sandhi_ninja'] as List)
+            .map((e) => SandhiNinjaItem.fromJson(e as Map<String, dynamic>))
+            .toList(),
+        verbConjugations: (j['verb_conjugations'] as List)
+            .map(
+                (e) => VerbConjugationGroup.fromJson(e as Map<String, dynamic>))
+            .toList(),
+        chandassuAndAlankaram: (j['chandassu_and_alankaram'] as List)
+            .map((e) =>
+                ChandassuAlankaramItem.fromJson(e as Map<String, dynamic>))
+            .toList(),
+      );
+}
+
 class CurriculumBundle {
   const CurriculumBundle({
     required this.graphNodes,
@@ -441,6 +639,7 @@ class CurriculumBundle {
     required this.crosswords,
     required this.pictureWords,
     required this.assessments,
+    required this.grammarLabs,
   });
 
   final List<LearningGraphNode> graphNodes;
@@ -448,4 +647,5 @@ class CurriculumBundle {
   final List<CrosswordPuzzle> crosswords;
   final List<PictureWordCard> pictureWords;
   final List<AssessmentPack> assessments;
+  final GrammarLabsData grammarLabs;
 }

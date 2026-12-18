@@ -27,9 +27,33 @@ class _CrosswordGameScreenState extends ConsumerState<CrosswordGameScreen> {
   bool _checked = false;
   bool _completedAwarded = false;
 
+  @override
+  void initState() {
+    super.initState();
+    final resume = ref.read(progressProvider).resume;
+    if (resume.crosswordPuzzleIdx >= 0 &&
+        resume.crosswordPuzzleIdx < widget.puzzles.length) {
+      _selectedPuzzleIdx = resume.crosswordPuzzleIdx;
+      _userGrid.addAll(resume.crosswordCells);
+    }
+  }
+
   CrosswordPuzzle get _puzzle => widget.puzzles[_selectedPuzzleIdx];
 
   String _cellKey(int r, int c) => '$r,$c';
+
+  void _saveResume() {
+    ref.read(progressProvider.notifier).updateResume(
+          (r) => r.copyWith(
+            tabIndex: 2,
+            subIndex: 0,
+            activityLabel: 'Crossword L${_puzzle.level} · ${_puzzle.titleTe}',
+            lastNodeId: _puzzle.nodeId,
+            crosswordPuzzleIdx: _selectedPuzzleIdx,
+            crosswordCells: Map<String, String>.from(_userGrid),
+          ),
+        );
+  }
 
   void _selectPuzzle(int idx) {
     setState(() {
@@ -39,6 +63,7 @@ class _CrosswordGameScreenState extends ConsumerState<CrosswordGameScreen> {
       _checked = false;
       _completedAwarded = false;
     });
+    _saveResume();
   }
 
   void _placeTile(String akshara) {
@@ -63,6 +88,7 @@ class _CrosswordGameScreenState extends ConsumerState<CrosswordGameScreen> {
       // Advance cursor to next empty cell
       _selectedCell = _findNextEmptyCell(r, c) ?? _selectedCell;
     });
+    _saveResume();
   }
 
   (int, int)? _findNextEmptyCell(int startR, int startC) {

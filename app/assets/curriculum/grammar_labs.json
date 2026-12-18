@@ -1,0 +1,417 @@
+{
+  "sentence_train": [
+    {
+      "id": "st_1",
+      "grade": 3,
+      "node_id": "LG-13",
+      "english": "This is my book.",
+      "tokens_correct": [
+        "ఇది",
+        "నా",
+        "పుస్తకం"
+      ],
+      "vibhakti_note": "Equational SOV sentence (no copula 'is' needed in Telugu).",
+      "spoken": "ఇది నా పుస్తకం",
+      "formal": "ఇది నా పుస్తకము"
+    },
+    {
+      "id": "st_2",
+      "grade": 3,
+      "node_id": "LG-13",
+      "english": "We (including you) are going to school.",
+      "tokens_correct": [
+        "మనం",
+        "పాఠశాలకు",
+        "వెళ్తున్నాం"
+      ],
+      "vibhakti_note": "మనం = inclusive 'we'; -కు = Dative/Directional case ('to').",
+      "spoken": "మనం స్కూల్‌కి వెళ్తున్నాం",
+      "formal": "మనము పాఠశాలకు వెళ్ళుచున్నాము"
+    },
+    {
+      "id": "st_3",
+      "grade": 5,
+      "node_id": "LG-17",
+      "english": "I like Telugu very much.",
+      "tokens_correct": [
+        "నాకు",
+        "తెలుగు",
+        "చాలా",
+        "ఇష్టం"
+      ],
+      "vibhakti_note": "Dative-subject construction: నా + కు (to me) + ఇష్టం (liking).",
+      "spoken": "నాకు తెలుగు చాలా ఇష్టం",
+      "formal": "నాకు తెలుగు భాష మిక్కిలి ఇష్టము"
+    },
+    {
+      "id": "st_4",
+      "grade": 5,
+      "node_id": "LG-17",
+      "english": "She wrote a letter with a pen.",
+      "tokens_correct": [
+        "ఆమె",
+        "కలంతో",
+        "లేఖను",
+        "రాసింది"
+      ],
+      "vibhakti_note": "-తో = తృతీయా విభక్తి (Instrumental 'with'); -ను = ద్వితీయా విభక్తి (Accusative).",
+      "spoken": "ఆమె పెన్నుతో ఉత్తరం రాసింది",
+      "formal": "ఆమె కలముతో లేఖను వ్రాసినది"
+    },
+    {
+      "id": "st_5",
+      "grade": 6,
+      "node_id": "LG-20",
+      "english": "Having eaten food, Ramu watched a movie.",
+      "tokens_correct": [
+        "రాము",
+        "అన్నం",
+        "తిని",
+        "సినిమా",
+        "చూశాడు"
+      ],
+      "vibhakti_note": "సంక్లిష్ట వాక్యం (Complex sentence) using past participle తిని (అసమాపక క్రియ).",
+      "spoken": "రాము అన్నం తిని సినిమా చూశాడు",
+      "formal": "రాముడు అన్నము తిని చిత్రము చూచెను"
+    }
+  ],
+  "sandhi_ninja": [
+    {
+      "id": "sn_1",
+      "grade": 6,
+      "node_id": "LG-18",
+      "compound": "మేనత్త",
+      "part1": "మేన",
+      "part2": "అత్త",
+      "rule_te": "అత్వ సంధి",
+      "rule_en": "Atva Sandhi (short అ elides before vowel)",
+      "distractor_rules": [
+        "ఉత్వ సంధి",
+        "ఇత్వ సంధి",
+        "గుణ సంధి"
+      ]
+    },
+    {
+      "id": "sn_2",
+      "grade": 6,
+      "node_id": "LG-18",
+      "compound": "మొదలయ్యాయి",
+      "part1": "మొదలు",
+      "part2": "అయ్యాయి",
+      "rule_te": "ఉత్వ సంధి",
+      "rule_en": "Utva Sandhi (short ఉ elides before vowel)",
+      "distractor_rules": [
+        "అత్వ సంధి",
+        "సవర్ణదీర్ఘ సంధి",
+        "ఇత్వ సంధి"
+      ]
+    },
+    {
+      "id": "sn_3",
+      "grade": 6,
+      "node_id": "LG-18",
+      "compound": "ఏమంటివి",
+      "part1": "ఏమి",
+      "part2": "అంటివి",
+      "rule_te": "ఇత్వ సంధి",
+      "rule_en": "Itva Sandhi (short ఇ of ఏమ్యాదులు elides)",
+      "distractor_rules": [
+        "ఉత్వ సంధి",
+        "గుణ సంధి",
+        "అత్వ సంధి"
+      ]
+    },
+    {
+      "id": "sn_4",
+      "grade": 6,
+      "node_id": "LG-19",
+      "compound": "పరమాత్మ",
+      "part1": "పరమ",
+      "part2": "ఆత్మ",
+      "rule_te": "సవర్ణదీర్ఘ సంధి",
+      "rule_en": "Savarnadirgha Sandhi (అ + ఆ → ఆ)",
+      "distractor_rules": [
+        "గుణ సంధి",
+        "ఉత్వ సంధి",
+        "యణాదేశ సంధి"
+      ]
+    },
+    {
+      "id": "sn_5",
+      "grade": 6,
+      "node_id": "LG-19",
+      "compound": "రాజేంద్రుడు",
+      "part1": "రాజ",
+      "part2": "ఇంద్రుడు",
+      "rule_te": "గుణ సంధి",
+      "rule_en": "Guna Sandhi (అ + ఇ → ఏ)",
+      "distractor_rules": [
+        "సవర్ణదీర్ఘ సంధి",
+        "అత్వ సంధి",
+        "వృద్ధి సంధి"
+      ]
+    },
+    {
+      "id": "sn_6",
+      "grade": 6,
+      "node_id": "LG-19",
+      "compound": "మహర్షి",
+      "part1": "మహా",
+      "part2": "ఋషి",
+      "rule_te": "గుణ సంధి",
+      "rule_en": "Guna Sandhi (ఆ + ఋ → అర్)",
+      "distractor_rules": [
+        "సవర్ణదీర్ఘ సంధి",
+        "ఇత్వ సంధి",
+        "యణాదేశ సంధి"
+      ]
+    },
+    {
+      "id": "sn_7",
+      "grade": 7,
+      "node_id": "LG-21",
+      "compound": "అత్యంత",
+      "part1": "అతి",
+      "part2": "అంత",
+      "rule_te": "యణాదేశ సంధి",
+      "rule_en": "Yanadesa Sandhi (ఇ + అ → య)",
+      "distractor_rules": [
+        "ఇత్వ సంధి",
+        "గుణ సంధి",
+        "సవర్ణదీర్ఘ సంధి"
+      ]
+    }
+  ],
+  "verb_conjugations": [
+    {
+      "verb_root": "చదువు",
+      "meaning": "to read / study",
+      "translit": "caduvu",
+      "forms": [
+        {
+          "pronoun": "నేను (I)",
+          "past": "చదివాను",
+          "present": "చదువుతున్నాను",
+          "future": "చదువుతాను",
+          "formal_present": "చదువుచున్నాను"
+        },
+        {
+          "pronoun": "నువ్వు (You - informal)",
+          "past": "చదివావు",
+          "present": "చదువుతున్నావు",
+          "future": "చదువుతావు",
+          "formal_present": "చదువుచున్నావు"
+        },
+        {
+          "pronoun": "మీరు (You - polite/pl.)",
+          "past": "చదివారు",
+          "present": "చదువుతున్నారు",
+          "future": "చదువుతారు",
+          "formal_present": "చదువుచున్నారు"
+        },
+        {
+          "pronoun": "అతడు (He)",
+          "past": "చదివాడు",
+          "present": "చదువుతున్నాడు",
+          "future": "చదువుతాడు",
+          "formal_present": "చదువుచున్నాడు"
+        },
+        {
+          "pronoun": "ఆమె / అది (She / It)",
+          "past": "చదివింది",
+          "present": "చదువుతోంది",
+          "future": "చదువుతుంది",
+          "formal_present": "చదువుచున్నది"
+        },
+        {
+          "pronoun": "మనం / మేము (We)",
+          "past": "చదివాము",
+          "present": "చదువుతున్నాము",
+          "future": "చదువుతాము",
+          "formal_present": "చదువుచున్నాము"
+        }
+      ]
+    },
+    {
+      "verb_root": "వెళ్ళు",
+      "meaning": "to go",
+      "translit": "veḷḷu",
+      "forms": [
+        {
+          "pronoun": "నేను (I)",
+          "past": "వెళ్ళాను",
+          "present": "వెళ్తున్నాను",
+          "future": "వెళ్తాను",
+          "formal_present": "వెళ్ళుచున్నాను"
+        },
+        {
+          "pronoun": "నువ్వు (You - informal)",
+          "past": "వెళ్ళావు",
+          "present": "వెళ్తున్నావు",
+          "future": "వెళ్తావు",
+          "formal_present": "వెళ్ళుచున్నావు"
+        },
+        {
+          "pronoun": "మీరు (You - polite/pl.)",
+          "past": "వెళ్ళారు",
+          "present": "వెళ్తున్నారు",
+          "future": "వెళ్తారు",
+          "formal_present": "వెళ్ళుచున్నారు"
+        },
+        {
+          "pronoun": "అతడు (He)",
+          "past": "వెళ్ళాడు",
+          "present": "వెళ్తున్నాడు",
+          "future": "వెళ్తాడు",
+          "formal_present": "వెళ్ళుచున్నాడు"
+        },
+        {
+          "pronoun": "ఆమె / అది (She / It)",
+          "past": "వెళ్ళింది",
+          "present": "వెళ్తోంది",
+          "future": "వెళ్తుంది",
+          "formal_present": "వెళ్ళుచున్నది"
+        },
+        {
+          "pronoun": "మనం / మేము (We)",
+          "past": "వెళ్ళాము",
+          "present": "వెళ్తున్నాము",
+          "future": "వెళ్తాము",
+          "formal_present": "వెళ్ళుచున్నాము"
+        }
+      ]
+    },
+    {
+      "verb_root": "తిను",
+      "meaning": "to eat",
+      "translit": "tinu",
+      "forms": [
+        {
+          "pronoun": "నేను (I)",
+          "past": "తిన్నాను",
+          "present": "తింటున్నాను",
+          "future": "తింటాను",
+          "formal_present": "తినుచున్నాను"
+        },
+        {
+          "pronoun": "మీరు (You - polite)",
+          "past": "తిన్నారు",
+          "present": "తింటున్నారు",
+          "future": "తింటారు",
+          "formal_present": "తినుచున్నారు"
+        },
+        {
+          "pronoun": "అతడు (He)",
+          "past": "తిన్నాడు",
+          "present": "తింటున్నాడు",
+          "future": "తింటాడు",
+          "formal_present": "తినుచున్నాడు"
+        },
+        {
+          "pronoun": "ఆమె / అది (She / It)",
+          "past": "తిన్నది",
+          "present": "తింటోంది",
+          "future": "తింటుంది",
+          "formal_present": "తినుచున్నది"
+        }
+      ]
+    }
+  ],
+  "chandassu_and_alankaram": [
+    {
+      "id": "ch_1",
+      "type": "chandassu",
+      "grade": 9,
+      "node_id": "LG-26",
+      "sample_te": "తెలుగు",
+      "syllables": [
+        "తె",
+        "లు",
+        "గు"
+      ],
+      "marks": [
+        "I",
+        "I",
+        "I"
+      ],
+      "gana_name": "న-గణం (III — మూడు లఘువులు)",
+      "explanation": "All three syllables have short vowels without following conjuncts/sunna → లఘువు (I)."
+    },
+    {
+      "id": "ch_2",
+      "type": "chandassu",
+      "grade": 9,
+      "node_id": "LG-26",
+      "sample_te": "రామయ్య",
+      "syllables": [
+        "రా",
+        "మ",
+        "య్య"
+      ],
+      "marks": [
+        "U",
+        "U",
+        "I"
+      ],
+      "gana_name": "త-గణం (UUI)",
+      "explanation": "రా is long (U); మ precedes conjunct య్య so it becomes గురువు (U); య్య is short (I)."
+    },
+    {
+      "id": "ch_3",
+      "type": "chandassu",
+      "grade": 10,
+      "node_id": "LG-27",
+      "sample_te": "ఉత్పలమాల (20 అక్షరాలు)",
+      "syllables": [
+        "భ",
+        "ర",
+        "న",
+        "భ",
+        "భ",
+        "ర",
+        "వ"
+      ],
+      "marks": [
+        "UII",
+        "UIU",
+        "III",
+        "UII",
+        "UII",
+        "UIU",
+        "IU"
+      ],
+      "gana_name": "ఉత్పలమాల వృత్తం (యతి: 10వ అక్షరం)",
+      "explanation": "Classic 20-syllable Telugu Vritta meter with fixed gana sequence భ-ర-న-భ-భ-ర-వ."
+    },
+    {
+      "id": "al_1",
+      "type": "alankaram",
+      "grade": 10,
+      "node_id": "LG-28",
+      "sample_te": "ఆమె ముఖము చంద్రుని వలె అందముగా ఉన్నది.",
+      "answer": "ఉపమాలంకారం (Simile)",
+      "options": [
+        "ఉపమాలంకారం (Simile)",
+        "రూపకాలంకారం (Metaphor)",
+        "అతిశయోక్తి (Hyperbole)",
+        "అనుప్రాస (Alliteration)"
+      ],
+      "explanation": "'వలె' (like) directly compares the face (ఉపమేయం) to the moon (ఉపమానం)."
+    },
+    {
+      "id": "al_2",
+      "type": "alankaram",
+      "grade": 10,
+      "node_id": "LG-28",
+      "sample_te": "మా పొలంలో బంగారం పండింది.",
+      "answer": "అతిశయోక్తి అలంకారం (Hyperbole)",
+      "options": [
+        "ఉపమాలంకారం (Simile)",
+        "అతిశయోక్తి అలంకారం (Hyperbole)",
+        "రూపకాలంకారం (Metaphor)",
+        "యమకం"
+      ],
+      "explanation": "Exaggerating a rich harvest as 'growing gold' is అతిశయోక్తి (Hyperbole)."
+    }
+  ]
+}

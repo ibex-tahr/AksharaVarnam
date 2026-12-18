@@ -1,8 +1,10 @@
-import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'core/data/curriculum_repository.dart';
+import 'core/roles/role_models.dart';
 import 'core/theme/app_theme.dart';
+import 'features/ai_copilot/ai_copilot_screen.dart';
 import 'features/assessments/four_skill_test_screen.dart';
 import 'features/games/games_hub_screen.dart';
 import 'features/learning_graph/learning_graph_screen.dart';
@@ -36,6 +38,22 @@ class AksharaHomeShell extends ConsumerStatefulWidget {
 class _AksharaHomeShellState extends ConsumerState<AksharaHomeShell> {
   int _tabIndex = 0;
 
+  void _selectTab(int idx) {
+    setState(() => _tabIndex = idx);
+    ref.read(progressProvider.notifier).updateResume(
+          (r) => r.copyWith(
+            tabIndex: idx,
+            activityLabel: switch (idx) {
+              0 => 'Learning Graph (Grades 1–10)',
+              1 => 'Script Lab & 4-Line Handwriting',
+              2 => 'Games, Crosswords & Grammar Labs',
+              3 => '4-Skill Mastery Tests',
+              _ => 'Roles & AI Co-Pilot',
+            },
+          ),
+        );
+  }
+
   @override
   Widget build(BuildContext context) {
     final bundleAsync = ref.watch(curriculumProvider);
@@ -54,31 +72,46 @@ class _AksharaHomeShellState extends ConsumerState<AksharaHomeShell> {
               ),
             ),
             SizedBox(width: 8),
-            Text(
-              'AksharaVarnam',
-              style: TextStyle(fontWeight: FontWeight.w700, fontSize: 17),
+            Flexible(
+              child: Text(
+                'AksharaVarnam',
+                overflow: TextOverflow.ellipsis,
+                style: TextStyle(fontWeight: FontWeight.w700, fontSize: 17),
+              ),
             ),
           ],
         ),
         actions: [
           Tooltip(
+            message: 'Active Role (tap Roles tab to switch)',
+            child: ActionChip(
+              label: Text(
+                progress.activeRole.labelEn,
+                style: const TextStyle(fontSize: 12),
+              ),
+              visualDensity: VisualDensity.compact,
+              onPressed: () => _selectTab(4),
+            ),
+          ),
+          const SizedBox(width: 4),
+          Tooltip(
             message: 'Toggle English Transliteration',
-            child: TextButton.icon(
+            child: IconButton(
               onPressed: () =>
                   ref.read(progressProvider.notifier).toggleTransliteration(),
               icon: Icon(
                 progress.showTransliteration
                     ? Icons.translate
                     : Icons.translate_outlined,
-                size: 18,
+                size: 20,
               ),
-              label: Text(progress.showTransliteration ? 'ABC On' : 'ABC Off'),
             ),
           ),
           Padding(
-            padding: const EdgeInsets.only(right: 12),
+            padding: const EdgeInsets.only(right: 10),
             child: Chip(
-              avatar: const Icon(Icons.bolt, size: 16, color: AppTheme.turmeric),
+              avatar:
+                  const Icon(Icons.bolt, size: 16, color: AppTheme.turmeric),
               label: Text('${progress.xp} XP'),
               visualDensity: VisualDensity.compact,
             ),
@@ -98,27 +131,28 @@ class _AksharaHomeShellState extends ConsumerState<AksharaHomeShell> {
           children: [
             LearningGraphScreen(
               bundle: bundle,
-              onJumpToTab: (idx) => setState(() => _tabIndex = idx),
+              onJumpToTab: _selectTab,
             ),
             ScriptLabScreen(bundle: bundle),
             GamesHubScreen(bundle: bundle),
             FourSkillTestScreen(assessments: bundle.assessments),
+            AiAndRolesHubScreen(bundle: bundle),
           ],
         ),
       ),
       bottomNavigationBar: NavigationBar(
         selectedIndex: _tabIndex,
-        onDestinationSelected: (idx) => setState(() => _tabIndex = idx),
+        onDestinationSelected: _selectTab,
         destinations: const [
           NavigationDestination(
             icon: Icon(Icons.account_tree_outlined),
             selectedIcon: Icon(Icons.account_tree),
-            label: 'Graph (G1–10)',
+            label: 'Graph',
           ),
           NavigationDestination(
             icon: Icon(Icons.draw_outlined),
             selectedIcon: Icon(Icons.draw),
-            label: 'Script & Write',
+            label: 'Script',
           ),
           NavigationDestination(
             icon: Icon(Icons.extension_outlined),
@@ -128,7 +162,12 @@ class _AksharaHomeShellState extends ConsumerState<AksharaHomeShell> {
           NavigationDestination(
             icon: Icon(Icons.fact_check_outlined),
             selectedIcon: Icon(Icons.fact_check),
-            label: '4-Skill Tests',
+            label: 'Tests',
+          ),
+          NavigationDestination(
+            icon: Icon(Icons.auto_awesome_outlined),
+            selectedIcon: Icon(Icons.auto_awesome),
+            label: 'AI & Roles',
           ),
         ],
       ),

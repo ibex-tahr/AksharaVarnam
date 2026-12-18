@@ -15,6 +15,7 @@ from pathlib import Path
 from typing import Dict, List
 
 from crossword_generator import CrosswordEntry, generate_crossword
+from grammar_seed import build_grammar_labs
 from telugu_akshara import GUNINTAM_SIGNS, build_gunintam_row, tokenize_aksharas
 
 OUTPUT_DIR = Path(__file__).resolve().parent.parent / "app" / "assets" / "curriculum"
@@ -741,6 +742,7 @@ def main() -> None:
         "crosswords.json": build_crosswords(),
         "picture_words.json": build_picture_words(),
         "assessments.json": build_assessments(),
+        "grammar_labs.json": build_grammar_labs(),
     }
 
     for filename, payload in datasets.items():

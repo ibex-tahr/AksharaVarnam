@@ -110,7 +110,56 @@ class LearningGraphScreen extends ConsumerWidget {
             ),
           ),
         ),
-        const SizedBox(height: 16),
+        const SizedBox(height: 12),
+
+        // Continue Where You Left Off Card
+        Card(
+          color: AppTheme.turmeric.withValues(alpha: 0.14),
+          child: ListTile(
+            leading: const CircleAvatar(
+              backgroundColor: AppTheme.terracotta,
+              foregroundColor: Colors.white,
+              child: Icon(Icons.play_arrow),
+            ),
+            title: const Text(
+              'Continue Where You Left Off',
+              style: TextStyle(fontWeight: FontWeight.bold),
+            ),
+            subtitle: Text(
+              '${progress.resume.activityLabel} • 🔥 ${progress.streakDays}-day streak',
+            ),
+            trailing: FilledButton(
+              onPressed: () {
+                final targetTab = progress.resume.tabIndex == 0
+                    ? 1
+                    : progress.resume.tabIndex;
+                onJumpToTab(targetTab);
+              },
+              child: const Text('Resume'),
+            ),
+          ),
+        ),
+        if (progress.assignments.any((a) => !a.completed)) ...[
+          const SizedBox(height: 8),
+          Card(
+            child: ListTile(
+              leading: const Icon(Icons.assignment_outlined,
+                  color: AppTheme.deepIndigo),
+              title: Text(
+                'Assigned: ${progress.assignments.firstWhere((a) => !a.completed).title}',
+                style: const TextStyle(fontWeight: FontWeight.w600),
+              ),
+              subtitle: Text(
+                'By ${progress.assignments.firstWhere((a) => !a.completed).assignedBy} · Node ${progress.assignments.firstWhere((a) => !a.completed).nodeId}',
+              ),
+              trailing: TextButton(
+                onPressed: () => onJumpToTab(2),
+                child: const Text('Start'),
+              ),
+            ),
+          ),
+        ],
+        const SizedBox(height: 12),
 
         for (final entry in tiers.entries) ...[
           Padding(

@@ -113,6 +113,7 @@ def test_build_outputs_valid_json() -> None:
         "crosswords.json",
         "picture_words.json",
         "assessments.json",
+        "grammar_labs.json",
     ):
         data = json.loads((OUTPUT_DIR / fname).read_text(encoding="utf-8"))
         assert data
