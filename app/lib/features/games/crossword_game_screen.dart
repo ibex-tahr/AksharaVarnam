@@ -22,7 +22,9 @@ class CrosswordGameScreen extends ConsumerStatefulWidget {
 
 class _CrosswordGameScreenState extends ConsumerState<CrosswordGameScreen> {
   int _selectedPuzzleIdx = 0;
+  int _selectedLevelFilter = 1;
   final Map<String, String> _userGrid = {};
+  final Set<String> _revealedHints = {};
   (int, int)? _selectedCell;
   bool _checked = false;
   bool _completedAwarded = false;
@@ -34,13 +36,26 @@ class _CrosswordGameScreenState extends ConsumerState<CrosswordGameScreen> {
     if (resume.crosswordPuzzleIdx >= 0 &&
         resume.crosswordPuzzleIdx < widget.puzzles.length) {
       _selectedPuzzleIdx = resume.crosswordPuzzleIdx;
+      _selectedLevelFilter = widget.puzzles[_selectedPuzzleIdx].level;
       _userGrid.addAll(resume.crosswordCells);
+    } else if (widget.puzzles.isNotEmpty) {
+      _selectedLevelFilter = widget.puzzles.first.level;
     }
   }
 
   CrosswordPuzzle get _puzzle => widget.puzzles[_selectedPuzzleIdx];
 
   String _cellKey(int r, int c) => '$r,$c';
+
+  String _clueKey(CrosswordClue cl) => '${cl.direction}_${cl.number}';
+
+  List<int> _indicesForLevel(int level) {
+    final indices = <int>[];
+    for (var i = 0; i < widget.puzzles.length; i++) {
+      if (widget.puzzles[i].level == level) indices.add(i);
+    }
+    return indices;
+  }
 
   void _saveResume() {
     ref.read(progressProvider.notifier).updateResume(
@@ -58,12 +73,24 @@ class _CrosswordGameScreenState extends ConsumerState<CrosswordGameScreen> {
   void _selectPuzzle(int idx) {
     setState(() {
       _selectedPuzzleIdx = idx;
+      _selectedLevelFilter = widget.puzzles[idx].level;
       _userGrid.clear();
+      _revealedHints.clear();
       _selectedCell = null;
       _checked = false;
       _completedAwarded = false;
     });
     _saveResume();
+  }
+
+  void _selectLevelFilter(int level) {
+    final indices = _indicesForLevel(level);
+    if (indices.isEmpty) return;
+    if (widget.puzzles[_selectedPuzzleIdx].level == level) {
+      setState(() => _selectedLevelFilter = level);
+    } else {
+      _selectPuzzle(indices.first);
+    }
   }
 
   void _placeTile(String akshara) {
@@ -166,27 +193,76 @@ class _CrosswordGameScreenState extends ConsumerState<CrosswordGameScreen> {
   Widget build(BuildContext context) {
     final speech = ref.read(speechServiceProvider);
     final clueNums = _clueNumbers();
+    final levels = widget.puzzles.map((p) => p.level).toSet().toList()..sort();
+    final levelIndices = _indicesForLevel(_selectedLevelFilter);
+    final posInLevel = levelIndices.indexOf(_selectedPuzzleIdx);
 
     return ListView(
       padding: const EdgeInsets.all(16),
       children: [
-        // Level Selector Chips (Levels 1–5)
+        // Level Filter Tabs (Beginner L1 with many sets, plus L2–L5)
         SingleChildScrollView(
           scrollDirection: Axis.horizontal,
           child: Row(
-            children: List.generate(widget.puzzles.length, (i) {
-              final p = widget.puzzles[i];
+            children: levels.map((lvl) {
+              final count = _indicesForLevel(lvl).length;
+              final label = lvl == 1
+                  ? 'Beginner · Sarala Padalu ($count)'
+                  : 'Level $lvl ($count)';
               return Padding(
                 padding: const EdgeInsets.only(right: 8),
                 child: ChoiceChip(
-                  label: Text('L${p.level} · ${p.gradeRange}'),
-                  selected: _selectedPuzzleIdx == i,
-                  onSelected: (_) => _selectPuzzle(i),
+                  label: Text(label),
+                  selected: _selectedLevelFilter == lvl,
+                  onSelected: (_) => _selectLevelFilter(lvl),
                 ),
               );
-            }),
+            }).toList(),
           ),
         ),
+
+        // Set Selector Strip when the chosen level has multiple puzzles
+        if (levelIndices.length > 1) ...[
+          const SizedBox(height: 8),
+          Row(
+            children: [
+              IconButton(
+                tooltip: 'Previous puzzle',
+                onPressed: posInLevel > 0
+                    ? () => _selectPuzzle(levelIndices[posInLevel - 1])
+                    : null,
+                icon: const Icon(Icons.chevron_left),
+              ),
+              Expanded(
+                child: SingleChildScrollView(
+                  scrollDirection: Axis.horizontal,
+                  child: Row(
+                    children: List.generate(levelIndices.length, (i) {
+                      final idx = levelIndices[i];
+                      final p = widget.puzzles[idx];
+                      return Padding(
+                        padding: const EdgeInsets.only(right: 6),
+                        child: FilterChip(
+                          label: Text(p.gradeRange),
+                          selected: _selectedPuzzleIdx == idx,
+                          onSelected: (_) => _selectPuzzle(idx),
+                        ),
+                      );
+                    }),
+                  ),
+                ),
+              ),
+              IconButton(
+                tooltip: 'Next puzzle',
+                onPressed: posInLevel >= 0 && posInLevel < levelIndices.length - 1
+                    ? () => _selectPuzzle(levelIndices[posInLevel + 1])
+                    : null,
+                icon: const Icon(Icons.chevron_right),
+              ),
+            ],
+          ),
+        ],
+
         const SizedBox(height: 10),
         Text(
           _puzzle.titleTe,
@@ -196,7 +272,7 @@ class _CrosswordGameScreenState extends ConsumerState<CrosswordGameScreen> {
               ),
         ),
         Text(
-          '${_puzzle.titleEn} • ${_puzzle.rows}×${_puzzle.cols} Akshara Grid',
+          '${_puzzle.titleEn} • ${_puzzle.rows}×${_puzzle.cols} Akshara Grid • ${_puzzle.clues.length} words',
           style: TextStyle(color: Colors.grey.shade700),
         ),
         const SizedBox(height: 14),
@@ -288,24 +364,25 @@ class _CrosswordGameScreenState extends ConsumerState<CrosswordGameScreen> {
         const SizedBox(height: 12),
 
         // Controls
-        Row(
-          mainAxisAlignment: MainAxisAlignment.center,
+        Wrap(
+          alignment: WrapAlignment.center,
+          spacing: 8,
+          runSpacing: 8,
           children: [
             OutlinedButton.icon(
               onPressed: _revealHintCell,
               icon: const Icon(Icons.lightbulb_outline, size: 18),
               label: const Text('Hint 1 Akshara'),
             ),
-            const SizedBox(width: 8),
             OutlinedButton.icon(
               onPressed: () => setState(() {
                 _userGrid.clear();
+                _revealedHints.clear();
                 _checked = false;
               }),
               icon: const Icon(Icons.refresh, size: 18),
               label: const Text('Reset'),
             ),
-            const SizedBox(width: 8),
             FilledButton.icon(
               onPressed: _checkPuzzle,
               icon: const Icon(Icons.check, size: 18),
@@ -354,38 +431,136 @@ class _CrosswordGameScreenState extends ConsumerState<CrosswordGameScreen> {
         ),
         const SizedBox(height: 14),
 
-        // Across & Down Clues
-        Text(
-          'Clues (ఆధారాలు)',
-          style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                fontWeight: FontWeight.bold,
-                color: AppTheme.deepIndigo,
-              ),
+        // Across & Down Clues (letter hints hidden until explicitly asked)
+        Row(
+          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          children: [
+            Text(
+              'Clues (ఆధారాలు)',
+              style: Theme.of(context).textTheme.titleMedium?.copyWith(
+                    fontWeight: FontWeight.bold,
+                    color: AppTheme.deepIndigo,
+                  ),
+            ),
+            Text(
+              'Letter hints hidden until tapped',
+              style: TextStyle(fontSize: 12, color: Colors.grey.shade600),
+            ),
+          ],
         ),
         const SizedBox(height: 6),
-        ..._puzzle.clues.map(
-          (cl) => Card(
+        ..._puzzle.clues.map((cl) {
+          final key = _clueKey(cl);
+          final hintVisible = _revealedHints.contains(key);
+          return Card(
             margin: const EdgeInsets.only(bottom: 8),
-            child: ListTile(
-              leading: CircleAvatar(
-                backgroundColor: cl.direction == 'across'
-                    ? AppTheme.terracotta
-                    : AppTheme.deepIndigo,
-                foregroundColor: Colors.white,
-                child: Text('${cl.number}${cl.direction == 'across' ? '→' : '↓'}',
-                    style: const TextStyle(fontSize: 12)),
-              ),
-              title: Text('${cl.pictureEmoji}  ${cl.clueEn}'),
-              subtitle: Text('${cl.clueTe}  •  Hint: ${cl.hint}'),
-              trailing: IconButton(
-                tooltip: 'Listen to word audio',
-                icon: const Icon(Icons.volume_up_outlined),
-                onPressed: () => speech.speak(cl.word),
-              ),
+            child: InkWell(
+              borderRadius: BorderRadius.circular(12),
               onTap: () => setState(() => _selectedCell = (cl.row, cl.col)),
+              child: Padding(
+                padding:
+                    const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Row(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        CircleAvatar(
+                          radius: 18,
+                          backgroundColor: cl.direction == 'across'
+                              ? AppTheme.terracotta
+                              : AppTheme.deepIndigo,
+                          foregroundColor: Colors.white,
+                          child: Text(
+                            '${cl.number}${cl.direction == 'across' ? '→' : '↓'}',
+                            style: const TextStyle(fontSize: 12),
+                          ),
+                        ),
+                        const SizedBox(width: 12),
+                        Expanded(
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Text(
+                                '${cl.pictureEmoji}  ${cl.clueEn}',
+                                style: const TextStyle(
+                                  fontWeight: FontWeight.w600,
+                                  fontSize: 15,
+                                ),
+                              ),
+                              const SizedBox(height: 2),
+                              Text(
+                                '${cl.clueTe}  •  ${cl.aksharas.length} Aksharas',
+                                style: TextStyle(
+                                  color: Colors.grey.shade700,
+                                  fontSize: 13,
+                                ),
+                              ),
+                            ],
+                          ),
+                        ),
+                        TextButton.icon(
+                          key: Key('clue_hint_btn_$key'),
+                          style: TextButton.styleFrom(
+                            padding: const EdgeInsets.symmetric(horizontal: 8),
+                            visualDensity: VisualDensity.compact,
+                          ),
+                          onPressed: () {
+                            setState(() {
+                              if (hintVisible) {
+                                _revealedHints.remove(key);
+                              } else {
+                                _revealedHints.add(key);
+                              }
+                            });
+                          },
+                          icon: Icon(
+                            hintVisible
+                                ? Icons.visibility_off_outlined
+                                : Icons.lightbulb_outline,
+                            size: 16,
+                          ),
+                          label: Text(hintVisible ? 'Hide' : 'Hint'),
+                        ),
+                        IconButton(
+                          tooltip: 'Listen to word (audio hint)',
+                          icon: const Icon(Icons.volume_up_outlined),
+                          onPressed: () => speech.speak(cl.word),
+                        ),
+                      ],
+                    ),
+                    if (hintVisible) ...[
+                      const SizedBox(height: 8),
+                      Container(
+                        width: double.infinity,
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 10,
+                          vertical: 6,
+                        ),
+                        decoration: BoxDecoration(
+                          color: AppTheme.turmeric.withValues(alpha: 0.18),
+                          borderRadius: BorderRadius.circular(8),
+                          border: Border.all(
+                            color: AppTheme.turmeric.withValues(alpha: 0.6),
+                          ),
+                        ),
+                        child: Text(
+                          '💡 Hint: ${cl.hint}',
+                          style: const TextStyle(
+                            fontSize: 13,
+                            fontWeight: FontWeight.w600,
+                            color: AppTheme.deepIndigo,
+                          ),
+                        ),
+                      ),
+                    ],
+                  ],
+                ),
+              ),
             ),
-          ),
-        ),
+          );
+        }),
       ],
     );
   }

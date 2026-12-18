@@ -1,11 +1,11 @@
 [
   {
-    "id": "cw_l1_padava",
-    "title_te": "సరళ పదకేళి — 1 (పడవ & అరక)",
-    "title_en": "Level 1: Simple Words (No Gunintalu)",
+    "id": "cw_l1_01_padava",
+    "title_te": "సరళ పదకేళి 1: మొదటి పదాలు",
+    "title_en": "Beginner 1: First Words (Pure Sarala Padalu)",
     "level": 1,
-    "grade_range": "Grade 1",
-    "node_id": "LG-02",
+    "grade_range": "Beginner · Set 1",
+    "node_id": "LG-01",
     "rows": 4,
     "cols": 5,
     "grid": [
@@ -60,9 +60,9 @@
           "వ"
         ],
         "translit": "paḍava",
-        "clue_en": "Floats on water",
-        "clue_te": "నీటి మీద నడిచేది",
-        "hint": "3 letters: ప-డ-వ",
+        "clue_en": "Boat — floats on water",
+        "clue_te": "నీటి మీద నడిచే వాహనం",
+        "hint": "Starts with ప · 3 Aksharas (ప-డ-వ)",
         "picture_emoji": "⛵"
       },
       {
@@ -77,9 +77,9 @@
           "ల"
         ],
         "translit": "tabala",
-        "clue_en": "Classical hand drum",
+        "clue_en": "Classical Indian hand drum",
         "clue_te": "సంగీత వాయిద్యం",
-        "hint": "Starts with త",
+        "hint": "Starts with త · 3 Aksharas (త-బ-ల)",
         "picture_emoji": "🥁"
       },
       {
@@ -93,9 +93,9 @@
           "డ"
         ],
         "translit": "vaḍa",
-        "clue_en": "Crispy South Indian snack",
-        "clue_te": "రుచికరమైన తిండి",
-        "hint": "2 letters: వ-డ",
+        "clue_en": "Crispy South Indian savory fritter",
+        "clue_te": "రుచికరమైన పిండి వంట",
+        "hint": "Starts with వ · 2 Aksharas (వ-డ)",
         "picture_emoji": "🍩"
       },
       {
@@ -111,8 +111,8 @@
         ],
         "translit": "palaka",
         "clue_en": "Writing slate for school",
-        "clue_te": "అక్షరాలు రాసేది",
-        "hint": "Connects ప, ల, క",
+        "clue_te": "అక్షరాలు రాసే బల్ల",
+        "hint": "Starts with ప · 3 Aksharas (ప-ల-క)",
         "picture_emoji": "📝"
       },
       {
@@ -126,10 +126,1819 @@
           "ల"
         ],
         "translit": "tala",
-        "clue_en": "Top part of the body",
+        "clue_en": "Head (Dictionary: cephalon / head)",
         "clue_te": "శరీరం పై భాగం",
-        "hint": "2 letters: త-ల",
+        "hint": "Starts with త · 2 Aksharas (త-ల)",
         "picture_emoji": "🗣️"
+      }
+    ]
+  },
+  {
+    "id": "cw_l1_02_nature",
+    "title_te": "సరళ పదకేళి 2: ప్రకృతి & ప్రయాణం",
+    "title_en": "Beginner 2: Nature & Travel (Dictionary Sarala Padalu)",
+    "level": 1,
+    "grade_range": "Beginner · Set 2",
+    "node_id": "LG-02",
+    "rows": 4,
+    "cols": 6,
+    "grid": [
+      [
+        null,
+        null,
+        null,
+        "చ",
+        null,
+        "బ"
+      ],
+      [
+        null,
+        null,
+        null,
+        "వ",
+        "ల",
+        "స"
+      ],
+      [
+        null,
+        null,
+        "ఈ",
+        "క",
+        null,
+        null
+      ],
+      [
+        "ఉ",
+        "డ",
+        "త",
+        null,
+        null,
+        null
+      ]
+    ],
+    "tile_bank": [
+      "ఈ",
+      "ఉ",
+      "క",
+      "చ",
+      "డ",
+      "త",
+      "బ",
+      "ల",
+      "వ",
+      "స"
+    ],
+    "clues": [
+      {
+        "number": 3,
+        "direction": "across",
+        "row": 1,
+        "col": 3,
+        "word": "వలస",
+        "aksharas": [
+          "వ",
+          "ల",
+          "స"
+        ],
+        "translit": "valasa",
+        "clue_en": "Emigration / migration to a new place",
+        "clue_te": "వేరే ఊరికి వెళ్ళి నివసించడం",
+        "hint": "Starts with వ · 3 Aksharas (వ-ల-స)",
+        "picture_emoji": "🧳"
+      },
+      {
+        "number": 4,
+        "direction": "across",
+        "row": 2,
+        "col": 2,
+        "word": "ఈక",
+        "aksharas": [
+          "ఈ",
+          "క"
+        ],
+        "translit": "īka",
+        "clue_en": "Plume / bird's feather",
+        "clue_te": "పక్షి రెక్కపై ఉండేది",
+        "hint": "Starts with ఈ · 2 Aksharas (ఈ-క)",
+        "picture_emoji": "🪶"
+      },
+      {
+        "number": 5,
+        "direction": "across",
+        "row": 3,
+        "col": 0,
+        "word": "ఉడత",
+        "aksharas": [
+          "ఉ",
+          "డ",
+          "త"
+        ],
+        "translit": "uḍata",
+        "clue_en": "Squirrel — striped tree climber",
+        "clue_te": "చెట్టుపై ఎక్కే చిన్న జంతువు",
+        "hint": "Starts with ఉ · 3 Aksharas (ఉ-డ-త)",
+        "picture_emoji": "🐿️"
+      },
+      {
+        "number": 1,
+        "direction": "down",
+        "row": 0,
+        "col": 3,
+        "word": "చవక",
+        "aksharas": [
+          "చ",
+          "వ",
+          "క"
+        ],
+        "translit": "cavaka",
+        "clue_en": "Cheap / bargain price",
+        "clue_te": "తక్కువ ధరకు దొరికేది",
+        "hint": "Starts with చ · 3 Aksharas (చ-వ-క)",
+        "picture_emoji": "🏷️"
+      },
+      {
+        "number": 2,
+        "direction": "down",
+        "row": 0,
+        "col": 5,
+        "word": "బస",
+        "aksharas": [
+          "బ",
+          "స"
+        ],
+        "translit": "basa",
+        "clue_en": "Lodge / temporary place to stay",
+        "clue_te": "ప్రయాణంలో విడిది చేసే చోటు",
+        "hint": "Starts with బ · 2 Aksharas (బ-స)",
+        "picture_emoji": "🏨"
+      },
+      {
+        "number": 4,
+        "direction": "down",
+        "row": 2,
+        "col": 2,
+        "word": "ఈత",
+        "aksharas": [
+          "ఈ",
+          "త"
+        ],
+        "translit": "īta",
+        "clue_en": "Swimming in water",
+        "clue_te": "నీటిలో ముందుకు సాగే కళ",
+        "hint": "Starts with ఈ · 2 Aksharas (ఈ-త)",
+        "picture_emoji": "🏊"
+      }
+    ]
+  },
+  {
+    "id": "cw_l1_03_home",
+    "title_te": "సరళ పదకేళి 3: దైనందిన పదాలు",
+    "title_en": "Beginner 3: Everyday Words (Dictionary Sarala Padalu)",
+    "level": 1,
+    "grade_range": "Beginner · Set 3",
+    "node_id": "LG-02",
+    "rows": 6,
+    "cols": 5,
+    "grid": [
+      [
+        "మ",
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "డ",
+        null,
+        "ఊ",
+        null,
+        null
+      ],
+      [
+        "మ",
+        "ర",
+        "క",
+        null,
+        null
+      ],
+      [
+        null,
+        "చ",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        "న",
+        "ట",
+        "న",
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        "గ",
+        "ద"
+      ]
+    ],
+    "tile_bank": [
+      "ఊ",
+      "క",
+      "గ",
+      "చ",
+      "ట",
+      "డ",
+      "ద",
+      "న",
+      "మ",
+      "ర"
+    ],
+    "clues": [
+      {
+        "number": 3,
+        "direction": "across",
+        "row": 2,
+        "col": 0,
+        "word": "మరక",
+        "aksharas": [
+          "మ",
+          "ర",
+          "క"
+        ],
+        "translit": "maraka",
+        "clue_en": "Stain / spot on cloth",
+        "clue_te": "బట్టలపై పడే మచ్చ",
+        "hint": "Starts with మ · 3 Aksharas (మ-ర-క)",
+        "picture_emoji": "🫧"
+      },
+      {
+        "number": 5,
+        "direction": "across",
+        "row": 4,
+        "col": 1,
+        "word": "నటన",
+        "aksharas": [
+          "న",
+          "ట",
+          "న"
+        ],
+        "translit": "naṭana",
+        "clue_en": "Acting / pretence on stage",
+        "clue_te": "నాటకంలో పాత్ర పోషించడం",
+        "hint": "Starts with న · 3 Aksharas (న-ట-న)",
+        "picture_emoji": "🎭"
+      },
+      {
+        "number": 7,
+        "direction": "across",
+        "row": 5,
+        "col": 3,
+        "word": "గద",
+        "aksharas": [
+          "గ",
+          "ద"
+        ],
+        "translit": "gada",
+        "clue_en": "Club / traditional mace",
+        "clue_te": "భీముడి చేతి ఆయుధం",
+        "hint": "Starts with గ · 2 Aksharas (గ-ద)",
+        "picture_emoji": "🏏"
+      },
+      {
+        "number": 1,
+        "direction": "down",
+        "row": 0,
+        "col": 0,
+        "word": "మడమ",
+        "aksharas": [
+          "మ",
+          "డ",
+          "మ"
+        ],
+        "translit": "maḍama",
+        "clue_en": "Heel — back part of the foot",
+        "clue_te": "పాదం వెనుక భాగం",
+        "hint": "Starts with మ · 3 Aksharas (మ-డ-మ)",
+        "picture_emoji": "🦶"
+      },
+      {
+        "number": 2,
+        "direction": "down",
+        "row": 1,
+        "col": 2,
+        "word": "ఊక",
+        "aksharas": [
+          "ఊ",
+          "క"
+        ],
+        "translit": "ūka",
+        "clue_en": "Husk / outer shell of grain",
+        "clue_te": "ధాన్యం పై పొట్టు",
+        "hint": "Starts with ఊ · 2 Aksharas (ఊ-క)",
+        "picture_emoji": "🌾"
+      },
+      {
+        "number": 4,
+        "direction": "down",
+        "row": 2,
+        "col": 1,
+        "word": "రచన",
+        "aksharas": [
+          "ర",
+          "చ",
+          "న"
+        ],
+        "translit": "racana",
+        "clue_en": "Composing / literary writing",
+        "clue_te": "పుస్తకం లేదా వ్యాసం రాయడం",
+        "hint": "Starts with ర · 3 Aksharas (ర-చ-న)",
+        "picture_emoji": "✍️"
+      },
+      {
+        "number": 6,
+        "direction": "down",
+        "row": 4,
+        "col": 3,
+        "word": "నగ",
+        "aksharas": [
+          "న",
+          "గ"
+        ],
+        "translit": "naga",
+        "clue_en": "Ornament / jewel",
+        "clue_te": "బంగారు ఆభరణం",
+        "hint": "Starts with న · 2 Aksharas (న-గ)",
+        "picture_emoji": "💍"
+      }
+    ]
+  },
+  {
+    "id": "cw_l1_04_arts",
+    "title_te": "సరళ పదకేళి 4: కథలు, కలలు & కళలు",
+    "title_en": "Beginner 4: Tales, Dreams & Sparkle (Dictionary)",
+    "level": 1,
+    "grade_range": "Beginner · Set 4",
+    "node_id": "LG-03",
+    "rows": 5,
+    "cols": 5,
+    "grid": [
+      [
+        null,
+        null,
+        "క",
+        "థ",
+        null
+      ],
+      [
+        null,
+        "త",
+        "ల",
+        null,
+        null
+      ],
+      [
+        "క",
+        "ళ",
+        null,
+        "జ",
+        null
+      ],
+      [
+        null,
+        "త",
+        "హ",
+        "త",
+        "హ"
+      ],
+      [
+        null,
+        "ళ",
+        null,
+        null,
+        null
+      ]
+    ],
+    "tile_bank": [
+      "క",
+      "జ",
+      "త",
+      "థ",
+      "ల",
+      "ళ",
+      "హ"
+    ],
+    "clues": [
+      {
+        "number": 1,
+        "direction": "across",
+        "row": 0,
+        "col": 2,
+        "word": "కథ",
+        "aksharas": [
+          "క",
+          "థ"
+        ],
+        "translit": "katha",
+        "clue_en": "Tale / story",
+        "clue_te": "నానమ్మ చెప్పే చక్కని గాథ",
+        "hint": "Starts with క · 2 Aksharas (క-థ)",
+        "picture_emoji": "📖"
+      },
+      {
+        "number": 2,
+        "direction": "across",
+        "row": 1,
+        "col": 1,
+        "word": "తల",
+        "aksharas": [
+          "త",
+          "ల"
+        ],
+        "translit": "tala",
+        "clue_en": "Head",
+        "clue_te": "శరీరం పై భాగం",
+        "hint": "Starts with త · 2 Aksharas (త-ల)",
+        "picture_emoji": "🗣️"
+      },
+      {
+        "number": 3,
+        "direction": "across",
+        "row": 2,
+        "col": 0,
+        "word": "కళ",
+        "aksharas": [
+          "క",
+          "ళ"
+        ],
+        "translit": "kaḷa",
+        "clue_en": "Craft / fine art",
+        "clue_te": "నైపుణ్యం, చిత్రలేఖనం వంటివి",
+        "hint": "Starts with క · 2 Aksharas (క-ళ)",
+        "picture_emoji": "🎨"
+      },
+      {
+        "number": 5,
+        "direction": "across",
+        "row": 3,
+        "col": 1,
+        "word": "తహతహ",
+        "aksharas": [
+          "త",
+          "హ",
+          "త",
+          "హ"
+        ],
+        "translit": "tahataha",
+        "clue_en": "Eagerness / keen longing",
+        "clue_te": "ఎంతో ఆత్రుతగా ఎదురుచూడటం",
+        "hint": "Starts with త · 4 Aksharas (త-హ-త-హ)",
+        "picture_emoji": "🤩"
+      },
+      {
+        "number": 1,
+        "direction": "down",
+        "row": 0,
+        "col": 2,
+        "word": "కల",
+        "aksharas": [
+          "క",
+          "ల"
+        ],
+        "translit": "kala",
+        "clue_en": "Dream seen during sleep",
+        "clue_te": "నిద్రలో వచ్చే స్వప్నం",
+        "hint": "Starts with క · 2 Aksharas (క-ల)",
+        "picture_emoji": "💭"
+      },
+      {
+        "number": 2,
+        "direction": "down",
+        "row": 1,
+        "col": 1,
+        "word": "తళతళ",
+        "aksharas": [
+          "త",
+          "ళ",
+          "త",
+          "ళ"
+        ],
+        "translit": "taḷataḷa",
+        "clue_en": "Glittering / shining brightly",
+        "clue_te": "మిలమిల మెరిసే కాంతి",
+        "hint": "Starts with త · 4 Aksharas (త-ళ-త-ళ)",
+        "picture_emoji": "✨"
+      },
+      {
+        "number": 4,
+        "direction": "down",
+        "row": 2,
+        "col": 3,
+        "word": "జత",
+        "aksharas": [
+          "జ",
+          "త"
+        ],
+        "translit": "jata",
+        "clue_en": "Set / matching pair",
+        "clue_te": "రెండు కలిసి ఉండే జంట",
+        "hint": "Starts with జ · 2 Aksharas (జ-త)",
+        "picture_emoji": "👯"
+      }
+    ]
+  },
+  {
+    "id": "cw_l1_05_feelings",
+    "title_te": "సరళ పదకేళి 5: గుణాలు & భావాలు",
+    "title_en": "Beginner 5: Feelings & Qualities (Dictionary)",
+    "level": 1,
+    "grade_range": "Beginner · Set 5",
+    "node_id": "LG-04",
+    "rows": 4,
+    "cols": 6,
+    "grid": [
+      [
+        null,
+        "స",
+        null,
+        "ఆ",
+        "ప",
+        "ద"
+      ],
+      [
+        "ప",
+        "ర",
+        "వ",
+        "శ",
+        null,
+        "య"
+      ],
+      [
+        null,
+        "ళ",
+        null,
+        null,
+        "ప",
+        "గ"
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "ల"
+      ]
+    ],
+    "tile_bank": [
+      "ఆ",
+      "గ",
+      "ద",
+      "ప",
+      "య",
+      "ర",
+      "ల",
+      "ళ",
+      "వ",
+      "శ",
+      "స"
+    ],
+    "clues": [
+      {
+        "number": 2,
+        "direction": "across",
+        "row": 0,
+        "col": 3,
+        "word": "ఆపద",
+        "aksharas": [
+          "ఆ",
+          "ప",
+          "ద"
+        ],
+        "translit": "āpada",
+        "clue_en": "Hazard / sudden danger",
+        "clue_te": "అనుకోని కష్టం లేదా ప్రమాదం",
+        "hint": "Starts with ఆ · 3 Aksharas (ఆ-ప-ద)",
+        "picture_emoji": "⚠️"
+      },
+      {
+        "number": 4,
+        "direction": "across",
+        "row": 1,
+        "col": 0,
+        "word": "పరవశ",
+        "aksharas": [
+          "ప",
+          "ర",
+          "వ",
+          "శ"
+        ],
+        "translit": "paravaśa",
+        "clue_en": "Rapt / overcome with joy",
+        "clue_te": "ఆనందంతో ముగ్ధమవడం",
+        "hint": "Starts with ప · 4 Aksharas (ప-ర-వ-శ)",
+        "picture_emoji": "🥹"
+      },
+      {
+        "number": 5,
+        "direction": "across",
+        "row": 2,
+        "col": 4,
+        "word": "పగ",
+        "aksharas": [
+          "ప",
+          "గ"
+        ],
+        "translit": "paga",
+        "clue_en": "Vendetta / grudge / ill blood",
+        "clue_te": "శత్రుత్వం లేదా ద్వేషం",
+        "hint": "Starts with ప · 2 Aksharas (ప-గ)",
+        "picture_emoji": "😠"
+      },
+      {
+        "number": 1,
+        "direction": "down",
+        "row": 0,
+        "col": 1,
+        "word": "సరళ",
+        "aksharas": [
+          "స",
+          "ర",
+          "ళ"
+        ],
+        "translit": "saraḷa",
+        "clue_en": "Simple / easy and direct",
+        "clue_te": "సులభమైనది, కష్టం లేనిది",
+        "hint": "Starts with స · 3 Aksharas (స-ర-ళ)",
+        "picture_emoji": "🌿"
+      },
+      {
+        "number": 2,
+        "direction": "down",
+        "row": 0,
+        "col": 3,
+        "word": "ఆశ",
+        "aksharas": [
+          "ఆ",
+          "శ"
+        ],
+        "translit": "āśa",
+        "clue_en": "Hope / earnest wish",
+        "clue_te": "మంచి జరుగుతుందనే నమ్మకం",
+        "hint": "Starts with ఆ · 2 Aksharas (ఆ-శ)",
+        "picture_emoji": "🌟"
+      },
+      {
+        "number": 3,
+        "direction": "down",
+        "row": 0,
+        "col": 5,
+        "word": "దయగల",
+        "aksharas": [
+          "ద",
+          "య",
+          "గ",
+          "ల"
+        ],
+        "translit": "dayagala",
+        "clue_en": "Clement / kind-hearted and merciful",
+        "clue_te": "కరుణ కలిగిన స్వభావం",
+        "hint": "Starts with ద · 4 Aksharas (ద-య-గ-ల)",
+        "picture_emoji": "💛"
+      }
+    ]
+  },
+  {
+    "id": "cw_l1_06_world",
+    "title_te": "సరళ పదకేళి 6: ప్రదేశాలు & రూపం",
+    "title_en": "Beginner 6: Places & Precision (Dictionary)",
+    "level": 1,
+    "grade_range": "Beginner · Set 6",
+    "node_id": "LG-04",
+    "rows": 7,
+    "cols": 6,
+    "grid": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "స"
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "మ"
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "త"
+      ],
+      [
+        null,
+        null,
+        "అ",
+        "స",
+        "ఫ",
+        "ల"
+      ],
+      [
+        null,
+        null,
+        null,
+        "వ",
+        null,
+        null
+      ],
+      [
+        null,
+        "న",
+        null,
+        "ర",
+        null,
+        null
+      ],
+      [
+        "ఆ",
+        "వ",
+        "ర",
+        "ణ",
+        null,
+        null
+      ]
+    ],
+    "tile_bank": [
+      "అ",
+      "ఆ",
+      "ణ",
+      "త",
+      "న",
+      "ఫ",
+      "మ",
+      "ర",
+      "ల",
+      "వ",
+      "స"
+    ],
+    "clues": [
+      {
+        "number": 2,
+        "direction": "across",
+        "row": 3,
+        "col": 2,
+        "word": "అసఫల",
+        "aksharas": [
+          "అ",
+          "స",
+          "ఫ",
+          "ల"
+        ],
+        "translit": "asaphala",
+        "clue_en": "Unaccomplished / unsuccessful",
+        "clue_te": "విజయం సాధించలేకపోవడం",
+        "hint": "Starts with అ · 4 Aksharas (అ-స-ఫ-ల)",
+        "picture_emoji": "📉"
+      },
+      {
+        "number": 5,
+        "direction": "across",
+        "row": 6,
+        "col": 0,
+        "word": "ఆవరణ",
+        "aksharas": [
+          "ఆ",
+          "వ",
+          "ర",
+          "ణ"
+        ],
+        "translit": "āvaraṇa",
+        "clue_en": "Courtyard / surrounding compound",
+        "clue_te": "ఇంటి చుట్టూ ఉండే ప్రాంగణం",
+        "hint": "Starts with ఆ · 4 Aksharas (ఆ-వ-ర-ణ)",
+        "picture_emoji": "🏡"
+      },
+      {
+        "number": 1,
+        "direction": "down",
+        "row": 0,
+        "col": 5,
+        "word": "సమతల",
+        "aksharas": [
+          "స",
+          "మ",
+          "త",
+          "ల"
+        ],
+        "translit": "samatala",
+        "clue_en": "Level / flat plane surface",
+        "clue_te": "ఎత్తుపల్లాలు లేని నేల",
+        "hint": "Starts with స · 4 Aksharas (స-మ-త-ల)",
+        "picture_emoji": "📏"
+      },
+      {
+        "number": 3,
+        "direction": "down",
+        "row": 3,
+        "col": 3,
+        "word": "సవరణ",
+        "aksharas": [
+          "స",
+          "వ",
+          "ర",
+          "ణ"
+        ],
+        "translit": "savaraṇa",
+        "clue_en": "Amendment / correction",
+        "clue_te": "తప్పును సరిదిద్దడం",
+        "hint": "Starts with స · 4 Aksharas (స-వ-ర-ణ)",
+        "picture_emoji": "✏️"
+      },
+      {
+        "number": 4,
+        "direction": "down",
+        "row": 5,
+        "col": 1,
+        "word": "నవ",
+        "aksharas": [
+          "న",
+          "వ"
+        ],
+        "translit": "nava",
+        "clue_en": "New / fresh (Dictionary: neo)",
+        "clue_te": "కొత్తదనం గలది",
+        "hint": "Starts with న · 2 Aksharas (న-వ)",
+        "picture_emoji": "🌱"
+      }
+    ]
+  },
+  {
+    "id": "cw_l1_07_farm",
+    "title_te": "సరళ పదకేళి 7: పల్లె & ఇల్లు",
+    "title_en": "Beginner 7: Village & Home (Dictionary)",
+    "level": 1,
+    "grade_range": "Beginner · Set 7",
+    "node_id": "LG-05",
+    "rows": 6,
+    "cols": 6,
+    "grid": [
+      [
+        null,
+        null,
+        null,
+        null,
+        "ఇ",
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        "త",
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        "అ",
+        "ర",
+        "క"
+      ],
+      [
+        null,
+        "ప",
+        null,
+        "ట",
+        null,
+        null
+      ],
+      [
+        null,
+        "న",
+        "డ",
+        "క",
+        null,
+        null
+      ],
+      [
+        "బ",
+        "స",
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "tile_bank": [
+      "అ",
+      "ఇ",
+      "క",
+      "ట",
+      "డ",
+      "త",
+      "న",
+      "ప",
+      "బ",
+      "ర",
+      "స"
+    ],
+    "clues": [
+      {
+        "number": 2,
+        "direction": "across",
+        "row": 2,
+        "col": 3,
+        "word": "అరక",
+        "aksharas": [
+          "అ",
+          "ర",
+          "క"
+        ],
+        "translit": "araka",
+        "clue_en": "Farmer's plough",
+        "clue_te": "పొలం దున్నే పనిముట్టు",
+        "hint": "Starts with అ · 3 Aksharas (అ-ర-క)",
+        "picture_emoji": "🚜"
+      },
+      {
+        "number": 4,
+        "direction": "across",
+        "row": 4,
+        "col": 1,
+        "word": "నడక",
+        "aksharas": [
+          "న",
+          "డ",
+          "క"
+        ],
+        "translit": "naḍaka",
+        "clue_en": "Walking / pace on foot",
+        "clue_te": "కాళ్ళతో నడిచే తీరు",
+        "hint": "Starts with న · 3 Aksharas (న-డ-క)",
+        "picture_emoji": "🚶"
+      },
+      {
+        "number": 5,
+        "direction": "across",
+        "row": 5,
+        "col": 0,
+        "word": "బస",
+        "aksharas": [
+          "బ",
+          "స"
+        ],
+        "translit": "basa",
+        "clue_en": "Lodge / place to stay",
+        "clue_te": "ప్రయాణికుల విడిది",
+        "hint": "Starts with బ · 2 Aksharas (బ-స)",
+        "picture_emoji": "🏠"
+      },
+      {
+        "number": 1,
+        "direction": "down",
+        "row": 0,
+        "col": 4,
+        "word": "ఇతర",
+        "aksharas": [
+          "ఇ",
+          "త",
+          "ర"
+        ],
+        "translit": "itara",
+        "clue_en": "Different / other",
+        "clue_te": "వేరే లేదా మరొక",
+        "hint": "Starts with ఇ · 3 Aksharas (ఇ-త-ర)",
+        "picture_emoji": "🔀"
+      },
+      {
+        "number": 2,
+        "direction": "down",
+        "row": 2,
+        "col": 3,
+        "word": "అటక",
+        "aksharas": [
+          "అ",
+          "ట",
+          "క"
+        ],
+        "translit": "aṭaka",
+        "clue_en": "Shelf / loft in a house",
+        "clue_te": "ఇంట్లో పైభాగంలో ఉండే బల్ల",
+        "hint": "Starts with అ · 3 Aksharas (అ-ట-క)",
+        "picture_emoji": "🗄️"
+      },
+      {
+        "number": 3,
+        "direction": "down",
+        "row": 3,
+        "col": 1,
+        "word": "పనస",
+        "aksharas": [
+          "ప",
+          "న",
+          "స"
+        ],
+        "translit": "panasa",
+        "clue_en": "Jackfruit",
+        "clue_te": "తీయని తొనలు ఉండే పెద్ద పండు",
+        "hint": "Starts with ప · 3 Aksharas (ప-న-స)",
+        "picture_emoji": "🍈"
+      }
+    ]
+  },
+  {
+    "id": "cw_l1_08_sunna_daily",
+    "title_te": "సరళ పదకేళి 8: సున్న — ఇల్లు & వంట",
+    "title_en": "Beginner 8: Sunna Words — Home & Kitchen (Dictionary)",
+    "level": 1,
+    "grade_range": "Beginner+ం · Set 8",
+    "node_id": "LG-02",
+    "rows": 4,
+    "cols": 7,
+    "grid": [
+      [
+        null,
+        null,
+        null,
+        "క",
+        "ల",
+        "కం",
+        "డ"
+      ],
+      [
+        null,
+        null,
+        "దం",
+        "డ",
+        null,
+        "చం",
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        "గ",
+        null,
+        null,
+        null
+      ],
+      [
+        "న",
+        "మ",
+        "ల",
+        "డం",
+        null,
+        null,
+        null
+      ]
+    ],
+    "tile_bank": [
+      "క",
+      "కం",
+      "గ",
+      "చం",
+      "డ",
+      "డం",
+      "దం",
+      "న",
+      "మ",
+      "ల"
+    ],
+    "clues": [
+      {
+        "number": 1,
+        "direction": "across",
+        "row": 0,
+        "col": 3,
+        "word": "కలకండ",
+        "aksharas": [
+          "క",
+          "ల",
+          "కం",
+          "డ"
+        ],
+        "translit": "kalakaṇḍa",
+        "clue_en": "Candy / crystalline rock sugar",
+        "clue_te": "తీయని పటిక బెల్లం",
+        "hint": "Starts with క · 4 Aksharas (క-ల-కం-డ)",
+        "picture_emoji": "🍬"
+      },
+      {
+        "number": 3,
+        "direction": "across",
+        "row": 1,
+        "col": 2,
+        "word": "దండ",
+        "aksharas": [
+          "దం",
+          "డ"
+        ],
+        "translit": "daṇḍa",
+        "clue_en": "Wreath / flower garland",
+        "clue_te": "పూలతో కట్టే మాల",
+        "hint": "Starts with దం · 2 Aksharas (దం-డ)",
+        "picture_emoji": "💐"
+      },
+      {
+        "number": 4,
+        "direction": "across",
+        "row": 3,
+        "col": 0,
+        "word": "నమలడం",
+        "aksharas": [
+          "న",
+          "మ",
+          "ల",
+          "డం"
+        ],
+        "translit": "namalaḍaṁ",
+        "clue_en": "Chewing food",
+        "clue_te": "ఆహారాన్ని పళ్ళతో నమిలి తినడం",
+        "hint": "Starts with న · 4 Aksharas (న-మ-ల-డం)",
+        "picture_emoji": "🍽️"
+      },
+      {
+        "number": 1,
+        "direction": "down",
+        "row": 0,
+        "col": 3,
+        "word": "కడగడం",
+        "aksharas": [
+          "క",
+          "డ",
+          "గ",
+          "డం"
+        ],
+        "translit": "kaḍagaḍaṁ",
+        "clue_en": "Washing / cleaning with water",
+        "clue_te": "నీటితో శుభ్రం చేయడం",
+        "hint": "Starts with క · 4 Aksharas (క-డ-గ-డం)",
+        "picture_emoji": "🧼"
+      },
+      {
+        "number": 2,
+        "direction": "down",
+        "row": 0,
+        "col": 5,
+        "word": "కంచం",
+        "aksharas": [
+          "కం",
+          "చం"
+        ],
+        "translit": "kañcaṁ",
+        "clue_en": "Plate / porringer for eating",
+        "clue_te": "భోజనం చేసే పళ్ళెం",
+        "hint": "Starts with కం · 2 Aksharas (కం-చం)",
+        "picture_emoji": "🍽️"
+      }
+    ]
+  },
+  {
+    "id": "cw_l1_09_sunna_nature",
+    "title_te": "సరళ పదకేళి 9: సున్న — ప్రకృతి & రత్నాలు",
+    "title_en": "Beginner 9: Sunna Words — Nature & Gems (Dictionary)",
+    "level": 1,
+    "grade_range": "Beginner+ం · Set 9",
+    "node_id": "LG-03",
+    "rows": 6,
+    "cols": 5,
+    "grid": [
+      [
+        null,
+        null,
+        "జ",
+        null,
+        null
+      ],
+      [
+        "క",
+        "మ",
+        "లం",
+        null,
+        null
+      ],
+      [
+        null,
+        "ర",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        "క",
+        "ల",
+        "బం",
+        "ద"
+      ],
+      [
+        null,
+        "తం",
+        null,
+        null,
+        "హ"
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        "నం"
+      ]
+    ],
+    "tile_bank": [
+      "క",
+      "జ",
+      "తం",
+      "ద",
+      "నం",
+      "బం",
+      "మ",
+      "ర",
+      "ల",
+      "లం",
+      "హ"
+    ],
+    "clues": [
+      {
+        "number": 2,
+        "direction": "across",
+        "row": 1,
+        "col": 0,
+        "word": "కమలం",
+        "aksharas": [
+          "క",
+          "మ",
+          "లం"
+        ],
+        "translit": "kamalaṁ",
+        "clue_en": "Lotus — national flower of India",
+        "clue_te": "చెరువులో విరిసే తామర పువ్వు",
+        "hint": "Starts with క · 3 Aksharas (క-మ-లం)",
+        "picture_emoji": "🪷"
+      },
+      {
+        "number": 4,
+        "direction": "across",
+        "row": 3,
+        "col": 1,
+        "word": "కలబంద",
+        "aksharas": [
+          "క",
+          "ల",
+          "బం",
+          "ద"
+        ],
+        "translit": "kalabanda",
+        "clue_en": "Aloe / agave medicinal plant",
+        "clue_te": "ఔషధ గుణాలు గల మొక్క",
+        "hint": "Starts with క · 4 Aksharas (క-ల-బం-ద)",
+        "picture_emoji": "🪴"
+      },
+      {
+        "number": 1,
+        "direction": "down",
+        "row": 0,
+        "col": 2,
+        "word": "జలం",
+        "aksharas": [
+          "జ",
+          "లం"
+        ],
+        "translit": "jalaṁ",
+        "clue_en": "Aqua / pure water",
+        "clue_te": "తాగే స్వచ్ఛమైన నీరు",
+        "hint": "Starts with జ · 2 Aksharas (జ-లం)",
+        "picture_emoji": "💧"
+      },
+      {
+        "number": 3,
+        "direction": "down",
+        "row": 1,
+        "col": 1,
+        "word": "మరకతం",
+        "aksharas": [
+          "మ",
+          "ర",
+          "క",
+          "తం"
+        ],
+        "translit": "marakataṁ",
+        "clue_en": "Emerald — green precious gem",
+        "clue_te": "ఆకుపచ్చని విలువైన రత్నం",
+        "hint": "Starts with మ · 4 Aksharas (మ-ర-క-తం)",
+        "picture_emoji": "💚"
+      },
+      {
+        "number": 5,
+        "direction": "down",
+        "row": 3,
+        "col": 4,
+        "word": "దహనం",
+        "aksharas": [
+          "ద",
+          "హ",
+          "నం"
+        ],
+        "translit": "dahanaṁ",
+        "clue_en": "Combustion / burning",
+        "clue_te": "మంటలో కాలడం",
+        "hint": "Starts with ద · 3 Aksharas (ద-హ-నం)",
+        "picture_emoji": "🔥"
+      }
+    ]
+  },
+  {
+    "id": "cw_l1_10_sunna_joy",
+    "title_te": "సరళ పదకేళి 10: సున్న — ఆనందం & విలువలు",
+    "title_en": "Beginner 10: Sunna Words — Joy & Values (Dictionary)",
+    "level": 1,
+    "grade_range": "Beginner+ం · Set 10",
+    "node_id": "LG-04",
+    "rows": 5,
+    "cols": 6,
+    "grid": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "ఆ"
+      ],
+      [
+        null,
+        null,
+        null,
+        "స",
+        "హ",
+        "నం"
+      ],
+      [
+        null,
+        null,
+        null,
+        "మ",
+        null,
+        "దం"
+      ],
+      [
+        null,
+        null,
+        "జ",
+        "యం",
+        null,
+        null
+      ],
+      [
+        "వం",
+        "ద",
+        "నం",
+        null,
+        null,
+        null
+      ]
+    ],
+    "tile_bank": [
+      "ఆ",
+      "జ",
+      "ద",
+      "దం",
+      "నం",
+      "మ",
+      "యం",
+      "వం",
+      "స",
+      "హ"
+    ],
+    "clues": [
+      {
+        "number": 2,
+        "direction": "across",
+        "row": 1,
+        "col": 3,
+        "word": "సహనం",
+        "aksharas": [
+          "స",
+          "హ",
+          "నం"
+        ],
+        "translit": "sahanaṁ",
+        "clue_en": "Forbearance / patience",
+        "clue_te": "ఓర్పుతో ఉండటం",
+        "hint": "Starts with స · 3 Aksharas (స-హ-నం)",
+        "picture_emoji": "🧘"
+      },
+      {
+        "number": 3,
+        "direction": "across",
+        "row": 3,
+        "col": 2,
+        "word": "జయం",
+        "aksharas": [
+          "జ",
+          "యం"
+        ],
+        "translit": "jayaṁ",
+        "clue_en": "Triumph / victory",
+        "clue_te": "గెలుపు, సాఫల్యం",
+        "hint": "Starts with జ · 2 Aksharas (జ-యం)",
+        "picture_emoji": "🏆"
+      },
+      {
+        "number": 4,
+        "direction": "across",
+        "row": 4,
+        "col": 0,
+        "word": "వందనం",
+        "aksharas": [
+          "వం",
+          "ద",
+          "నం"
+        ],
+        "translit": "vandanaṁ",
+        "clue_en": "Obeisance / respectful salute",
+        "clue_te": "నమస్కారం చేయడం",
+        "hint": "Starts with వం · 3 Aksharas (వం-ద-నం)",
+        "picture_emoji": "🙏"
+      },
+      {
+        "number": 1,
+        "direction": "down",
+        "row": 0,
+        "col": 5,
+        "word": "ఆనందం",
+        "aksharas": [
+          "ఆ",
+          "నం",
+          "దం"
+        ],
+        "translit": "ānandaṁ",
+        "clue_en": "Delight / pleasure / gaiety",
+        "clue_te": "మనసుకు కలిగే సంతోషం",
+        "hint": "Starts with ఆ · 3 Aksharas (ఆ-నం-దం)",
+        "picture_emoji": "😄"
+      },
+      {
+        "number": 2,
+        "direction": "down",
+        "row": 1,
+        "col": 3,
+        "word": "సమయం",
+        "aksharas": [
+          "స",
+          "మ",
+          "యం"
+        ],
+        "translit": "samayaṁ",
+        "clue_en": "Occasion / time",
+        "clue_te": "గడియారం చూపే కాలం",
+        "hint": "Starts with స · 3 Aksharas (స-మ-యం)",
+        "picture_emoji": "⏰"
+      },
+      {
+        "number": 3,
+        "direction": "down",
+        "row": 3,
+        "col": 2,
+        "word": "జనం",
+        "aksharas": [
+          "జ",
+          "నం"
+        ],
+        "translit": "janaṁ",
+        "clue_en": "People / crowd",
+        "clue_te": "ప్రజలు, మనుషులు",
+        "hint": "Starts with జ · 2 Aksharas (జ-నం)",
+        "picture_emoji": "👥"
+      }
+    ]
+  },
+  {
+    "id": "cw_l1_11_sunna_action",
+    "title_te": "సరళ పదకేళి 11: సున్న — విద్య & శౌర్యం",
+    "title_en": "Beginner 11: Sunna Words — Study & Valor (Dictionary)",
+    "level": 1,
+    "grade_range": "Beginner+ం · Set 11",
+    "node_id": "LG-05",
+    "rows": 4,
+    "cols": 7,
+    "grid": [
+      [
+        null,
+        null,
+        null,
+        null,
+        "క",
+        "వ",
+        "చం"
+      ],
+      [
+        "ప",
+        "త",
+        "కం",
+        null,
+        "థ",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        "ప",
+        "ఠ",
+        "నం",
+        null,
+        null
+      ],
+      [
+        "గ",
+        "మ",
+        "నం",
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "tile_bank": [
+      "క",
+      "కం",
+      "గ",
+      "చం",
+      "ఠ",
+      "త",
+      "థ",
+      "నం",
+      "ప",
+      "మ",
+      "వ"
+    ],
+    "clues": [
+      {
+        "number": 1,
+        "direction": "across",
+        "row": 0,
+        "col": 4,
+        "word": "కవచం",
+        "aksharas": [
+          "క",
+          "వ",
+          "చం"
+        ],
+        "translit": "kavacaṁ",
+        "clue_en": "Armour / protective shield",
+        "clue_te": "యుద్ధంలో రక్షణగా ధరించేది",
+        "hint": "Starts with క · 3 Aksharas (క-వ-చం)",
+        "picture_emoji": "🛡️"
+      },
+      {
+        "number": 2,
+        "direction": "across",
+        "row": 1,
+        "col": 0,
+        "word": "పతకం",
+        "aksharas": [
+          "ప",
+          "త",
+          "కం"
+        ],
+        "translit": "patakaṁ",
+        "clue_en": "Medal / locket award",
+        "clue_te": "విజేతలకు ఇచ్చే బహుమతి",
+        "hint": "Starts with ప · 3 Aksharas (ప-త-కం)",
+        "picture_emoji": "🏅"
+      },
+      {
+        "number": 4,
+        "direction": "across",
+        "row": 2,
+        "col": 2,
+        "word": "పఠనం",
+        "aksharas": [
+          "ప",
+          "ఠ",
+          "నం"
+        ],
+        "translit": "paṭhanaṁ",
+        "clue_en": "Recital / reading aloud",
+        "clue_te": "పుస్తకాన్ని చదవడం",
+        "hint": "Starts with ప · 3 Aksharas (ప-ఠ-నం)",
+        "picture_emoji": "📖"
+      },
+      {
+        "number": 5,
+        "direction": "across",
+        "row": 3,
+        "col": 0,
+        "word": "గమనం",
+        "aksharas": [
+          "గ",
+          "మ",
+          "నం"
+        ],
+        "translit": "gamanaṁ",
+        "clue_en": "Motion / course of movement",
+        "clue_te": "ముందుకు సాగే ప్రయాణం",
+        "hint": "Starts with గ · 3 Aksharas (గ-మ-నం)",
+        "picture_emoji": "🧭"
+      },
+      {
+        "number": 1,
+        "direction": "down",
+        "row": 0,
+        "col": 4,
+        "word": "కథనం",
+        "aksharas": [
+          "క",
+          "థ",
+          "నం"
+        ],
+        "translit": "kathanaṁ",
+        "clue_en": "Narration / storytelling",
+        "clue_te": "జరిగిన విషయాన్ని వివరించడం",
+        "hint": "Starts with క · 3 Aksharas (క-థ-నం)",
+        "picture_emoji": "🎙️"
+      },
+      {
+        "number": 3,
+        "direction": "down",
+        "row": 1,
+        "col": 2,
+        "word": "కంపనం",
+        "aksharas": [
+          "కం",
+          "ప",
+          "నం"
+        ],
+        "translit": "kampanaṁ",
+        "clue_en": "Vibration / gentle shaking",
+        "clue_te": "కదలడం లేదా ప్రకంపన",
+        "hint": "Starts with కం · 3 Aksharas (కం-ప-నం)",
+        "picture_emoji": "〰️"
+      }
+    ]
+  },
+  {
+    "id": "cw_l1_12_sunna_journey",
+    "title_te": "సరళ పదకేళి 12: సున్న — రాకపోకలు & సంగమం",
+    "title_en": "Beginner 12: Sunna Words — Arrivals & Confluence (Dictionary)",
+    "level": 1,
+    "grade_range": "Beginner+ం · Set 12",
+    "node_id": "LG-05",
+    "rows": 5,
+    "cols": 6,
+    "grid": [
+      [
+        null,
+        null,
+        "ఆ",
+        "వ",
+        "ర",
+        "ణం"
+      ],
+      [
+        null,
+        null,
+        "గ",
+        null,
+        "థం",
+        null
+      ],
+      [
+        "సం",
+        null,
+        "మ",
+        null,
+        null,
+        null
+      ],
+      [
+        "గ",
+        "మ",
+        "నం",
+        null,
+        null,
+        null
+      ],
+      [
+        "మం",
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "tile_bank": [
+      "ఆ",
+      "గ",
+      "ణం",
+      "థం",
+      "నం",
+      "మ",
+      "మం",
+      "ర",
+      "వ",
+      "సం"
+    ],
+    "clues": [
+      {
+        "number": 1,
+        "direction": "across",
+        "row": 0,
+        "col": 2,
+        "word": "ఆవరణం",
+        "aksharas": [
+          "ఆ",
+          "వ",
+          "ర",
+          "ణం"
+        ],
+        "translit": "āvaraṇaṁ",
+        "clue_en": "Enclosure / surrounding premises",
+        "clue_te": "చుట్టూ ఆవరించి ఉన్న ప్రాంగణం",
+        "hint": "Starts with ఆ · 4 Aksharas (ఆ-వ-ర-ణం)",
+        "picture_emoji": "🏛️"
+      },
+      {
+        "number": 4,
+        "direction": "across",
+        "row": 3,
+        "col": 0,
+        "word": "గమనం",
+        "aksharas": [
+          "గ",
+          "మ",
+          "నం"
+        ],
+        "translit": "gamanaṁ",
+        "clue_en": "Motion / journey forward",
+        "clue_te": "నడక లేదా ప్రయాణం",
+        "hint": "Starts with గ · 3 Aksharas (గ-మ-నం)",
+        "picture_emoji": "🧭"
+      },
+      {
+        "number": 1,
+        "direction": "down",
+        "row": 0,
+        "col": 2,
+        "word": "ఆగమనం",
+        "aksharas": [
+          "ఆ",
+          "గ",
+          "మ",
+          "నం"
+        ],
+        "translit": "āgamanaṁ",
+        "clue_en": "Advent / arrival",
+        "clue_te": "ఒక చోటుకు రావడం",
+        "hint": "Starts with ఆ · 4 Aksharas (ఆ-గ-మ-నం)",
+        "picture_emoji": "🚪"
+      },
+      {
+        "number": 2,
+        "direction": "down",
+        "row": 0,
+        "col": 4,
+        "word": "రథం",
+        "aksharas": [
+          "ర",
+          "థం"
+        ],
+        "translit": "rathaṁ",
+        "clue_en": "Chariot",
+        "clue_te": "రాజులు ఎక్కే గుర్రపు బండి",
+        "hint": "Starts with ర · 2 Aksharas (ర-థం)",
+        "picture_emoji": "🛞"
+      },
+      {
+        "number": 3,
+        "direction": "down",
+        "row": 2,
+        "col": 0,
+        "word": "సంగమం",
+        "aksharas": [
+          "సం",
+          "గ",
+          "మం"
+        ],
+        "translit": "saṅgamaṁ",
+        "clue_en": "Confluence — meeting of rivers",
+        "clue_te": "రెండు నదులు కలిసే చోటు",
+        "hint": "Starts with సం · 3 Aksharas (సం-గ-మం)",
+        "picture_emoji": "🌊"
       }
     ]
   },
@@ -190,7 +1999,7 @@
         "translit": "pūṭa",
         "clue_en": "Time of day / mealtime",
         "clue_te": "రోజులోని భాగం",
-        "hint": "Ends with ట",
+        "hint": "Ends with ట · 2 Aksharas (పూ-ట)",
         "picture_emoji": "🌤️"
       },
       {
@@ -206,7 +2015,7 @@
         "translit": "pālu",
         "clue_en": "White healthy drink",
         "clue_te": "ఆవు ఇచ్చేది",
-        "hint": "Ends with లు",
+        "hint": "Ends with లు · 2 Aksharas (పా-లు)",
         "picture_emoji": "🥛"
       },
       {
@@ -222,7 +2031,7 @@
         "translit": "tōṭa",
         "clue_en": "Garden full of plants",
         "clue_te": "మొక్కలు ఉండే చోటు",
-        "hint": "Uses ఓత్వం (ో)",
+        "hint": "Uses ఓత్వం (ో) · 2 Aksharas (తో-ట)",
         "picture_emoji": "🌳"
       },
       {
@@ -238,7 +2047,7 @@
         "translit": "āṭa",
         "clue_en": "Fun game to play",
         "clue_te": "పిల్లలు ఆడేది",
-        "hint": "Ends with ట",
+        "hint": "Ends with ట · 2 Aksharas (ఆ-ట)",
         "picture_emoji": "⚽"
       },
       {
@@ -254,7 +2063,7 @@
         "translit": "pūlu",
         "clue_en": "Blossoms in a garden",
         "clue_te": "తోటలో విరిసేవి",
-        "hint": "Starts with పూ",
+        "hint": "Starts with పూ · 2 Aksharas (పూ-లు)",
         "picture_emoji": "🌸"
       },
       {
@@ -270,7 +2079,7 @@
         "translit": "pāṭa",
         "clue_en": "A melodious song",
         "clue_te": "వినడానికి ఇంపైనది",
-        "hint": "Uses దీర్ఘం (ా)",
+        "hint": "Uses దీర్ఘం (ా) · 2 Aksharas (పా-ట)",
         "picture_emoji": "🎵"
       }
     ]
@@ -376,7 +2185,7 @@
         "translit": "telugu",
         "clue_en": "Our sweet language ('Italian of the East')",
         "clue_te": "మన మాతృభాష",
-        "hint": "3 syllables",
+        "hint": "3 syllables · starts with తె",
         "picture_emoji": "📖"
       },
       {
@@ -391,9 +2200,9 @@
           "లు"
         ],
         "translit": "pagalu",
-        "clue_en": "Opposite of రాత్రి (night)",
+        "clue_en": "Daytime — opposite of night",
         "clue_te": "రాత్రికి వ్యతిరేక పదం",
-        "hint": "Ends with లు",
+        "hint": "Ends with లు · 3 syllables",
         "picture_emoji": "☀️"
       },
       {
@@ -426,9 +2235,9 @@
           "లు"
         ],
         "translit": "pustakālu",
-        "clue_en": "Plural of పుస్తకం (book)",
-        "clue_te": "పుస్తకం — బహువచనం",
-        "hint": "Ends with లు",
+        "clue_en": "Plural of book (బహువచనం)",
+        "clue_te": "చదివే గ్రంథాలు — బహువచనం",
+        "hint": "Ends with లు · 4 syllables",
         "picture_emoji": "📚"
       },
       {
@@ -443,9 +2252,9 @@
           "గు"
         ],
         "translit": "velugu",
-        "clue_en": "Light — opposite of చీకటి (darkness)",
+        "clue_en": "Light — opposite of darkness",
         "clue_te": "చీకటికి వ్యతిరేక పదం",
-        "hint": "Ends with గు",
+        "hint": "Ends with గు · 3 syllables",
         "picture_emoji": "💡"
       },
       {
@@ -462,7 +2271,7 @@
         "translit": "telupu",
         "clue_en": "Color white (adjective / విశేషణం)",
         "clue_te": "నలుపుకు వ్యతిరేక రంగు",
-        "hint": "Starts with తె",
+        "hint": "Starts with తె · 3 syllables",
         "picture_emoji": "⚪"
       },
       {
@@ -581,9 +2390,9 @@
           "ర్షి"
         ],
         "translit": "maharṣi",
-        "clue_en": "గుణ సంధి: మహా + ఋషి",
-        "clue_te": "మహా + ఋషి = ?",
-        "hint": "ఆ + ఋ = అర్",
+        "clue_en": "Great sage (Guna Sandhi)",
+        "clue_te": "గుణ సంధి: మహా + ఋషి = ?",
+        "hint": "ఆ + ఋ = అర్ · 3 syllables",
         "picture_emoji": "🧘"
       },
       {
@@ -599,9 +2408,9 @@
           "త్మ"
         ],
         "translit": "paramātma",
-        "clue_en": "సవర్ణదీర్ఘ సంధి: పరమ + ఆత్మ",
-        "clue_te": "పరమ + ఆత్మ = ?",
-        "hint": "అ + ఆ = ఆ",
+        "clue_en": "Savarna Dirgha Sandhi: Supreme Soul",
+        "clue_te": "సవర్ణదీర్ఘ సంధి: పరమ + ఆత్మ = ?",
+        "hint": "అ + ఆ = ఆ · 4 syllables",
         "picture_emoji": "✨"
       },
       {
@@ -618,9 +2427,9 @@
           "లు"
         ],
         "translit": "kaṣṭasukhālu",
-        "clue_en": "ద్వంద్వ సమాసం: కష్టమును సుఖమును",
-        "clue_te": "కష్టము మరియు సుఖము",
-        "hint": "Ends with లు",
+        "clue_en": "Dvandva Samasa: Hardships and joys",
+        "clue_te": "ద్వంద్వ సమాసం: కష్టము మరియు సుఖము",
+        "hint": "Ends with లు · 4 syllables",
         "picture_emoji": "⚖️"
       },
       {
@@ -637,9 +2446,9 @@
           "లు"
         ],
         "translit": "navarasālu",
-        "clue_en": "ద్విగు సమాసం: నవ (9) సంఖ్య గల రసాలు",
-        "clue_te": "తొమ్మిది రసాలు",
-        "hint": "Middle syllable ర",
+        "clue_en": "Dvigu Samasa: Nine classical emotions",
+        "clue_te": "ద్విగు సమాసం: తొమ్మిది రసాలు",
+        "hint": "Middle syllable ర · 4 syllables",
         "picture_emoji": "🎭"
       },
       {
@@ -654,9 +2463,9 @@
           "త్మ"
         ],
         "translit": "mahātma",
-        "clue_en": "Great soul: మహా + ఆత్మ",
-        "clue_te": "మహా + ఆత్మ = ?",
-        "hint": "Ends with త్మ",
+        "clue_en": "Great soul (Sandhi compound)",
+        "clue_te": "సవర్ణదీర్ఘ సంధి: మహా + ఆత్మ = ?",
+        "hint": "Ends with త్మ · 3 syllables",
         "picture_emoji": "🕊️"
       }
     ]
@@ -742,9 +2551,9 @@
           "మ"
         ],
         "translit": "upama",
-        "clue_en": "Simile figure of speech (పోలిక)",
+        "clue_en": "Simile figure of speech",
         "clue_te": "అందమైన పోలిక చెప్పే అలంకారం",
-        "hint": "Starts with ఉ",
+        "hint": "Starts with ఉ · 3 syllables",
         "picture_emoji": "🪞"
       },
       {
@@ -761,9 +2570,9 @@
           "ల"
         ],
         "translit": "campakamāla",
-        "clue_en": "Famous 21-syllable Telugu Vritta meter (న-జ-భ-జ-జ-జ-ర)",
+        "clue_en": "Famous 21-syllable Telugu Vritta meter",
         "clue_te": "21 అక్షరాల వృత్త పద్యం",
-        "hint": "Ends with మాల",
+        "hint": "Ends with మాల · 4 syllables",
         "picture_emoji": "📜"
       },
       {
@@ -780,9 +2589,9 @@
           "ల"
         ],
         "translit": "utpalamāla",
-        "clue_en": "Famous 20-syllable Telugu Vritta meter (భ-ర-న-భ-భ-ర-వ)",
+        "clue_en": "Famous 20-syllable Telugu Vritta meter",
         "clue_te": "20 అక్షరాల వృత్త పద్యం",
-        "hint": "Starts with ఉ",
+        "hint": "Starts with ఉ · 4 syllables",
         "picture_emoji": "🪷"
       },
       {
@@ -797,9 +2606,9 @@
           "కం"
         ],
         "translit": "rūpakaṁ",
-        "clue_en": "Metaphor figure of speech (అభేదం)",
+        "clue_en": "Metaphor figure of speech",
         "clue_te": "ఉపమేయ ఉపమానాలకు అభేదం",
-        "hint": "Contains ప",
+        "hint": "Contains ప · 3 syllables",
         "picture_emoji": "🎭"
       }
     ]

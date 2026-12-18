@@ -64,7 +64,10 @@ def test_learning_graph_dag_integrity() -> None:
 
 def test_crosswords_valid_akshara_grids() -> None:
     puzzles = build_crosswords()
-    assert [p["level"] for p in puzzles] == [1, 2, 3, 4, 5]
+    levels = {p["level"] for p in puzzles}
+    assert levels == {1, 2, 3, 4, 5}, f"Expected levels 1..5, got {levels}"
+    beginner_puzzles = [p for p in puzzles if p["level"] == 1]
+    assert len(beginner_puzzles) >= 10, f"Expected >= 10 beginner puzzles, got {len(beginner_puzzles)}"
 
     for p in puzzles:
         grid = p["grid"]
@@ -75,13 +78,20 @@ def test_crosswords_valid_akshara_grids() -> None:
 
         # Verify Level 1 truly has zero gunintalu or ottulu
         if p["level"] == 1:
+            assert len(p["clues"]) >= 5, f"Beginner puzzle {p['id']} should place >= 5 words"
             for clue in p["clues"]:
                 assert not has_gunintam_or_ottu(clue["word"]), (
                     f"Level 1 word {clue['word']} should not have gunintalu/ottulu"
                 )
 
-        # Verify every clue matches the grid cell-by-cell
+        # Verify every clue matches the grid cell-by-cell and never leaks the answer word
         for clue in p["clues"]:
+            assert clue["word"] not in clue["clue_en"], (
+                f"Clue EN leaks answer {clue['word']} in {p['id']}"
+            )
+            assert clue["word"] not in clue["clue_te"], (
+                f"Clue TE leaks answer {clue['word']} in {p['id']}"
+            )
             dr, dc = (0, 1) if clue["direction"] == "across" else (1, 0)
             aks = tokenize_aksharas(clue["word"])
             assert aks == clue["aksharas"]

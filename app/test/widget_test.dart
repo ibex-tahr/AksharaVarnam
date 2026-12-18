@@ -1,5 +1,6 @@
 import 'package:akshara_telugu/core/data/curriculum_repository.dart';
 import 'package:akshara_telugu/core/roles/role_models.dart';
+import 'package:akshara_telugu/features/games/crossword_game_screen.dart';
 import 'package:akshara_telugu/features/handwriting/handwriting_pad.dart';
 import 'package:akshara_telugu/main.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -16,7 +17,8 @@ void main() {
     final bundle = await tester.runAsync(() => CurriculumRepository().loadAll());
     expect(bundle, isNotNull);
     expect(bundle!.graphNodes.length, 30);
-    expect(bundle.crosswords.length, 5);
+    expect(bundle.crosswords.length, 16);
+    expect(bundle.crosswords.where((p) => p.level == 1).length, 12);
     expect(bundle.grammarLabs.sentenceTrain.length, greaterThanOrEqualTo(5));
     expect(bundle.grammarLabs.sandhiNinja.length, greaterThanOrEqualTo(5));
 
@@ -174,5 +176,53 @@ void main() {
     await tester.tap(find.text('Undo'));
     await tester.pump();
     expect(find.text('Strokes: 2'), findsOneWidget);
+  });
+
+  testWidgets(
+      'CrosswordGameScreen hides letter hints by default and reveals them only when tapped',
+      (WidgetTester tester) async {
+    SharedPreferences.setMockInitialValues({});
+    final bundle = await tester.runAsync(() => CurriculumRepository().loadAll());
+    expect(bundle, isNotNull);
+
+    final firstPuzzle = bundle!.crosswords.first;
+    final firstClue = firstPuzzle.clues.first;
+    final clueKey = '${firstClue.direction}_${firstClue.number}';
+
+    await tester.pumpWidget(
+      ProviderScope(
+        child: MaterialApp(
+          home: Scaffold(
+            body: CrosswordGameScreen(puzzles: bundle.crosswords),
+          ),
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+
+    // Beginner Sarala Padalu level tab shows all 12 sets
+    expect(find.text('Beginner · Sarala Padalu (12)'), findsOneWidget);
+
+    // Scroll down to the first clue card
+    final hintBtn = find.byKey(Key('clue_hint_btn_$clueKey'));
+    await tester.scrollUntilVisible(
+      hintBtn,
+      200,
+      scrollable: find.byType(Scrollable).first,
+    );
+    await tester.pumpAndSettle();
+
+    // Clue letter hint MUST be hidden initially
+    expect(find.text('💡 Hint: ${firstClue.hint}'), findsNothing);
+
+    // Tapping Hint reveals the hint box
+    await tester.tap(hintBtn);
+    await tester.pumpAndSettle();
+    expect(find.text('💡 Hint: ${firstClue.hint}'), findsOneWidget);
+
+    // Tapping Hide hides it again
+    await tester.tap(hintBtn);
+    await tester.pumpAndSettle();
+    expect(find.text('💡 Hint: ${firstClue.hint}'), findsNothing);
   });
 }
