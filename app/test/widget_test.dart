@@ -1,8 +1,10 @@
 import 'package:akshara_telugu/core/data/curriculum_repository.dart';
 import 'package:akshara_telugu/core/roles/role_models.dart';
+import 'package:akshara_telugu/features/handwriting/handwriting_pad.dart';
 import 'package:akshara_telugu/main.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
@@ -125,5 +127,52 @@ void main() {
     expect(entries!.length, greaterThan(10000));
     expect(entries.where((e) => e.quizReady).length, greaterThan(5000));
     container.dispose();
+  });
+
+  testWidgets('TeluguHandwritingPad captures multiple strokes after lifting inside ListView',
+      (WidgetTester tester) async {
+    await tester.pumpWidget(
+      MaterialApp(
+        home: Scaffold(
+          body: ListView(
+            children: const [
+              TeluguHandwritingPad(targetGlyph: 'ప', transliteration: 'pa'),
+            ],
+          ),
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+
+    expect(find.text('Strokes: 0'), findsOneWidget);
+    final canvasCenter =
+        tester.getCenter(find.byKey(const Key('telugu_handwriting_canvas')));
+
+    // Stroke 1 (vertical drag)
+    final g1 = await tester.startGesture(canvasCenter + const Offset(-40, -30));
+    await g1.moveBy(const Offset(0, 60));
+    await g1.up();
+    await tester.pump();
+    expect(find.text('Strokes: 1'), findsOneWidget);
+
+    // Lift and draw Stroke 2 (horizontal + curve)
+    final g2 = await tester.startGesture(canvasCenter + const Offset(-10, -20));
+    await g2.moveBy(const Offset(45, 25));
+    await g2.up();
+    await tester.pump();
+    expect(find.text('Strokes: 2'), findsOneWidget);
+
+    // Lift and draw Stroke 3 (talakattu checkmark)
+    final g3 = await tester.startGesture(canvasCenter + const Offset(10, -40));
+    await g3.moveBy(const Offset(12, 14));
+    await g3.moveBy(const Offset(18, -12));
+    await g3.up();
+    await tester.pump();
+    expect(find.text('Strokes: 3'), findsOneWidget);
+
+    // Undo removes only the last stroke
+    await tester.tap(find.text('Undo'));
+    await tester.pump();
+    expect(find.text('Strokes: 2'), findsOneWidget);
   });
 }

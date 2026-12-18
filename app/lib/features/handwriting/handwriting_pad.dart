@@ -1,20 +1,27 @@
+import 'package:flutter/gestures.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/theme/app_theme.dart';
 
 /// Interactive 4-line guided Telugu handwriting canvas with ghost glyph guide,
-/// touch/stylus/mouse stroke capture, and instant local coverage feedback.
+/// multi-stroke touch/Apple Pencil/mouse capture, and instant proportion scoring.
+///
+/// Uses raw [Listener] pointer tracking + [EagerGestureRecognizer] so lifting
+/// and drawing multiple strokes (e.g., base curve + talakattu + vowel marks)
+/// works smoothly inside scrollable views on iPadOS Safari, Mac, and mobile.
 class TeluguHandwritingPad extends StatefulWidget {
   const TeluguHandwritingPad({
     super.key,
     required this.targetGlyph,
     this.transliteration = '',
     this.onScored,
+    this.onDrawingChanged,
   });
 
   final String targetGlyph;
   final String transliteration;
   final ValueChanged<int>? onScored;
+  final ValueChanged<bool>? onDrawingChanged;
 
   @override
   State<TeluguHandwritingPad> createState() => _TeluguHandwritingPadState();
@@ -23,6 +30,7 @@ class TeluguHandwritingPad extends StatefulWidget {
 class _TeluguHandwritingPadState extends State<TeluguHandwritingPad> {
   final List<List<Offset>> _strokes = [];
   List<Offset> _activeStroke = [];
+  int? _activePointerId;
   bool _showGuide = true;
   int? _lastScore;
 
@@ -38,8 +46,10 @@ class _TeluguHandwritingPadState extends State<TeluguHandwritingPad> {
     setState(() {
       _strokes.clear();
       _activeStroke = [];
+      _activePointerId = null;
       _lastScore = null;
     });
+    widget.onDrawingChanged?.call(false);
   }
 
   void _undo() {
@@ -50,8 +60,46 @@ class _TeluguHandwritingPadState extends State<TeluguHandwritingPad> {
     });
   }
 
+  Offset _clampToCanvas(Offset pos, Size size) => Offset(
+        pos.dx.clamp(0.0, size.width),
+        pos.dy.clamp(0.0, size.height),
+      );
+
+  void _onPointerDown(PointerDownEvent event, Size canvasSize) {
+    if (_activePointerId != null) return;
+    setState(() {
+      _activePointerId = event.pointer;
+      _activeStroke = [_clampToCanvas(event.localPosition, canvasSize)];
+      _lastScore = null;
+    });
+    widget.onDrawingChanged?.call(true);
+  }
+
+  void _onPointerMove(PointerMoveEvent event, Size canvasSize) {
+    if (event.pointer != _activePointerId) return;
+    final pt = _clampToCanvas(event.localPosition, canvasSize);
+    if (_activeStroke.isNotEmpty && (_activeStroke.last - pt).distance < 1.5) {
+      return;
+    }
+    setState(() {
+      _activeStroke = [..._activeStroke, pt];
+    });
+  }
+
+  void _commitActiveStroke(int pointerId) {
+    if (pointerId != _activePointerId) return;
+    setState(() {
+      if (_activeStroke.isNotEmpty) {
+        _strokes.add(List<Offset>.from(_activeStroke));
+      }
+      _activeStroke = [];
+      _activePointerId = null;
+    });
+    widget.onDrawingChanged?.call(false);
+  }
+
   /// Computes a fast offline geometric practice score (0..100) based on stroke
-  /// count, spatial balance inside the central writing zone, and stroke smoothness.
+  /// count, spatial balance inside the central writing zone, and stroke coverage.
   void _evaluateDrawing(Size canvasSize) {
     final allPoints = [
       for (final s in _strokes) ...s,
@@ -80,7 +128,7 @@ class _TeluguHandwritingPadState extends State<TeluguHandwritingPad> {
 
     final sizeScore = (widthRatio >= 0.18 && heightRatio >= 0.25) ? 45 : 25;
     final centerPenalty = ((centerX - 0.5).abs() + (centerY - 0.5).abs()) * 45;
-    final strokeScore = (_strokes.length <= 5 ? 45 : 35);
+    final strokeScore = (_strokes.length <= 6 ? 45 : 35);
     final score = (sizeScore + strokeScore + 10 - centerPenalty)
         .round()
         .clamp(40, 98);
@@ -91,13 +139,18 @@ class _TeluguHandwritingPadState extends State<TeluguHandwritingPad> {
 
   @override
   Widget build(BuildContext context) {
+    final totalStrokes = _strokes.length + (_activeStroke.isNotEmpty ? 1 : 0);
+
     return Card(
       child: Padding(
         padding: const EdgeInsets.all(14),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            Row(
+            Wrap(
+              spacing: 8,
+              runSpacing: 6,
+              crossAxisAlignment: WrapCrossAlignment.center,
               children: [
                 Text(
                   'రాయండి — Practice "${widget.targetGlyph}"',
@@ -106,14 +159,15 @@ class _TeluguHandwritingPadState extends State<TeluguHandwritingPad> {
                         color: AppTheme.deepIndigo,
                       ),
                 ),
-                if (widget.transliteration.isNotEmpty) ...[
-                  const SizedBox(width: 8),
+                if (widget.transliteration.isNotEmpty)
                   Chip(
                     label: Text(widget.transliteration),
                     visualDensity: VisualDensity.compact,
                   ),
-                ],
-                const Spacer(),
+                Chip(
+                  label: Text('Strokes: $totalStrokes'),
+                  visualDensity: VisualDensity.compact,
+                ),
                 FilterChip(
                   label: const Text('Guide'),
                   selected: _showGuide,
@@ -124,7 +178,7 @@ class _TeluguHandwritingPadState extends State<TeluguHandwritingPad> {
             const SizedBox(height: 10),
             LayoutBuilder(
               builder: (context, constraints) {
-                final canvasSize = Size(constraints.maxWidth, 210);
+                final canvasSize = Size(constraints.maxWidth, 230);
                 return Column(
                   children: [
                     Container(
@@ -134,58 +188,57 @@ class _TeluguHandwritingPadState extends State<TeluguHandwritingPad> {
                         color: AppTheme.warmIvory,
                         borderRadius: BorderRadius.circular(14),
                         border: Border.all(
-                          color: AppTheme.deepIndigo.withValues(alpha: 0.2),
-                          width: 1.5,
+                          color: _activePointerId != null
+                              ? AppTheme.terracotta
+                              : AppTheme.deepIndigo.withValues(alpha: 0.25),
+                          width: _activePointerId != null ? 2.2 : 1.5,
                         ),
                       ),
                       child: ClipRRect(
                         borderRadius: BorderRadius.circular(14),
-                        child: GestureDetector(
-                          onPanStart: (details) {
-                            setState(() {
-                              _activeStroke = [details.localPosition];
-                            });
+                        child: RawGestureDetector(
+                          behavior: HitTestBehavior.opaque,
+                          gestures: <Type, GestureRecognizerFactory>{
+                            EagerGestureRecognizer:
+                                GestureRecognizerFactoryWithHandlers<
+                                    EagerGestureRecognizer>(
+                              () => EagerGestureRecognizer(),
+                              (_) {},
+                            ),
                           },
-                          onPanUpdate: (details) {
-                            setState(() {
-                              _activeStroke = [
-                                ..._activeStroke,
-                                details.localPosition
-                              ];
-                            });
-                          },
-                          onPanEnd: (_) {
-                            setState(() {
-                              if (_activeStroke.isNotEmpty) {
-                                _strokes.add(_activeStroke);
-                              }
-                              _activeStroke = [];
-                            });
-                          },
-                          child: Stack(
-                            alignment: Alignment.center,
-                            children: [
-                              if (_showGuide)
-                                IgnorePointer(
-                                  child: Text(
-                                    widget.targetGlyph,
-                                    style: TextStyle(
-                                      fontSize: 120,
-                                      height: 1.25,
-                                      color: AppTheme.deepIndigo
-                                          .withValues(alpha: 0.14),
-                                      fontWeight: FontWeight.w500,
+                          child: Listener(
+                            key: const Key('telugu_handwriting_canvas'),
+                            behavior: HitTestBehavior.opaque,
+                            onPointerDown: (e) => _onPointerDown(e, canvasSize),
+                            onPointerMove: (e) => _onPointerMove(e, canvasSize),
+                            onPointerUp: (e) => _commitActiveStroke(e.pointer),
+                            onPointerCancel: (e) =>
+                                _commitActiveStroke(e.pointer),
+                            child: Stack(
+                              alignment: Alignment.center,
+                              children: [
+                                if (_showGuide)
+                                  IgnorePointer(
+                                    child: Text(
+                                      widget.targetGlyph,
+                                      style: TextStyle(
+                                        fontSize: 128,
+                                        height: 1.25,
+                                        color: AppTheme.deepIndigo
+                                            .withValues(alpha: 0.14),
+                                        fontWeight: FontWeight.w500,
+                                      ),
                                     ),
                                   ),
+                                CustomPaint(
+                                  size: canvasSize,
+                                  painter: _HandwritingPainter(
+                                    strokes: _strokes,
+                                    activeStroke: _activeStroke,
+                                  ),
                                 ),
-                              CustomPaint(
-                                size: canvasSize,
-                                painter: _HandwritingPainter(
-                                  strokes: _strokes,
-                                  activeStroke: _activeStroke,
-                                ),
-                              ),
-                            ],
+                              ],
+                            ),
                           ),
                         ),
                       ),
@@ -209,7 +262,8 @@ class _TeluguHandwritingPadState extends State<TeluguHandwritingPad> {
                           onPressed: _strokes.isEmpty
                               ? null
                               : () => _evaluateDrawing(canvasSize),
-                          icon: const Icon(Icons.check_circle_outline, size: 18),
+                          icon:
+                              const Icon(Icons.check_circle_outline, size: 18),
                           label: const Text('Check Stroke'),
                         ),
                       ],
@@ -278,22 +332,29 @@ class _HandwritingPainter extends CustomPainter {
 
     final inkPaint = Paint()
       ..color = AppTheme.terracotta
-      ..strokeWidth = 7.0
+      ..strokeWidth = 6.5
       ..strokeCap = StrokeCap.round
       ..strokeJoin = StrokeJoin.round
       ..style = PaintingStyle.stroke;
 
+    final dotPaint = Paint()
+      ..color = AppTheme.terracotta
+      ..style = PaintingStyle.fill;
+
     void drawStroke(List<Offset> pts) {
       if (pts.isEmpty) return;
       if (pts.length == 1) {
-        canvas.drawCircle(pts.first, 3.5, inkPaint..style = PaintingStyle.fill);
-        inkPaint.style = PaintingStyle.stroke;
+        canvas.drawCircle(pts.first, 3.5, dotPaint);
         return;
       }
       final path = Path()..moveTo(pts.first.dx, pts.first.dy);
       for (var i = 1; i < pts.length; i++) {
-        path.lineTo(pts[i].dx, pts[i].dy);
+        final prev = pts[i - 1];
+        final curr = pts[i];
+        final mid = Offset((prev.dx + curr.dx) / 2, (prev.dy + curr.dy) / 2);
+        path.quadraticBezierTo(prev.dx, prev.dy, mid.dx, mid.dy);
       }
+      path.lineTo(pts.last.dx, pts.last.dy);
       canvas.drawPath(path, inkPaint);
     }
 

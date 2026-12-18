@@ -25,6 +25,7 @@ class _ScriptLabScreenState extends ConsumerState<ScriptLabScreen> {
   int _selectedConsonantIdx = 0;
   int _selectedPadabandhamIdx = 0;
   final List<int> _tappedBoxIndices = [];
+  bool _isDrawingCanvas = false;
 
   @override
   Widget build(BuildContext context) {
@@ -33,6 +34,9 @@ class _ScriptLabScreenState extends ConsumerState<ScriptLabScreen> {
     final varna = widget.bundle.varnamala;
 
     return ListView(
+      physics: _isDrawingCanvas
+          ? const NeverScrollableScrollPhysics()
+          : const AlwaysScrollableScrollPhysics(),
       padding: const EdgeInsets.all(16),
       children: [
         SegmentedButton<int>(
@@ -167,6 +171,8 @@ class _ScriptLabScreenState extends ConsumerState<ScriptLabScreen> {
           TeluguHandwritingPad(
             targetGlyph: _selectedGlyph,
             transliteration: _selectedTranslit,
+            onDrawingChanged: (drawing) =>
+                setState(() => _isDrawingCanvas = drawing),
             onScored: (score) {
               ref.read(progressProvider.notifier).recordReview(
                     'glyph_$_selectedGlyph',
