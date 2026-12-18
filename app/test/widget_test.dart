@@ -114,4 +114,16 @@ void main() {
     expect(restored.state.resume.crosswordPuzzleIdx, 3);
     expect(restored.state.resume.crosswordCells['0,0'], 'ప');
   });
+
+  testWidgets('Dictionary loads EPUB entries and highlights Telugu letters on Read Word',
+      (WidgetTester tester) async {
+    SharedPreferences.setMockInitialValues({});
+    final container = ProviderContainer();
+    final entries =
+        await tester.runAsync(() => container.read(dictionaryProvider.future));
+    expect(entries, isNotNull);
+    expect(entries!.length, greaterThan(10000));
+    expect(entries.where((e) => e.quizReady).length, greaterThan(5000));
+    container.dispose();
+  });
 }

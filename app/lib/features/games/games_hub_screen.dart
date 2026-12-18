@@ -3,14 +3,15 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../core/data/curriculum_models.dart';
 import '../../core/data/curriculum_repository.dart';
+import '../dictionary/dictionary_screen.dart';
 import '../grammar/grammar_labs_screen.dart';
 import 'akshara_rain_game.dart';
 import 'crossword_game_screen.dart';
 import 'picture_word_game_screen.dart';
 
-/// Unified Games & Grammar Labs Hub:
-/// Crosswords (L1–5), Picture–Word Match (+ Publisher live cards), Akshara Rain,
-/// and Grade 3–10 Grammar Labs (Sentence Train, Sandhi Ninja, Verbs, Chandassu).
+/// Unified Games, Dictionary & Grammar Labs Hub:
+/// Crosswords (L1–5), Picture–Word Match, Dictionary & Random 4-Option Quiz,
+/// Akshara Rain, and Grade 3–10 Grammar Labs.
 class GamesHubScreen extends ConsumerStatefulWidget {
   const GamesHubScreen({super.key, required this.bundle});
 
@@ -51,11 +52,16 @@ class _GamesHubScreenState extends ConsumerState<GamesHubScreen> {
                 ),
                 ButtonSegment(
                   value: 2,
+                  label: Text('Dictionary & Quiz'),
+                  icon: Icon(Icons.menu_book),
+                ),
+                ButtonSegment(
+                  value: 3,
                   label: Text('Akshara Rain'),
                   icon: Icon(Icons.water_drop_outlined),
                 ),
                 ButtonSegment(
-                  value: 3,
+                  value: 4,
                   label: Text('Grammar Labs'),
                   icon: Icon(Icons.auto_stories),
                 ),
@@ -70,7 +76,8 @@ class _GamesHubScreenState extends ConsumerState<GamesHubScreen> {
                         activityLabel: switch (s.first) {
                           0 => 'Games · Telugu Akshara Crosswords',
                           1 => 'Games · Match Picture to Word',
-                          2 => 'Games · Akshara Rain',
+                          2 => 'Dictionary & Random 4-Option Quiz',
+                          3 => 'Games · Akshara Rain',
                           _ => 'Grammar Labs · Sentence Train & Sandhi',
                         },
                       ),
@@ -83,7 +90,8 @@ class _GamesHubScreenState extends ConsumerState<GamesHubScreen> {
           child: switch (_selectedGame) {
             0 => CrosswordGameScreen(puzzles: widget.bundle.crosswords),
             1 => PictureWordGameScreen(cards: mergedPictureWords),
-            2 => AksharaRainGame(varnamala: widget.bundle.varnamala),
+            2 => const DictionaryScreen(),
+            3 => AksharaRainGame(varnamala: widget.bundle.varnamala),
             _ => GrammarLabsScreen(labs: widget.bundle.grammarLabs),
           },
         ),

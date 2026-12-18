@@ -7,6 +7,7 @@ import 'core/services/app_update_service.dart';
 import 'core/theme/app_theme.dart';
 import 'features/ai_copilot/ai_copilot_screen.dart';
 import 'features/assessments/four_skill_test_screen.dart';
+import 'features/dictionary/dictionary_screen.dart';
 import 'features/games/games_hub_screen.dart';
 import 'features/learning_graph/learning_graph_screen.dart';
 import 'features/script_lab/script_lab_screen.dart';
@@ -84,6 +85,24 @@ class _AksharaHomeShellState extends ConsumerState<AksharaHomeShell> {
           ],
         ),
         actions: [
+          Tooltip(
+            message: 'English → Telugu Dictionary & Random Quiz',
+            child: IconButton(
+              onPressed: () {
+                Navigator.of(context).push(
+                  MaterialPageRoute<void>(
+                    builder: (_) => Scaffold(
+                      appBar: AppBar(
+                        title: const Text('నిఘంటువు — English → Telugu'),
+                      ),
+                      body: const DictionaryScreen(),
+                    ),
+                  ),
+                );
+              },
+              icon: const Icon(Icons.menu_book_outlined, size: 22),
+            ),
+          ),
           Tooltip(
             message: 'Active Role (tap Roles tab to switch)',
             child: ActionChip(

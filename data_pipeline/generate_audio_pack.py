@@ -68,6 +68,13 @@ def collect_telugu_phrases() -> Set[str]:
     for ch in labs["chandassu_and_alankaram"]:
         phrases.add(ch["sample_te"])
 
+    dict_path = CURR_DIR / "dictionary_en_te.json"
+    if dict_path.exists():
+        from extract_epub_dictionary import CORE_EVERYDAY_WORDS
+
+        for _, te_word, _ in CORE_EVERYDAY_WORDS:
+            phrases.add(te_word)
+
     return {p.strip() for p in phrases if p and p.strip()}
 
 

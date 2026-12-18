@@ -476,6 +476,15 @@ final curriculumProvider = FutureProvider<CurriculumBundle>((ref) async {
   return CurriculumRepository().loadAll();
 });
 
+final dictionaryProvider = FutureProvider<List<DictionaryEntry>>((ref) async {
+  final raw =
+      await rootBundle.loadString('assets/curriculum/dictionary_en_te.json');
+  final decoded = jsonDecode(raw) as List;
+  return decoded
+      .map((e) => DictionaryEntry.fromJson(e as Map<String, dynamic>))
+      .toList();
+});
+
 final progressProvider =
     StateNotifierProvider<ProgressNotifier, LearnerProgressState>((ref) {
   return ProgressNotifier();

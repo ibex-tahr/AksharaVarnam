@@ -632,6 +632,27 @@ class GrammarLabsData {
       );
 }
 
+class DictionaryEntry {
+  const DictionaryEntry({
+    required this.en,
+    required this.te,
+    required this.meanings,
+    required this.quizReady,
+  });
+
+  final String en;
+  final String te;
+  final String meanings;
+  final bool quizReady;
+
+  factory DictionaryEntry.fromJson(Map<String, dynamic> j) => DictionaryEntry(
+        en: j['en'] as String,
+        te: j['te'] as String,
+        meanings: (j['m'] as String?) ?? (j['te'] as String),
+        quizReady: (j['q'] as int?) == 1,
+      );
+}
+
 class CurriculumBundle {
   const CurriculumBundle({
     required this.graphNodes,
