@@ -52,12 +52,12 @@ jobs:
           BUILT_AT="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
           flutter build web --release \
             --base-href "/AksharaVarnam/" \
-            --dart-define=APP_VERSION=0.6.0 \
+            --dart-define=APP_VERSION=0.7.0 \
             --dart-define=APP_BUILD_ID="$SHORT_SHA"
           sed -i "s/flutter_bootstrap.js/flutter_bootstrap.js?v=$SHORT_SHA/g" build/web/index.html
           cat > build/web/version.json <<EOF
           {
-            "version": "0.6.0",
+            "version": "0.7.0",
             "build": "$SHORT_SHA",
             "builtAt": "$BUILT_AT"
           }

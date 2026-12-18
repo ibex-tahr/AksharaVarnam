@@ -22,6 +22,8 @@ class CurriculumRepository {
         await rootBundle.loadString('assets/curriculum/crosswords.json');
     final pwRaw =
         await rootBundle.loadString('assets/curriculum/picture_words.json');
+    final tbPwRaw = await rootBundle
+        .loadString('assets/curriculum/textbook_picture_quiz.json');
     final assessRaw =
         await rootBundle.loadString('assets/curriculum/assessments.json');
     final grammarRaw =
@@ -35,9 +37,13 @@ class CurriculumRepository {
     final crosswords = (jsonDecode(cwRaw) as List)
         .map((e) => CrosswordPuzzle.fromJson(e as Map<String, dynamic>))
         .toList();
-    final pictureWords = (jsonDecode(pwRaw) as List)
+    final textbookPictureWords = (jsonDecode(tbPwRaw) as List)
+        .map((e) => PictureWordCard.fromTextbookJson(e as Map<String, dynamic>))
+        .toList();
+    final basePictureWords = (jsonDecode(pwRaw) as List)
         .map((e) => PictureWordCard.fromJson(e as Map<String, dynamic>))
         .toList();
+    final pictureWords = [...textbookPictureWords, ...basePictureWords];
     final assessments = (jsonDecode(assessRaw) as List)
         .map((e) => AssessmentPack.fromJson(e as Map<String, dynamic>))
         .toList();

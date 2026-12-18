@@ -37,6 +37,12 @@ def collect_telugu_phrases() -> Set[str]:
     for pw in pws:
         phrases.add(pw["word"])
 
+    tb_pw_path = CURR_DIR / "textbook_picture_quiz.json"
+    if tb_pw_path.exists():
+        tb_pws = json.loads(tb_pw_path.read_text(encoding="utf-8"))
+        for item in tb_pws:
+            phrases.add(item["word"])
+
     cws = json.loads((CURR_DIR / "crosswords.json").read_text(encoding="utf-8"))
     for cw in cws:
         for cl in cw["clues"]:

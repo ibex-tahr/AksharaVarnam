@@ -1,0 +1,1427 @@
+[
+  {
+    "id": "tb1_01",
+    "page": 10,
+    "letter": "అ",
+    "section": "అచ్చులు (Vowels)",
+    "word": "అమ్మ",
+    "translit": "amma",
+    "meaning": "Mother",
+    "image_asset": "assets/textbook_pictures/tb_p10_01.webp",
+    "trap_words": [
+      "అరటి",
+      "ఆవు",
+      "ఆకు"
+    ]
+  },
+  {
+    "id": "tb1_02",
+    "page": 10,
+    "letter": "అ",
+    "section": "అచ్చులు (Vowels)",
+    "word": "అరటి",
+    "translit": "araṭi",
+    "meaning": "Banana",
+    "image_asset": "assets/textbook_pictures/tb_p10_02.webp",
+    "trap_words": [
+      "అమ్మ",
+      "ఆవు",
+      "ఆకు"
+    ]
+  },
+  {
+    "id": "tb1_03",
+    "page": 10,
+    "letter": "ఆ",
+    "section": "అచ్చులు (Vowels)",
+    "word": "ఆవు",
+    "translit": "āvu",
+    "meaning": "Cow",
+    "image_asset": "assets/textbook_pictures/tb_p10_03.webp",
+    "trap_words": [
+      "ఆకు",
+      "అమ్మ",
+      "అరటి"
+    ]
+  },
+  {
+    "id": "tb1_04",
+    "page": 10,
+    "letter": "ఆ",
+    "section": "అచ్చులు (Vowels)",
+    "word": "ఆకు",
+    "translit": "āku",
+    "meaning": "Leaf",
+    "image_asset": "assets/textbook_pictures/tb_p10_04.webp",
+    "trap_words": [
+      "ఆవు",
+      "అమ్మ",
+      "అరటి"
+    ]
+  },
+  {
+    "id": "tb1_05",
+    "page": 10,
+    "letter": "ఇ",
+    "section": "అచ్చులు (Vowels)",
+    "word": "ఇల్లు",
+    "translit": "illu",
+    "meaning": "House",
+    "image_asset": "assets/textbook_pictures/tb_p10_05.webp",
+    "trap_words": [
+      "ఇటుక",
+      "అమ్మ",
+      "అరటి"
+    ]
+  },
+  {
+    "id": "tb1_06",
+    "page": 10,
+    "letter": "ఇ",
+    "section": "అచ్చులు (Vowels)",
+    "word": "ఇటుక",
+    "translit": "iṭuka",
+    "meaning": "Brick",
+    "image_asset": "assets/textbook_pictures/tb_p10_06.webp",
+    "trap_words": [
+      "ఇల్లు",
+      "అమ్మ",
+      "అరటి"
+    ]
+  },
+  {
+    "id": "tb1_07",
+    "page": 10,
+    "letter": "ఈ",
+    "section": "అచ్చులు (Vowels)",
+    "word": "ఈల",
+    "translit": "īla",
+    "meaning": "Whistle",
+    "image_asset": "assets/textbook_pictures/tb_p10_07.webp",
+    "trap_words": [
+      "ఈగ",
+      "అమ్మ",
+      "అరటి"
+    ]
+  },
+  {
+    "id": "tb1_08",
+    "page": 10,
+    "letter": "ఈ",
+    "section": "అచ్చులు (Vowels)",
+    "word": "ఈగ",
+    "translit": "īga",
+    "meaning": "Housefly",
+    "image_asset": "assets/textbook_pictures/tb_p10_08.webp",
+    "trap_words": [
+      "ఈల",
+      "అమ్మ",
+      "అరటి"
+    ]
+  },
+  {
+    "id": "tb1_09",
+    "page": 11,
+    "letter": "ఉ",
+    "section": "అచ్చులు (Vowels)",
+    "word": "ఉడత",
+    "translit": "uḍata",
+    "meaning": "Squirrel",
+    "image_asset": "assets/textbook_pictures/tb_p11_01.webp",
+    "trap_words": [
+      "ఉట్టి",
+      "ఊయల",
+      "ఊడ"
+    ]
+  },
+  {
+    "id": "tb1_10",
+    "page": 11,
+    "letter": "ఉ",
+    "section": "అచ్చులు (Vowels)",
+    "word": "ఉట్టి",
+    "translit": "uṭṭi",
+    "meaning": "Hanging pot sling",
+    "image_asset": "assets/textbook_pictures/tb_p11_02.webp",
+    "trap_words": [
+      "ఉడత",
+      "ఊయల",
+      "ఊడ"
+    ]
+  },
+  {
+    "id": "tb1_11",
+    "page": 11,
+    "letter": "ఊ",
+    "section": "అచ్చులు (Vowels)",
+    "word": "ఊయల",
+    "translit": "ūyala",
+    "meaning": "Cradle / Swing",
+    "image_asset": "assets/textbook_pictures/tb_p11_03.webp",
+    "trap_words": [
+      "ఊడ",
+      "ఉడత",
+      "ఉట్టి"
+    ]
+  },
+  {
+    "id": "tb1_12",
+    "page": 11,
+    "letter": "ఊ",
+    "section": "అచ్చులు (Vowels)",
+    "word": "ఊడ",
+    "translit": "ūḍa",
+    "meaning": "Banyan aerial root",
+    "image_asset": "assets/textbook_pictures/tb_p11_04.webp",
+    "trap_words": [
+      "ఊయల",
+      "ఉడత",
+      "ఉట్టి"
+    ]
+  },
+  {
+    "id": "tb1_13",
+    "page": 11,
+    "letter": "ఋ",
+    "section": "అచ్చులు (Vowels)",
+    "word": "ఋషి",
+    "translit": "ṛṣi",
+    "meaning": "Sage",
+    "image_asset": "assets/textbook_pictures/tb_p11_05.webp",
+    "trap_words": [
+      "ఋక్షం",
+      "ఉడత",
+      "ఉట్టి"
+    ]
+  },
+  {
+    "id": "tb1_14",
+    "page": 11,
+    "letter": "ఋ",
+    "section": "అచ్చులు (Vowels)",
+    "word": "ఋక్షం",
+    "translit": "ṛkṣaṁ",
+    "meaning": "Bear",
+    "image_asset": "assets/textbook_pictures/tb_p11_06.webp",
+    "trap_words": [
+      "ఋషి",
+      "ఉడత",
+      "ఉట్టి"
+    ]
+  },
+  {
+    "id": "tb1_15",
+    "page": 11,
+    "letter": "ఎ",
+    "section": "అచ్చులు (Vowels)",
+    "word": "ఎలుక",
+    "translit": "eluka",
+    "meaning": "Mouse",
+    "image_asset": "assets/textbook_pictures/tb_p11_07.webp",
+    "trap_words": [
+      "ఎద్దు",
+      "ఉడత",
+      "ఉట్టి"
+    ]
+  },
+  {
+    "id": "tb1_16",
+    "page": 11,
+    "letter": "ఎ",
+    "section": "అచ్చులు (Vowels)",
+    "word": "ఎద్దు",
+    "translit": "eddu",
+    "meaning": "Ox / Bull",
+    "image_asset": "assets/textbook_pictures/tb_p11_08.webp",
+    "trap_words": [
+      "ఎలుక",
+      "ఉడత",
+      "ఉట్టి"
+    ]
+  },
+  {
+    "id": "tb1_17",
+    "page": 11,
+    "letter": "ఏ",
+    "section": "అచ్చులు (Vowels)",
+    "word": "ఏనుగు",
+    "translit": "ēnugu",
+    "meaning": "Elephant",
+    "image_asset": "assets/textbook_pictures/tb_p11_09.webp",
+    "trap_words": [
+      "ఏతం",
+      "ఉడత",
+      "ఉట్టి"
+    ]
+  },
+  {
+    "id": "tb1_18",
+    "page": 11,
+    "letter": "ఏ",
+    "section": "అచ్చులు (Vowels)",
+    "word": "ఏతం",
+    "translit": "ētaṁ",
+    "meaning": "Water-lifting lever",
+    "image_asset": "assets/textbook_pictures/tb_p11_10.webp",
+    "trap_words": [
+      "ఏనుగు",
+      "ఉడత",
+      "ఉట్టి"
+    ]
+  },
+  {
+    "id": "tb1_19",
+    "page": 12,
+    "letter": "ఐ",
+    "section": "అచ్చులు (Vowels)",
+    "word": "ఐరావతం",
+    "translit": "airāvataṁ",
+    "meaning": "Royal white elephant",
+    "image_asset": "assets/textbook_pictures/tb_p12_01.webp",
+    "trap_words": [
+      "ఐరేని",
+      "ఒంటె",
+      "ఒడ్డాణం"
+    ]
+  },
+  {
+    "id": "tb1_20",
+    "page": 12,
+    "letter": "ఐ",
+    "section": "అచ్చులు (Vowels)",
+    "word": "ఐరేని",
+    "translit": "airēni",
+    "meaning": "Ceremonial painted pot",
+    "image_asset": "assets/textbook_pictures/tb_p12_02.webp",
+    "trap_words": [
+      "ఐరావతం",
+      "ఒంటె",
+      "ఒడ్డాణం"
+    ]
+  },
+  {
+    "id": "tb1_21",
+    "page": 12,
+    "letter": "ఒ",
+    "section": "అచ్చులు (Vowels)",
+    "word": "ఒంటె",
+    "translit": "oṇṭe",
+    "meaning": "Camel",
+    "image_asset": "assets/textbook_pictures/tb_p12_03.webp",
+    "trap_words": [
+      "ఒడ్డాణం",
+      "ఐరావతం",
+      "ఐరేని"
+    ]
+  },
+  {
+    "id": "tb1_22",
+    "page": 12,
+    "letter": "ఒ",
+    "section": "అచ్చులు (Vowels)",
+    "word": "ఒడ్డాణం",
+    "translit": "oḍḍāṇaṁ",
+    "meaning": "Waist belt ornament",
+    "image_asset": "assets/textbook_pictures/tb_p12_04.webp",
+    "trap_words": [
+      "ఒంటె",
+      "ఐరావతం",
+      "ఐరేని"
+    ]
+  },
+  {
+    "id": "tb1_23",
+    "page": 12,
+    "letter": "ఓ",
+    "section": "అచ్చులు (Vowels)",
+    "word": "ఓడ",
+    "translit": "ōḍa",
+    "meaning": "Ship",
+    "image_asset": "assets/textbook_pictures/tb_p12_05.webp",
+    "trap_words": [
+      "ఓదనం",
+      "ఐరావతం",
+      "ఐరేని"
+    ]
+  },
+  {
+    "id": "tb1_24",
+    "page": 12,
+    "letter": "ఓ",
+    "section": "అచ్చులు (Vowels)",
+    "word": "ఓదనం",
+    "translit": "ōdanaṁ",
+    "meaning": "Cooked rice",
+    "image_asset": "assets/textbook_pictures/tb_p12_06.webp",
+    "trap_words": [
+      "ఓడ",
+      "ఐరావతం",
+      "ఐరేని"
+    ]
+  },
+  {
+    "id": "tb1_25",
+    "page": 12,
+    "letter": "ఔ",
+    "section": "అచ్చులు (Vowels)",
+    "word": "ఔషధం",
+    "translit": "auṣadhaṁ",
+    "meaning": "Medicine",
+    "image_asset": "assets/textbook_pictures/tb_p12_07.webp",
+    "trap_words": [
+      "ఔటు",
+      "ఐరావతం",
+      "ఐరేని"
+    ]
+  },
+  {
+    "id": "tb1_26",
+    "page": 12,
+    "letter": "ఔ",
+    "section": "అచ్చులు (Vowels)",
+    "word": "ఔటు",
+    "translit": "auṭu",
+    "meaning": "Firecracker",
+    "image_asset": "assets/textbook_pictures/tb_p12_08.webp",
+    "trap_words": [
+      "ఔషధం",
+      "ఐరావతం",
+      "ఐరేని"
+    ]
+  },
+  {
+    "id": "tb1_27",
+    "page": 12,
+    "letter": "అం",
+    "section": "అచ్చులు (Vowels)",
+    "word": "అంగడి",
+    "translit": "aṅgaḍi",
+    "meaning": "Market / Shop",
+    "image_asset": "assets/textbook_pictures/tb_p12_09.webp",
+    "trap_words": [
+      "అందెలు",
+      "ఐరావతం",
+      "ఐరేని"
+    ]
+  },
+  {
+    "id": "tb1_28",
+    "page": 12,
+    "letter": "అం",
+    "section": "అచ్చులు (Vowels)",
+    "word": "అందెలు",
+    "translit": "andelu",
+    "meaning": "Anklets",
+    "image_asset": "assets/textbook_pictures/tb_p12_10.webp",
+    "trap_words": [
+      "అంగడి",
+      "ఐరావతం",
+      "ఐరేని"
+    ]
+  },
+  {
+    "id": "tb1_29",
+    "page": 12,
+    "letter": "అః",
+    "section": "అచ్చులు (Vowels)",
+    "word": "అంతఃపురం",
+    "translit": "antaḥpuraṁ",
+    "meaning": "Royal palace",
+    "image_asset": "assets/textbook_pictures/tb_p12_11.webp",
+    "trap_words": [
+      "ఐరావతం",
+      "ఐరేని",
+      "ఒంటె"
+    ]
+  },
+  {
+    "id": "tb1_30",
+    "page": 13,
+    "letter": "క",
+    "section": "క–ఝ (Velar & Palatal)",
+    "word": "కన్ను",
+    "translit": "kannu",
+    "meaning": "Eye",
+    "image_asset": "assets/textbook_pictures/tb_p13_01.webp",
+    "trap_words": [
+      "కప్ప",
+      "ఖర్జూరం",
+      "ఖరం"
+    ]
+  },
+  {
+    "id": "tb1_31",
+    "page": 13,
+    "letter": "క",
+    "section": "క–ఝ (Velar & Palatal)",
+    "word": "కప్ప",
+    "translit": "kappa",
+    "meaning": "Frog",
+    "image_asset": "assets/textbook_pictures/tb_p13_02.webp",
+    "trap_words": [
+      "కన్ను",
+      "ఖర్జూరం",
+      "ఖరం"
+    ]
+  },
+  {
+    "id": "tb1_32",
+    "page": 13,
+    "letter": "ఖ",
+    "section": "క–ఝ (Velar & Palatal)",
+    "word": "ఖర్జూరం",
+    "translit": "kharjūraṁ",
+    "meaning": "Dates",
+    "image_asset": "assets/textbook_pictures/tb_p13_03.webp",
+    "trap_words": [
+      "ఖరం",
+      "కన్ను",
+      "కప్ప"
+    ]
+  },
+  {
+    "id": "tb1_33",
+    "page": 13,
+    "letter": "ఖ",
+    "section": "క–ఝ (Velar & Palatal)",
+    "word": "ఖరం",
+    "translit": "kharaṁ",
+    "meaning": "Donkey",
+    "image_asset": "assets/textbook_pictures/tb_p13_04.webp",
+    "trap_words": [
+      "ఖర్జూరం",
+      "కన్ను",
+      "కప్ప"
+    ]
+  },
+  {
+    "id": "tb1_34",
+    "page": 13,
+    "letter": "గ",
+    "section": "క–ఝ (Velar & Palatal)",
+    "word": "గరిటె",
+    "translit": "gariṭe",
+    "meaning": "Ladle",
+    "image_asset": "assets/textbook_pictures/tb_p13_05.webp",
+    "trap_words": [
+      "గడియారం",
+      "కన్ను",
+      "కప్ప"
+    ]
+  },
+  {
+    "id": "tb1_35",
+    "page": 13,
+    "letter": "గ",
+    "section": "క–ఝ (Velar & Palatal)",
+    "word": "గడియారం",
+    "translit": "gaḍiyāraṁ",
+    "meaning": "Clock",
+    "image_asset": "assets/textbook_pictures/tb_p13_06.webp",
+    "trap_words": [
+      "గరిటె",
+      "కన్ను",
+      "కప్ప"
+    ]
+  },
+  {
+    "id": "tb1_36",
+    "page": 13,
+    "letter": "ఘ",
+    "section": "క–ఝ (Velar & Palatal)",
+    "word": "ఘంటిక",
+    "translit": "ghaṇṭika",
+    "meaning": "Bell",
+    "image_asset": "assets/textbook_pictures/tb_p13_07.webp",
+    "trap_words": [
+      "ఘటం",
+      "కన్ను",
+      "కప్ప"
+    ]
+  },
+  {
+    "id": "tb1_37",
+    "page": 13,
+    "letter": "ఘ",
+    "section": "క–ఝ (Velar & Palatal)",
+    "word": "ఘటం",
+    "translit": "ghaṭaṁ",
+    "meaning": "Clay pot",
+    "image_asset": "assets/textbook_pictures/tb_p13_08.webp",
+    "trap_words": [
+      "ఘంటిక",
+      "కన్ను",
+      "కప్ప"
+    ]
+  },
+  {
+    "id": "tb1_38",
+    "page": 14,
+    "letter": "చ",
+    "section": "క–ఝ (Velar & Palatal)",
+    "word": "చక్రం",
+    "translit": "cakraṁ",
+    "meaning": "Wheel",
+    "image_asset": "assets/textbook_pictures/tb_p14_01.webp",
+    "trap_words": [
+      "చందమామ",
+      "ఛత్రం",
+      "పింఛం"
+    ]
+  },
+  {
+    "id": "tb1_39",
+    "page": 14,
+    "letter": "చ",
+    "section": "క–ఝ (Velar & Palatal)",
+    "word": "చందమామ",
+    "translit": "candamāma",
+    "meaning": "Moon",
+    "image_asset": "assets/textbook_pictures/tb_p14_02.webp",
+    "trap_words": [
+      "చక్రం",
+      "ఛత్రం",
+      "పింఛం"
+    ]
+  },
+  {
+    "id": "tb1_40",
+    "page": 14,
+    "letter": "ఛ",
+    "section": "క–ఝ (Velar & Palatal)",
+    "word": "ఛత్రం",
+    "translit": "chatraṁ",
+    "meaning": "Umbrella",
+    "image_asset": "assets/textbook_pictures/tb_p14_03.webp",
+    "trap_words": [
+      "పింఛం",
+      "చక్రం",
+      "చందమామ"
+    ]
+  },
+  {
+    "id": "tb1_41",
+    "page": 14,
+    "letter": "ఛ",
+    "section": "క–ఝ (Velar & Palatal)",
+    "word": "పింఛం",
+    "translit": "piñchaṁ",
+    "meaning": "Peacock feather",
+    "image_asset": "assets/textbook_pictures/tb_p14_04.webp",
+    "trap_words": [
+      "ఛత్రం",
+      "చక్రం",
+      "చందమామ"
+    ]
+  },
+  {
+    "id": "tb1_42",
+    "page": 14,
+    "letter": "జ",
+    "section": "క–ఝ (Velar & Palatal)",
+    "word": "జడ",
+    "translit": "jaḍa",
+    "meaning": "Hair braid",
+    "image_asset": "assets/textbook_pictures/tb_p14_05.webp",
+    "trap_words": [
+      "జల్లెడ",
+      "చక్రం",
+      "చందమామ"
+    ]
+  },
+  {
+    "id": "tb1_43",
+    "page": 14,
+    "letter": "జ",
+    "section": "క–ఝ (Velar & Palatal)",
+    "word": "జల్లెడ",
+    "translit": "jalleḍa",
+    "meaning": "Sieve",
+    "image_asset": "assets/textbook_pictures/tb_p14_06.webp",
+    "trap_words": [
+      "జడ",
+      "చక్రం",
+      "చందమామ"
+    ]
+  },
+  {
+    "id": "tb1_44",
+    "page": 14,
+    "letter": "ఝ",
+    "section": "క–ఝ (Velar & Palatal)",
+    "word": "ఝరి",
+    "translit": "jhari",
+    "meaning": "Stream / River",
+    "image_asset": "assets/textbook_pictures/tb_p14_07.webp",
+    "trap_words": [
+      "ఝషం",
+      "చక్రం",
+      "చందమామ"
+    ]
+  },
+  {
+    "id": "tb1_45",
+    "page": 14,
+    "letter": "ఝ",
+    "section": "క–ఝ (Velar & Palatal)",
+    "word": "ఝషం",
+    "translit": "jhaṣaṁ",
+    "meaning": "Fish",
+    "image_asset": "assets/textbook_pictures/tb_p14_08.webp",
+    "trap_words": [
+      "ఝరి",
+      "చక్రం",
+      "చందమామ"
+    ]
+  },
+  {
+    "id": "tb1_46",
+    "page": 15,
+    "letter": "ట",
+    "section": "ట–న (Retroflex & Dental)",
+    "word": "టమాట",
+    "translit": "ṭamāṭa",
+    "meaning": "Tomato",
+    "image_asset": "assets/textbook_pictures/tb_p15_01.webp",
+    "trap_words": [
+      "పీట",
+      "పాఠశాల",
+      "కంఠం"
+    ]
+  },
+  {
+    "id": "tb1_47",
+    "page": 15,
+    "letter": "ట",
+    "section": "ట–న (Retroflex & Dental)",
+    "word": "పీట",
+    "translit": "pīṭa",
+    "meaning": "Wooden plank seat",
+    "image_asset": "assets/textbook_pictures/tb_p15_02.webp",
+    "trap_words": [
+      "టమాట",
+      "పాఠశాల",
+      "కంఠం"
+    ]
+  },
+  {
+    "id": "tb1_48",
+    "page": 15,
+    "letter": "ఠ",
+    "section": "ట–న (Retroflex & Dental)",
+    "word": "పాఠశాల",
+    "translit": "pāṭhaśāla",
+    "meaning": "School",
+    "image_asset": "assets/textbook_pictures/tb_p15_03.webp",
+    "trap_words": [
+      "కంఠం",
+      "టమాట",
+      "పీట"
+    ]
+  },
+  {
+    "id": "tb1_49",
+    "page": 15,
+    "letter": "ఠ",
+    "section": "ట–న (Retroflex & Dental)",
+    "word": "కంఠం",
+    "translit": "kaṇṭhaṁ",
+    "meaning": "Neck / Throat",
+    "image_asset": "assets/textbook_pictures/tb_p15_04.webp",
+    "trap_words": [
+      "పాఠశాల",
+      "టమాట",
+      "పీట"
+    ]
+  },
+  {
+    "id": "tb1_50",
+    "page": 15,
+    "letter": "డ",
+    "section": "ట–న (Retroflex & Dental)",
+    "word": "డబ్బా",
+    "translit": "ḍabbā",
+    "meaning": "Tin / Box",
+    "image_asset": "assets/textbook_pictures/tb_p15_05.webp",
+    "trap_words": [
+      "డప్పు",
+      "టమాట",
+      "పీట"
+    ]
+  },
+  {
+    "id": "tb1_51",
+    "page": 15,
+    "letter": "డ",
+    "section": "ట–న (Retroflex & Dental)",
+    "word": "డప్పు",
+    "translit": "ḍappu",
+    "meaning": "Folk frame drum",
+    "image_asset": "assets/textbook_pictures/tb_p15_06.webp",
+    "trap_words": [
+      "డబ్బా",
+      "టమాట",
+      "పీట"
+    ]
+  },
+  {
+    "id": "tb1_52",
+    "page": 15,
+    "letter": "ఢ",
+    "section": "ట–న (Retroflex & Dental)",
+    "word": "ఢంక",
+    "translit": "ḍhaṅka",
+    "meaning": "Kettle drum",
+    "image_asset": "assets/textbook_pictures/tb_p15_07.webp",
+    "trap_words": [
+      "ఢమరుకం",
+      "టమాట",
+      "పీట"
+    ]
+  },
+  {
+    "id": "tb1_53",
+    "page": 15,
+    "letter": "ఢ",
+    "section": "ట–న (Retroflex & Dental)",
+    "word": "ఢమరుకం",
+    "translit": "ḍhamarukaṁ",
+    "meaning": "Hourglass drum",
+    "image_asset": "assets/textbook_pictures/tb_p15_08.webp",
+    "trap_words": [
+      "ఢంక",
+      "టమాట",
+      "పీట"
+    ]
+  },
+  {
+    "id": "tb1_54",
+    "page": 15,
+    "letter": "ణ",
+    "section": "ట–న (Retroflex & Dental)",
+    "word": "బాణం",
+    "translit": "bāṇaṁ",
+    "meaning": "Arrow",
+    "image_asset": "assets/textbook_pictures/tb_p15_09.webp",
+    "trap_words": [
+      "వీణ",
+      "టమాట",
+      "పీట"
+    ]
+  },
+  {
+    "id": "tb1_55",
+    "page": 15,
+    "letter": "ణ",
+    "section": "ట–న (Retroflex & Dental)",
+    "word": "వీణ",
+    "translit": "vīṇa",
+    "meaning": "Veena",
+    "image_asset": "assets/textbook_pictures/tb_p15_10.webp",
+    "trap_words": [
+      "బాణం",
+      "టమాట",
+      "పీట"
+    ]
+  },
+  {
+    "id": "tb1_56",
+    "page": 16,
+    "letter": "త",
+    "section": "ట–న (Retroflex & Dental)",
+    "word": "తలుపు",
+    "translit": "talupu",
+    "meaning": "Door",
+    "image_asset": "assets/textbook_pictures/tb_p16_01.webp",
+    "trap_words": [
+      "తబల",
+      "గ్రంథం",
+      "రథం"
+    ]
+  },
+  {
+    "id": "tb1_57",
+    "page": 16,
+    "letter": "త",
+    "section": "ట–న (Retroflex & Dental)",
+    "word": "తబల",
+    "translit": "tabala",
+    "meaning": "Tabla drum",
+    "image_asset": "assets/textbook_pictures/tb_p16_02.webp",
+    "trap_words": [
+      "తలుపు",
+      "గ్రంథం",
+      "రథం"
+    ]
+  },
+  {
+    "id": "tb1_58",
+    "page": 16,
+    "letter": "థ",
+    "section": "ట–న (Retroflex & Dental)",
+    "word": "గ్రంథం",
+    "translit": "granthaṁ",
+    "meaning": "Book / Scripture",
+    "image_asset": "assets/textbook_pictures/tb_p16_03.webp",
+    "trap_words": [
+      "రథం",
+      "తలుపు",
+      "తబల"
+    ]
+  },
+  {
+    "id": "tb1_59",
+    "page": 16,
+    "letter": "థ",
+    "section": "ట–న (Retroflex & Dental)",
+    "word": "రథం",
+    "translit": "rathaṁ",
+    "meaning": "Chariot",
+    "image_asset": "assets/textbook_pictures/tb_p16_04.webp",
+    "trap_words": [
+      "గ్రంథం",
+      "తలుపు",
+      "తబల"
+    ]
+  },
+  {
+    "id": "tb1_60",
+    "page": 16,
+    "letter": "ద",
+    "section": "ట–న (Retroflex & Dental)",
+    "word": "దండ",
+    "translit": "daṇḍa",
+    "meaning": "Flower garland",
+    "image_asset": "assets/textbook_pictures/tb_p16_05.webp",
+    "trap_words": [
+      "దంతం",
+      "తలుపు",
+      "తబల"
+    ]
+  },
+  {
+    "id": "tb1_61",
+    "page": 16,
+    "letter": "ద",
+    "section": "ట–న (Retroflex & Dental)",
+    "word": "దంతం",
+    "translit": "dantaṁ",
+    "meaning": "Tusk / Tooth",
+    "image_asset": "assets/textbook_pictures/tb_p16_06.webp",
+    "trap_words": [
+      "దండ",
+      "తలుపు",
+      "తబల"
+    ]
+  },
+  {
+    "id": "tb1_62",
+    "page": 16,
+    "letter": "ధ",
+    "section": "ట–న (Retroflex & Dental)",
+    "word": "ధనం",
+    "translit": "dhanaṁ",
+    "meaning": "Money / Wealth",
+    "image_asset": "assets/textbook_pictures/tb_p16_07.webp",
+    "trap_words": [
+      "ధనియాలు",
+      "తలుపు",
+      "తబల"
+    ]
+  },
+  {
+    "id": "tb1_63",
+    "page": 16,
+    "letter": "ధ",
+    "section": "ట–న (Retroflex & Dental)",
+    "word": "ధనియాలు",
+    "translit": "dhaniyālu",
+    "meaning": "Coriander seeds",
+    "image_asset": "assets/textbook_pictures/tb_p16_08.webp",
+    "trap_words": [
+      "ధనం",
+      "తలుపు",
+      "తబల"
+    ]
+  },
+  {
+    "id": "tb1_64",
+    "page": 16,
+    "letter": "న",
+    "section": "ట–న (Retroflex & Dental)",
+    "word": "నత్త",
+    "translit": "natta",
+    "meaning": "Snail",
+    "image_asset": "assets/textbook_pictures/tb_p16_09.webp",
+    "trap_words": [
+      "నంది",
+      "తలుపు",
+      "తబల"
+    ]
+  },
+  {
+    "id": "tb1_65",
+    "page": 16,
+    "letter": "న",
+    "section": "ట–న (Retroflex & Dental)",
+    "word": "నంది",
+    "translit": "nandi",
+    "meaning": "Sacred bull (Nandi)",
+    "image_asset": "assets/textbook_pictures/tb_p16_10.webp",
+    "trap_words": [
+      "నత్త",
+      "తలుపు",
+      "తబల"
+    ]
+  },
+  {
+    "id": "tb1_66",
+    "page": 17,
+    "letter": "ప",
+    "section": "ప–క్ష (Labial & Final)",
+    "word": "పలక",
+    "translit": "palaka",
+    "meaning": "Writing slate",
+    "image_asset": "assets/textbook_pictures/tb_p17_01.webp",
+    "trap_words": [
+      "పనస",
+      "ఫలం",
+      "ఫలకం"
+    ]
+  },
+  {
+    "id": "tb1_67",
+    "page": 17,
+    "letter": "ప",
+    "section": "ప–క్ష (Labial & Final)",
+    "word": "పనస",
+    "translit": "panasa",
+    "meaning": "Jackfruit",
+    "image_asset": "assets/textbook_pictures/tb_p17_02.webp",
+    "trap_words": [
+      "పలక",
+      "ఫలం",
+      "ఫలకం"
+    ]
+  },
+  {
+    "id": "tb1_68",
+    "page": 17,
+    "letter": "ఫ",
+    "section": "ప–క్ష (Labial & Final)",
+    "word": "ఫలం",
+    "translit": "phalaṁ",
+    "meaning": "Custard apple / Fruit",
+    "image_asset": "assets/textbook_pictures/tb_p17_03.webp",
+    "trap_words": [
+      "ఫలకం",
+      "పలక",
+      "పనస"
+    ]
+  },
+  {
+    "id": "tb1_69",
+    "page": 17,
+    "letter": "ఫ",
+    "section": "ప–క్ష (Labial & Final)",
+    "word": "ఫలకం",
+    "translit": "phalakaṁ",
+    "meaning": "Signboard / Plaque",
+    "image_asset": "assets/textbook_pictures/tb_p17_04.webp",
+    "trap_words": [
+      "ఫలం",
+      "పలక",
+      "పనస"
+    ]
+  },
+  {
+    "id": "tb1_70",
+    "page": 17,
+    "letter": "బ",
+    "section": "ప–క్ష (Labial & Final)",
+    "word": "బంతి",
+    "translit": "banti",
+    "meaning": "Ball",
+    "image_asset": "assets/textbook_pictures/tb_p17_05.webp",
+    "trap_words": [
+      "బండి",
+      "పలక",
+      "పనస"
+    ]
+  },
+  {
+    "id": "tb1_71",
+    "page": 17,
+    "letter": "బ",
+    "section": "ప–క్ష (Labial & Final)",
+    "word": "బండి",
+    "translit": "baṇḍi",
+    "meaning": "Bullock cart",
+    "image_asset": "assets/textbook_pictures/tb_p17_06.webp",
+    "trap_words": [
+      "బంతి",
+      "పలక",
+      "పనస"
+    ]
+  },
+  {
+    "id": "tb1_72",
+    "page": 17,
+    "letter": "భ",
+    "section": "ప–క్ష (Labial & Final)",
+    "word": "భజన",
+    "translit": "bhajana",
+    "meaning": "Devotional singing",
+    "image_asset": "assets/textbook_pictures/tb_p17_07.webp",
+    "trap_words": [
+      "భరిణె",
+      "పలక",
+      "పనస"
+    ]
+  },
+  {
+    "id": "tb1_73",
+    "page": 17,
+    "letter": "భ",
+    "section": "ప–క్ష (Labial & Final)",
+    "word": "భరిణె",
+    "translit": "bhariṇe",
+    "meaning": "Ornamental casket",
+    "image_asset": "assets/textbook_pictures/tb_p17_08.webp",
+    "trap_words": [
+      "భజన",
+      "పలక",
+      "పనస"
+    ]
+  },
+  {
+    "id": "tb1_74",
+    "page": 17,
+    "letter": "మ",
+    "section": "ప–క్ష (Labial & Final)",
+    "word": "మంచం",
+    "translit": "mañcaṁ",
+    "meaning": "Cot / Bed",
+    "image_asset": "assets/textbook_pictures/tb_p17_09.webp",
+    "trap_words": [
+      "మందారం",
+      "పలక",
+      "పనస"
+    ]
+  },
+  {
+    "id": "tb1_75",
+    "page": 17,
+    "letter": "మ",
+    "section": "ప–క్ష (Labial & Final)",
+    "word": "మందారం",
+    "translit": "mandāraṁ",
+    "meaning": "Hibiscus flower",
+    "image_asset": "assets/textbook_pictures/tb_p17_10.webp",
+    "trap_words": [
+      "మంచం",
+      "పలక",
+      "పనస"
+    ]
+  },
+  {
+    "id": "tb1_76",
+    "page": 18,
+    "letter": "య",
+    "section": "ప–క్ష (Labial & Final)",
+    "word": "యతి",
+    "translit": "yati",
+    "meaning": "Ascetic / Monk",
+    "image_asset": "assets/textbook_pictures/tb_p18_01.webp",
+    "trap_words": [
+      "యంత్రం",
+      "రంపం",
+      "పార"
+    ]
+  },
+  {
+    "id": "tb1_77",
+    "page": 18,
+    "letter": "య",
+    "section": "ప–క్ష (Labial & Final)",
+    "word": "యంత్రం",
+    "translit": "yantraṁ",
+    "meaning": "Machine",
+    "image_asset": "assets/textbook_pictures/tb_p18_02.webp",
+    "trap_words": [
+      "యతి",
+      "రంపం",
+      "పార"
+    ]
+  },
+  {
+    "id": "tb1_78",
+    "page": 18,
+    "letter": "ర",
+    "section": "ప–క్ష (Labial & Final)",
+    "word": "రంపం",
+    "translit": "rampaṁ",
+    "meaning": "Hand saw",
+    "image_asset": "assets/textbook_pictures/tb_p18_03.webp",
+    "trap_words": [
+      "పార",
+      "యతి",
+      "యంత్రం"
+    ]
+  },
+  {
+    "id": "tb1_79",
+    "page": 18,
+    "letter": "ర",
+    "section": "ప–క్ష (Labial & Final)",
+    "word": "పార",
+    "translit": "pāra",
+    "meaning": "Spade / Hoe",
+    "image_asset": "assets/textbook_pictures/tb_p18_04.webp",
+    "trap_words": [
+      "రంపం",
+      "యతి",
+      "యంత్రం"
+    ]
+  },
+  {
+    "id": "tb1_80",
+    "page": 18,
+    "letter": "ల",
+    "section": "ప–క్ష (Labial & Final)",
+    "word": "లడ్డు",
+    "translit": "laḍḍu",
+    "meaning": "Laddu sweet",
+    "image_asset": "assets/textbook_pictures/tb_p18_05.webp",
+    "trap_words": [
+      "తల",
+      "యతి",
+      "యంత్రం"
+    ]
+  },
+  {
+    "id": "tb1_81",
+    "page": 18,
+    "letter": "ల",
+    "section": "ప–క్ష (Labial & Final)",
+    "word": "తల",
+    "translit": "tala",
+    "meaning": "Head",
+    "image_asset": "assets/textbook_pictures/tb_p18_06.webp",
+    "trap_words": [
+      "లడ్డు",
+      "యతి",
+      "యంత్రం"
+    ]
+  },
+  {
+    "id": "tb1_82",
+    "page": 18,
+    "letter": "వ",
+    "section": "ప–క్ష (Labial & Final)",
+    "word": "వల",
+    "translit": "vala",
+    "meaning": "Fishing net",
+    "image_asset": "assets/textbook_pictures/tb_p18_07.webp",
+    "trap_words": [
+      "వంకాయ",
+      "యతి",
+      "యంత్రం"
+    ]
+  },
+  {
+    "id": "tb1_83",
+    "page": 18,
+    "letter": "వ",
+    "section": "ప–క్ష (Labial & Final)",
+    "word": "వంకాయ",
+    "translit": "vaṅkāya",
+    "meaning": "Brinjal / Eggplant",
+    "image_asset": "assets/textbook_pictures/tb_p18_08.webp",
+    "trap_words": [
+      "వల",
+      "యతి",
+      "యంత్రం"
+    ]
+  },
+  {
+    "id": "tb1_84",
+    "page": 18,
+    "letter": "శ",
+    "section": "ప–క్ష (Labial & Final)",
+    "word": "శంఖం",
+    "translit": "śaṅkhaṁ",
+    "meaning": "Conch shell",
+    "image_asset": "assets/textbook_pictures/tb_p18_09.webp",
+    "trap_words": [
+      "కలశం",
+      "యతి",
+      "యంత్రం"
+    ]
+  },
+  {
+    "id": "tb1_85",
+    "page": 18,
+    "letter": "శ",
+    "section": "ప–క్ష (Labial & Final)",
+    "word": "కలశం",
+    "translit": "kalaśaṁ",
+    "meaning": "Sacred Kalash pot",
+    "image_asset": "assets/textbook_pictures/tb_p18_10.webp",
+    "trap_words": [
+      "శంఖం",
+      "యతి",
+      "యంత్రం"
+    ]
+  },
+  {
+    "id": "tb1_86",
+    "page": 19,
+    "letter": "ష",
+    "section": "ప–క్ష (Labial & Final)",
+    "word": "వేషం",
+    "translit": "vēṣaṁ",
+    "meaning": "Costume / Disguise",
+    "image_asset": "assets/textbook_pictures/tb_p19_01.webp",
+    "trap_words": [
+      "మేషం",
+      "సంచి",
+      "సజ్జ"
+    ]
+  },
+  {
+    "id": "tb1_87",
+    "page": 19,
+    "letter": "ష",
+    "section": "ప–క్ష (Labial & Final)",
+    "word": "మేషం",
+    "translit": "mēṣaṁ",
+    "meaning": "Ram / Goat",
+    "image_asset": "assets/textbook_pictures/tb_p19_02.webp",
+    "trap_words": [
+      "వేషం",
+      "సంచి",
+      "సజ్జ"
+    ]
+  },
+  {
+    "id": "tb1_88",
+    "page": 19,
+    "letter": "స",
+    "section": "ప–క్ష (Labial & Final)",
+    "word": "సంచి",
+    "translit": "sañci",
+    "meaning": "Cloth bag",
+    "image_asset": "assets/textbook_pictures/tb_p19_03.webp",
+    "trap_words": [
+      "సజ్జ",
+      "వేషం",
+      "మేషం"
+    ]
+  },
+  {
+    "id": "tb1_89",
+    "page": 19,
+    "letter": "స",
+    "section": "ప–క్ష (Labial & Final)",
+    "word": "సజ్జ",
+    "translit": "sajja",
+    "meaning": "Pearl millet",
+    "image_asset": "assets/textbook_pictures/tb_p19_04.webp",
+    "trap_words": [
+      "సంచి",
+      "వేషం",
+      "మేషం"
+    ]
+  },
+  {
+    "id": "tb1_90",
+    "page": 19,
+    "letter": "హ",
+    "section": "ప–క్ష (Labial & Final)",
+    "word": "హంస",
+    "translit": "haṁsa",
+    "meaning": "Swan",
+    "image_asset": "assets/textbook_pictures/tb_p19_05.webp",
+    "trap_words": [
+      "సింహం",
+      "వేషం",
+      "మేషం"
+    ]
+  },
+  {
+    "id": "tb1_91",
+    "page": 19,
+    "letter": "హ",
+    "section": "ప–క్ష (Labial & Final)",
+    "word": "సింహం",
+    "translit": "siṁhaṁ",
+    "meaning": "Lion",
+    "image_asset": "assets/textbook_pictures/tb_p19_06.webp",
+    "trap_words": [
+      "హంస",
+      "వేషం",
+      "మేషం"
+    ]
+  },
+  {
+    "id": "tb1_92",
+    "page": 19,
+    "letter": "ళ",
+    "section": "ప–క్ష (Labial & Final)",
+    "word": "తాళం",
+    "translit": "tāḷaṁ",
+    "meaning": "Padlock",
+    "image_asset": "assets/textbook_pictures/tb_p19_07.webp",
+    "trap_words": [
+      "గంగాళం",
+      "వేషం",
+      "మేషం"
+    ]
+  },
+  {
+    "id": "tb1_93",
+    "page": 19,
+    "letter": "ళ",
+    "section": "ప–క్ష (Labial & Final)",
+    "word": "గంగాళం",
+    "translit": "gaṅgāḷaṁ",
+    "meaning": "Copper water vessel",
+    "image_asset": "assets/textbook_pictures/tb_p19_08.webp",
+    "trap_words": [
+      "తాళం",
+      "వేషం",
+      "మేషం"
+    ]
+  },
+  {
+    "id": "tb1_94",
+    "page": 19,
+    "letter": "క్ష",
+    "section": "ప–క్ష (Labial & Final)",
+    "word": "ద్రాక్ష",
+    "translit": "drākṣa",
+    "meaning": "Grapes",
+    "image_asset": "assets/textbook_pictures/tb_p19_09.webp",
+    "trap_words": [
+      "నక్షత్రం",
+      "వేషం",
+      "మేషం"
+    ]
+  },
+  {
+    "id": "tb1_95",
+    "page": 19,
+    "letter": "క్ష",
+    "section": "ప–క్ష (Labial & Final)",
+    "word": "నక్షత్రం",
+    "translit": "nakṣatraṁ",
+    "meaning": "Star",
+    "image_asset": "assets/textbook_pictures/tb_p19_10.webp",
+    "trap_words": [
+      "ద్రాక్ష",
+      "వేషం",
+      "మేషం"
+    ]
+  }
+]

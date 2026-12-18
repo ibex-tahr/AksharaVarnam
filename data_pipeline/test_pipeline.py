@@ -124,6 +124,22 @@ def test_build_outputs_valid_json() -> None:
         "picture_words.json",
         "assessments.json",
         "grammar_labs.json",
+        "textbook_picture_quiz.json",
     ):
         data = json.loads((OUTPUT_DIR / fname).read_text(encoding="utf-8"))
         assert data
+
+
+def test_textbook_picture_quiz_assets() -> None:
+    tb_path = OUTPUT_DIR / "textbook_picture_quiz.json"
+    items = json.loads(tb_path.read_text(encoding="utf-8"))
+    assert len(items) == 95, f"Expected 95 Class 1 textbook picture cards, got {len(items)}"
+    app_dir = OUTPUT_DIR.parent.parent
+    for item in items:
+        img_file = app_dir / item["image_asset"]
+        assert img_file.exists() and img_file.stat().st_size > 200, (
+            f"Missing or empty textbook picture asset: {img_file}"
+        )
+        traps = item["trap_words"]
+        assert len(traps) == 3, f"Expected 3 distractors for {item['word']}"
+        assert item["word"] not in traps, f"Answer leaked into trap_words for {item['word']}"

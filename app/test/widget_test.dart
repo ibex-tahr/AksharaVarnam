@@ -1,6 +1,7 @@
 import 'package:akshara_telugu/core/data/curriculum_repository.dart';
 import 'package:akshara_telugu/core/roles/role_models.dart';
 import 'package:akshara_telugu/features/games/crossword_game_screen.dart';
+import 'package:akshara_telugu/features/games/picture_word_game_screen.dart';
 import 'package:akshara_telugu/features/handwriting/handwriting_pad.dart';
 import 'package:akshara_telugu/main.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -224,5 +225,61 @@ void main() {
     await tester.tap(hintBtn);
     await tester.pumpAndSettle();
     expect(find.text('💡 Hint: ${firstClue.hint}'), findsNothing);
+  });
+
+  testWidgets(
+      'PictureWordGameScreen loads all 95 Class 1 Textbook pictures, filters by section, and reveals hint only when tapped',
+      (WidgetTester tester) async {
+    SharedPreferences.setMockInitialValues({});
+    tester.view.physicalSize = const Size(1024, 1400);
+    tester.view.devicePixelRatio = 1.0;
+    addTearDown(() {
+      tester.view.resetPhysicalSize();
+      tester.view.resetDevicePixelRatio();
+    });
+
+    final bundle = await tester.runAsync(() => CurriculumRepository().loadAll());
+    expect(bundle, isNotNull);
+    final textbookCards =
+        bundle!.pictureWords.where((c) => c.mode == 0).toList();
+    expect(textbookCards.length, 95);
+
+    await tester.pumpWidget(
+      ProviderScope(
+        child: MaterialApp(
+          home: Scaffold(
+            body: PictureWordGameScreen(cards: bundle.pictureWords),
+          ),
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+
+    // Defaults to the 95-card Class 1 Textbook Picture Quiz
+    expect(find.text('📖 Textbook Pictures (95)'), findsOneWidget);
+    expect(find.text('Card 1 / 95'), findsOneWidget);
+
+    // Switch to Book Order so card 1 is అమ్మ (page 10)
+    await tester.tap(find.text('Shuffled'));
+    await tester.pumpAndSettle();
+    expect(find.byKey(const Key('textbook_picture_tb1_01')), findsOneWidget);
+    expect(find.text('Class 1 Textbook · p.10'), findsOneWidget);
+
+    // English hint is hidden initially
+    expect(find.textContaining('Mother'), findsNothing);
+
+    // Tapping Hint reveals English meaning + starting letter
+    await tester.tap(find.byKey(const Key('picture_quiz_hint_btn')));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('Mother'), findsOneWidget);
+
+    // Tapping the right Telugu word grades and increments streak
+    await tester.tap(find.text('అమ్మ'));
+    await tester.pumpAndSettle();
+    expect(find.text('Streak: 1'), findsOneWidget);
+    expect(find.text('Score: 1/1'), findsOneWidget);
+
+    // Drain the 900ms audio-playing visual indicator timer
+    await tester.pump(const Duration(seconds: 1));
   });
 }

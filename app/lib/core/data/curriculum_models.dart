@@ -301,6 +301,10 @@ class PictureWordCard {
     required this.meaning,
     required this.emoji,
     required this.trapWords,
+    this.imageAsset,
+    this.page,
+    this.letter,
+    this.section,
   });
 
   final String id;
@@ -312,6 +316,10 @@ class PictureWordCard {
   final String meaning;
   final String emoji;
   final List<String> trapWords;
+  final String? imageAsset;
+  final int? page;
+  final String? letter;
+  final String? section;
 
   factory PictureWordCard.fromJson(Map<String, dynamic> j) => PictureWordCard(
         id: j['id'] as String,
@@ -321,8 +329,29 @@ class PictureWordCard {
         word: j['word'] as String,
         translit: j['translit'] as String,
         meaning: j['meaning'] as String,
-        emoji: j['emoji'] as String,
+        emoji: (j['emoji'] as String?) ?? '🖼️',
         trapWords: List<String>.from(j['trap_words'] as List),
+        imageAsset: j['image_asset'] as String?,
+        page: j['page'] as int?,
+        letter: j['letter'] as String?,
+        section: j['section'] as String?,
+      );
+
+  factory PictureWordCard.fromTextbookJson(Map<String, dynamic> j) =>
+      PictureWordCard(
+        id: j['id'] as String,
+        mode: 0,
+        grade: 1,
+        nodeId: 'LG-01',
+        word: j['word'] as String,
+        translit: j['translit'] as String,
+        meaning: j['meaning'] as String,
+        emoji: '📖',
+        trapWords: List<String>.from(j['trap_words'] as List),
+        imageAsset: j['image_asset'] as String,
+        page: j['page'] as int?,
+        letter: j['letter'] as String?,
+        section: j['section'] as String?,
       );
 }
 
