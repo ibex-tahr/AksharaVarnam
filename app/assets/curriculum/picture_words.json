@@ -1,0 +1,268 @@
+[
+  {
+    "id": "pw_1",
+    "mode": 1,
+    "grade": 1,
+    "node_id": "LG-01",
+    "word": "పడవ",
+    "translit": "paḍava",
+    "meaning": "Boat",
+    "emoji": "⛵",
+    "trap_words": [
+      "వడ",
+      "పనస"
+    ]
+  },
+  {
+    "id": "pw_2",
+    "mode": 1,
+    "grade": 1,
+    "node_id": "LG-01",
+    "word": "పనస",
+    "translit": "panasa",
+    "meaning": "Jackfruit",
+    "emoji": "🍈",
+    "trap_words": [
+      "పడవ",
+      "వస"
+    ]
+  },
+  {
+    "id": "pw_3",
+    "mode": 1,
+    "grade": 1,
+    "node_id": "LG-01",
+    "word": "వడ",
+    "translit": "vaḍa",
+    "meaning": "Vada (Fritter)",
+    "emoji": "🍩",
+    "trap_words": [
+      "పడవ",
+      "జడ"
+    ]
+  },
+  {
+    "id": "pw_4",
+    "mode": 1,
+    "grade": 1,
+    "node_id": "LG-02",
+    "word": "ఉడత",
+    "translit": "uḍata",
+    "meaning": "Squirrel",
+    "emoji": "🐿️",
+    "trap_words": [
+      "తల",
+      "గంప"
+    ]
+  },
+  {
+    "id": "pw_5",
+    "mode": 1,
+    "grade": 1,
+    "node_id": "LG-02",
+    "word": "తబల",
+    "translit": "tabala",
+    "meaning": "Tabla Drum",
+    "emoji": "🥁",
+    "trap_words": [
+      "తల",
+      "అరక"
+    ]
+  },
+  {
+    "id": "pw_6",
+    "mode": 1,
+    "grade": 1,
+    "node_id": "LG-03",
+    "word": "ఇల్లు",
+    "translit": "illu",
+    "meaning": "House",
+    "emoji": "🏠",
+    "trap_words": [
+      "ఈగ",
+      "ఎలుక"
+    ]
+  },
+  {
+    "id": "pw_7",
+    "mode": 1,
+    "grade": 1,
+    "node_id": "LG-03",
+    "word": "ఎలుక",
+    "translit": "eluka",
+    "meaning": "Mouse",
+    "emoji": "🐭",
+    "trap_words": [
+      "ఇల్లు",
+      "చిలక"
+    ]
+  },
+  {
+    "id": "pw_8",
+    "mode": 1,
+    "grade": 2,
+    "node_id": "LG-07",
+    "word": "వాన",
+    "translit": "vāna",
+    "meaning": "Rain",
+    "emoji": "🌧️",
+    "trap_words": [
+      "వనం",
+      "పాట"
+    ]
+  },
+  {
+    "id": "pw_9",
+    "mode": 1,
+    "grade": 2,
+    "node_id": "LG-07",
+    "word": "చిలక",
+    "translit": "cilaka",
+    "meaning": "Parrot",
+    "emoji": "🦜",
+    "trap_words": [
+      "పలక",
+      "ఎలుక"
+    ]
+  },
+  {
+    "id": "pw_10",
+    "mode": 1,
+    "grade": 2,
+    "node_id": "LG-07",
+    "word": "కోతి",
+    "translit": "kōti",
+    "meaning": "Monkey",
+    "emoji": "🐒",
+    "trap_words": [
+      "కాకి",
+      "పూలు"
+    ]
+  },
+  {
+    "id": "pw_mp_1",
+    "mode": 2,
+    "grade": 2,
+    "node_id": "LG-08",
+    "word": "కల",
+    "translit": "kala",
+    "meaning": "Dream (short a)",
+    "emoji": "💭",
+    "trap_words": [
+      "కాలం",
+      "కళ్ళు"
+    ]
+  },
+  {
+    "id": "pw_mp_2",
+    "mode": 2,
+    "grade": 2,
+    "node_id": "LG-08",
+    "word": "కాలం",
+    "translit": "kālaṁ",
+    "meaning": "Time (long ā)",
+    "emoji": "⏳",
+    "trap_words": [
+      "కల",
+      "కలం"
+    ]
+  },
+  {
+    "id": "pw_mp_3",
+    "mode": 2,
+    "grade": 2,
+    "node_id": "LG-09",
+    "word": "కప్ప",
+    "translit": "kappa",
+    "meaning": "Frog",
+    "emoji": "🐸",
+    "trap_words": [
+      "కప్పు",
+      "కలప"
+    ]
+  },
+  {
+    "id": "pw_mp_4",
+    "mode": 2,
+    "grade": 2,
+    "node_id": "LG-09",
+    "word": "కప్పు",
+    "translit": "kappu",
+    "meaning": "Cup",
+    "emoji": "☕",
+    "trap_words": [
+      "కప్ప",
+      "పప్పు"
+    ]
+  },
+  {
+    "id": "pw_mp_5",
+    "mode": 2,
+    "grade": 2,
+    "node_id": "LG-08",
+    "word": "మల",
+    "translit": "mala",
+    "meaning": "Mountain",
+    "emoji": "⛰️",
+    "trap_words": [
+      "మాల",
+      "కల"
+    ]
+  },
+  {
+    "id": "pw_mp_6",
+    "mode": 2,
+    "grade": 2,
+    "node_id": "LG-08",
+    "word": "మాల",
+    "translit": "māla",
+    "meaning": "Garland",
+    "emoji": "💐",
+    "trap_words": [
+      "మల",
+      "పాల"
+    ]
+  },
+  {
+    "id": "pw_act_1",
+    "mode": 3,
+    "grade": 4,
+    "node_id": "LG-14",
+    "word": "అతడు పరుగెత్తుతున్నాడు",
+    "translit": "ataḍu parugettutunnāḍu",
+    "meaning": "He is running (Present)",
+    "emoji": "🏃‍♂️",
+    "trap_words": [
+      "ఆమె పరుగెత్తింది",
+      "అతడు పరుగెత్తాడు"
+    ]
+  },
+  {
+    "id": "pw_act_2",
+    "mode": 3,
+    "grade": 4,
+    "node_id": "LG-14",
+    "word": "ఆమె పుస్తకం చదివింది",
+    "translit": "āme pustakaṁ cadivindi",
+    "meaning": "She read a book (Past)",
+    "emoji": "👩‍🎓📖",
+    "trap_words": [
+      "అతడు పుస్తకం చదువుతున్నాడు",
+      "ఆమె పాడుతుంది"
+    ]
+  },
+  {
+    "id": "pw_idm_1",
+    "mode": 4,
+    "grade": 8,
+    "node_id": "LG-24",
+    "word": "అగ్నికి ఆజ్యం పోసినట్లు",
+    "translit": "agniki ājyaṁ pōsinaṭlu",
+    "meaning": "Adding fuel to the fire",
+    "emoji": "🔥🛢️",
+    "trap_words": [
+      "చెవిలో ఇల్లు కట్టుకొని",
+      "కళ్ళకు కట్టినట్లు"
+    ]
+  }
+]

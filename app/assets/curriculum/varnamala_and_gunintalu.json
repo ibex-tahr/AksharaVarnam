@@ -1,0 +1,4593 @@
+{
+  "achulu": [
+    {
+      "char": "అ",
+      "translit": "a",
+      "ipa": "/a/",
+      "length": "short",
+      "example": "అమ్మ (amma - mother)",
+      "chapter": 3
+    },
+    {
+      "char": "ఆ",
+      "translit": "ā",
+      "ipa": "/aː/",
+      "length": "long",
+      "example": "ఆట (āṭa - play)",
+      "chapter": 5
+    },
+    {
+      "char": "ఇ",
+      "translit": "i",
+      "ipa": "/i/",
+      "length": "short",
+      "example": "ఇల్లు (illu - house)",
+      "chapter": 6
+    },
+    {
+      "char": "ఈ",
+      "translit": "ī",
+      "ipa": "/iː/",
+      "length": "long",
+      "example": "ఈగ (īga - fly)",
+      "chapter": 6
+    },
+    {
+      "char": "ఉ",
+      "translit": "u",
+      "ipa": "/u/",
+      "length": "short",
+      "example": "ఉడత (uḍata - squirrel)",
+      "chapter": 2
+    },
+    {
+      "char": "ఊ",
+      "translit": "ū",
+      "ipa": "/uː/",
+      "length": "long",
+      "example": "ఊయల (ūyala - swing)",
+      "chapter": 4
+    },
+    {
+      "char": "ఋ",
+      "translit": "ṛ",
+      "ipa": "/ru/",
+      "length": "short",
+      "example": "ఋషి (ṛṣi - sage)",
+      "chapter": 8
+    },
+    {
+      "char": "ఎ",
+      "translit": "e",
+      "ipa": "/e/",
+      "length": "short",
+      "example": "ఎలుక (eluka - mouse)",
+      "chapter": 6
+    },
+    {
+      "char": "ఏ",
+      "translit": "ē",
+      "ipa": "/eː/",
+      "length": "long",
+      "example": "ఏనుగు (ēnugu - elephant)",
+      "chapter": 6
+    },
+    {
+      "char": "ఐ",
+      "translit": "ai",
+      "ipa": "/aj/",
+      "length": "diphthong",
+      "example": "ఐదు (aidu - five)",
+      "chapter": 6
+    },
+    {
+      "char": "ఒ",
+      "translit": "o",
+      "ipa": "/o/",
+      "length": "short",
+      "example": "ఒంటె (oṇṭe - camel)",
+      "chapter": 7
+    },
+    {
+      "char": "ఓ",
+      "translit": "ō",
+      "ipa": "/oː/",
+      "length": "long",
+      "example": "ఓడ (ōḍa - ship)",
+      "chapter": 7
+    },
+    {
+      "char": "ఔ",
+      "translit": "au",
+      "ipa": "/aw/",
+      "length": "diphthong",
+      "example": "ఔషధం (auṣadhaṁ - medicine)",
+      "chapter": 7
+    },
+    {
+      "char": "అం",
+      "translit": "aṁ",
+      "ipa": "/am/",
+      "length": "modifier",
+      "example": "అందం (andaṁ - beauty)",
+      "chapter": 2
+    },
+    {
+      "char": "అః",
+      "translit": "aḥ",
+      "ipa": "/ah/",
+      "length": "modifier",
+      "example": "అంతఃపురం (antaḥpuraṁ)",
+      "chapter": 8
+    }
+  ],
+  "hallulu": [
+    {
+      "char": "క",
+      "translit": "ka",
+      "varga": "క-వర్గం (Velar)",
+      "aspirated": false,
+      "retroflex": false,
+      "chapter": 3,
+      "ottu_tier": 3,
+      "dvitva_example": "క్క",
+      "gunintam": [
+        {
+          "sign_id": "talakattu",
+          "vowel": "అ",
+          "sign_name_te": "తలకట్టు",
+          "form": "క",
+          "translit": "ka"
+        },
+        {
+          "sign_id": "dirgham",
+          "vowel": "ఆ",
+          "sign_name_te": "దీర్ఘం",
+          "form": "కా",
+          "translit": "kā"
+        },
+        {
+          "sign_id": "gudi",
+          "vowel": "ఇ",
+          "sign_name_te": "గుడి",
+          "form": "కి",
+          "translit": "ki"
+        },
+        {
+          "sign_id": "gudi_dirgham",
+          "vowel": "ఈ",
+          "sign_name_te": "గుడి దీర్ఘం",
+          "form": "కీ",
+          "translit": "kī"
+        },
+        {
+          "sign_id": "kommu",
+          "vowel": "ఉ",
+          "sign_name_te": "కొమ్ము",
+          "form": "కు",
+          "translit": "ku"
+        },
+        {
+          "sign_id": "kommu_dirgham",
+          "vowel": "ఊ",
+          "sign_name_te": "కొమ్ము దీర్ఘం",
+          "form": "కూ",
+          "translit": "kū"
+        },
+        {
+          "sign_id": "vatrusudi",
+          "vowel": "ఋ",
+          "sign_name_te": "వట్రుసుడి",
+          "form": "కృ",
+          "translit": "kṛ"
+        },
+        {
+          "sign_id": "etvam",
+          "vowel": "ఎ",
+          "sign_name_te": "ఎత్వం",
+          "form": "కె",
+          "translit": "ke"
+        },
+        {
+          "sign_id": "eetvam",
+          "vowel": "ఏ",
+          "sign_name_te": "ఏత్వం",
+          "form": "కే",
+          "translit": "kē"
+        },
+        {
+          "sign_id": "aitvam",
+          "vowel": "ఐ",
+          "sign_name_te": "ఐత్వం",
+          "form": "కై",
+          "translit": "kai"
+        },
+        {
+          "sign_id": "otvam",
+          "vowel": "ఒ",
+          "sign_name_te": "ఒత్వం",
+          "form": "కొ",
+          "translit": "ko"
+        },
+        {
+          "sign_id": "ootvam",
+          "vowel": "ఓ",
+          "sign_name_te": "ఓత్వం",
+          "form": "కో",
+          "translit": "kō"
+        },
+        {
+          "sign_id": "autvam",
+          "vowel": "ఔ",
+          "sign_name_te": "ఔత్వం",
+          "form": "కౌ",
+          "translit": "kau"
+        },
+        {
+          "sign_id": "sunna",
+          "vowel": "అం",
+          "sign_name_te": "సున్న",
+          "form": "కం",
+          "translit": "kaṁ"
+        },
+        {
+          "sign_id": "visarga",
+          "vowel": "అః",
+          "sign_name_te": "విసర్గ",
+          "form": "కః",
+          "translit": "kaḥ"
+        }
+      ]
+    },
+    {
+      "char": "ఖ",
+      "translit": "kha",
+      "varga": "క-వర్గం (Velar)",
+      "aspirated": true,
+      "retroflex": false,
+      "chapter": 7,
+      "ottu_tier": 1,
+      "dvitva_example": "ఖ్ఖ",
+      "gunintam": [
+        {
+          "sign_id": "talakattu",
+          "vowel": "అ",
+          "sign_name_te": "తలకట్టు",
+          "form": "ఖ",
+          "translit": "kha"
+        },
+        {
+          "sign_id": "dirgham",
+          "vowel": "ఆ",
+          "sign_name_te": "దీర్ఘం",
+          "form": "ఖా",
+          "translit": "khā"
+        },
+        {
+          "sign_id": "gudi",
+          "vowel": "ఇ",
+          "sign_name_te": "గుడి",
+          "form": "ఖి",
+          "translit": "khi"
+        },
+        {
+          "sign_id": "gudi_dirgham",
+          "vowel": "ఈ",
+          "sign_name_te": "గుడి దీర్ఘం",
+          "form": "ఖీ",
+          "translit": "khī"
+        },
+        {
+          "sign_id": "kommu",
+          "vowel": "ఉ",
+          "sign_name_te": "కొమ్ము",
+          "form": "ఖు",
+          "translit": "khu"
+        },
+        {
+          "sign_id": "kommu_dirgham",
+          "vowel": "ఊ",
+          "sign_name_te": "కొమ్ము దీర్ఘం",
+          "form": "ఖూ",
+          "translit": "khū"
+        },
+        {
+          "sign_id": "vatrusudi",
+          "vowel": "ఋ",
+          "sign_name_te": "వట్రుసుడి",
+          "form": "ఖృ",
+          "translit": "khṛ"
+        },
+        {
+          "sign_id": "etvam",
+          "vowel": "ఎ",
+          "sign_name_te": "ఎత్వం",
+          "form": "ఖె",
+          "translit": "khe"
+        },
+        {
+          "sign_id": "eetvam",
+          "vowel": "ఏ",
+          "sign_name_te": "ఏత్వం",
+          "form": "ఖే",
+          "translit": "khē"
+        },
+        {
+          "sign_id": "aitvam",
+          "vowel": "ఐ",
+          "sign_name_te": "ఐత్వం",
+          "form": "ఖై",
+          "translit": "khai"
+        },
+        {
+          "sign_id": "otvam",
+          "vowel": "ఒ",
+          "sign_name_te": "ఒత్వం",
+          "form": "ఖొ",
+          "translit": "kho"
+        },
+        {
+          "sign_id": "ootvam",
+          "vowel": "ఓ",
+          "sign_name_te": "ఓత్వం",
+          "form": "ఖో",
+          "translit": "khō"
+        },
+        {
+          "sign_id": "autvam",
+          "vowel": "ఔ",
+          "sign_name_te": "ఔత్వం",
+          "form": "ఖౌ",
+          "translit": "khau"
+        },
+        {
+          "sign_id": "sunna",
+          "vowel": "అం",
+          "sign_name_te": "సున్న",
+          "form": "ఖం",
+          "translit": "khaṁ"
+        },
+        {
+          "sign_id": "visarga",
+          "vowel": "అః",
+          "sign_name_te": "విసర్గ",
+          "form": "ఖః",
+          "translit": "khaḥ"
+        }
+      ]
+    },
+    {
+      "char": "గ",
+      "translit": "ga",
+      "varga": "క-వర్గం (Velar)",
+      "aspirated": false,
+      "retroflex": false,
+      "chapter": 2,
+      "ottu_tier": 1,
+      "dvitva_example": "గ్గ",
+      "gunintam": [
+        {
+          "sign_id": "talakattu",
+          "vowel": "అ",
+          "sign_name_te": "తలకట్టు",
+          "form": "గ",
+          "translit": "ga"
+        },
+        {
+          "sign_id": "dirgham",
+          "vowel": "ఆ",
+          "sign_name_te": "దీర్ఘం",
+          "form": "గా",
+          "translit": "gā"
+        },
+        {
+          "sign_id": "gudi",
+          "vowel": "ఇ",
+          "sign_name_te": "గుడి",
+          "form": "గి",
+          "translit": "gi"
+        },
+        {
+          "sign_id": "gudi_dirgham",
+          "vowel": "ఈ",
+          "sign_name_te": "గుడి దీర్ఘం",
+          "form": "గీ",
+          "translit": "gī"
+        },
+        {
+          "sign_id": "kommu",
+          "vowel": "ఉ",
+          "sign_name_te": "కొమ్ము",
+          "form": "గు",
+          "translit": "gu"
+        },
+        {
+          "sign_id": "kommu_dirgham",
+          "vowel": "ఊ",
+          "sign_name_te": "కొమ్ము దీర్ఘం",
+          "form": "గూ",
+          "translit": "gū"
+        },
+        {
+          "sign_id": "vatrusudi",
+          "vowel": "ఋ",
+          "sign_name_te": "వట్రుసుడి",
+          "form": "గృ",
+          "translit": "gṛ"
+        },
+        {
+          "sign_id": "etvam",
+          "vowel": "ఎ",
+          "sign_name_te": "ఎత్వం",
+          "form": "గె",
+          "translit": "ge"
+        },
+        {
+          "sign_id": "eetvam",
+          "vowel": "ఏ",
+          "sign_name_te": "ఏత్వం",
+          "form": "గే",
+          "translit": "gē"
+        },
+        {
+          "sign_id": "aitvam",
+          "vowel": "ఐ",
+          "sign_name_te": "ఐత్వం",
+          "form": "గై",
+          "translit": "gai"
+        },
+        {
+          "sign_id": "otvam",
+          "vowel": "ఒ",
+          "sign_name_te": "ఒత్వం",
+          "form": "గొ",
+          "translit": "go"
+        },
+        {
+          "sign_id": "ootvam",
+          "vowel": "ఓ",
+          "sign_name_te": "ఓత్వం",
+          "form": "గో",
+          "translit": "gō"
+        },
+        {
+          "sign_id": "autvam",
+          "vowel": "ఔ",
+          "sign_name_te": "ఔత్వం",
+          "form": "గౌ",
+          "translit": "gau"
+        },
+        {
+          "sign_id": "sunna",
+          "vowel": "అం",
+          "sign_name_te": "సున్న",
+          "form": "గం",
+          "translit": "gaṁ"
+        },
+        {
+          "sign_id": "visarga",
+          "vowel": "అః",
+          "sign_name_te": "విసర్గ",
+          "form": "గః",
+          "translit": "gaḥ"
+        }
+      ]
+    },
+    {
+      "char": "ఘ",
+      "translit": "gha",
+      "varga": "క-వర్గం (Velar)",
+      "aspirated": true,
+      "retroflex": false,
+      "chapter": 7,
+      "ottu_tier": 2,
+      "dvitva_example": "ఘ్ఘ",
+      "gunintam": [
+        {
+          "sign_id": "talakattu",
+          "vowel": "అ",
+          "sign_name_te": "తలకట్టు",
+          "form": "ఘ",
+          "translit": "gha"
+        },
+        {
+          "sign_id": "dirgham",
+          "vowel": "ఆ",
+          "sign_name_te": "దీర్ఘం",
+          "form": "ఘా",
+          "translit": "ghā"
+        },
+        {
+          "sign_id": "gudi",
+          "vowel": "ఇ",
+          "sign_name_te": "గుడి",
+          "form": "ఘి",
+          "translit": "ghi"
+        },
+        {
+          "sign_id": "gudi_dirgham",
+          "vowel": "ఈ",
+          "sign_name_te": "గుడి దీర్ఘం",
+          "form": "ఘీ",
+          "translit": "ghī"
+        },
+        {
+          "sign_id": "kommu",
+          "vowel": "ఉ",
+          "sign_name_te": "కొమ్ము",
+          "form": "ఘు",
+          "translit": "ghu"
+        },
+        {
+          "sign_id": "kommu_dirgham",
+          "vowel": "ఊ",
+          "sign_name_te": "కొమ్ము దీర్ఘం",
+          "form": "ఘూ",
+          "translit": "ghū"
+        },
+        {
+          "sign_id": "vatrusudi",
+          "vowel": "ఋ",
+          "sign_name_te": "వట్రుసుడి",
+          "form": "ఘృ",
+          "translit": "ghṛ"
+        },
+        {
+          "sign_id": "etvam",
+          "vowel": "ఎ",
+          "sign_name_te": "ఎత్వం",
+          "form": "ఘె",
+          "translit": "ghe"
+        },
+        {
+          "sign_id": "eetvam",
+          "vowel": "ఏ",
+          "sign_name_te": "ఏత్వం",
+          "form": "ఘే",
+          "translit": "ghē"
+        },
+        {
+          "sign_id": "aitvam",
+          "vowel": "ఐ",
+          "sign_name_te": "ఐత్వం",
+          "form": "ఘై",
+          "translit": "ghai"
+        },
+        {
+          "sign_id": "otvam",
+          "vowel": "ఒ",
+          "sign_name_te": "ఒత్వం",
+          "form": "ఘొ",
+          "translit": "gho"
+        },
+        {
+          "sign_id": "ootvam",
+          "vowel": "ఓ",
+          "sign_name_te": "ఓత్వం",
+          "form": "ఘో",
+          "translit": "ghō"
+        },
+        {
+          "sign_id": "autvam",
+          "vowel": "ఔ",
+          "sign_name_te": "ఔత్వం",
+          "form": "ఘౌ",
+          "translit": "ghau"
+        },
+        {
+          "sign_id": "sunna",
+          "vowel": "అం",
+          "sign_name_te": "సున్న",
+          "form": "ఘం",
+          "translit": "ghaṁ"
+        },
+        {
+          "sign_id": "visarga",
+          "vowel": "అః",
+          "sign_name_te": "విసర్గ",
+          "form": "ఘః",
+          "translit": "ghaḥ"
+        }
+      ]
+    },
+    {
+      "char": "ఙ",
+      "translit": "ṅa",
+      "varga": "క-వర్గం (Velar)",
+      "aspirated": false,
+      "retroflex": false,
+      "chapter": 8,
+      "ottu_tier": 1,
+      "dvitva_example": "ఙ్ఙ",
+      "gunintam": [
+        {
+          "sign_id": "talakattu",
+          "vowel": "అ",
+          "sign_name_te": "తలకట్టు",
+          "form": "ఙ",
+          "translit": "ṅa"
+        },
+        {
+          "sign_id": "dirgham",
+          "vowel": "ఆ",
+          "sign_name_te": "దీర్ఘం",
+          "form": "ఙా",
+          "translit": "ṅā"
+        },
+        {
+          "sign_id": "gudi",
+          "vowel": "ఇ",
+          "sign_name_te": "గుడి",
+          "form": "ఙి",
+          "translit": "ṅi"
+        },
+        {
+          "sign_id": "gudi_dirgham",
+          "vowel": "ఈ",
+          "sign_name_te": "గుడి దీర్ఘం",
+          "form": "ఙీ",
+          "translit": "ṅī"
+        },
+        {
+          "sign_id": "kommu",
+          "vowel": "ఉ",
+          "sign_name_te": "కొమ్ము",
+          "form": "ఙు",
+          "translit": "ṅu"
+        },
+        {
+          "sign_id": "kommu_dirgham",
+          "vowel": "ఊ",
+          "sign_name_te": "కొమ్ము దీర్ఘం",
+          "form": "ఙూ",
+          "translit": "ṅū"
+        },
+        {
+          "sign_id": "vatrusudi",
+          "vowel": "ఋ",
+          "sign_name_te": "వట్రుసుడి",
+          "form": "ఙృ",
+          "translit": "ṅṛ"
+        },
+        {
+          "sign_id": "etvam",
+          "vowel": "ఎ",
+          "sign_name_te": "ఎత్వం",
+          "form": "ఙె",
+          "translit": "ṅe"
+        },
+        {
+          "sign_id": "eetvam",
+          "vowel": "ఏ",
+          "sign_name_te": "ఏత్వం",
+          "form": "ఙే",
+          "translit": "ṅē"
+        },
+        {
+          "sign_id": "aitvam",
+          "vowel": "ఐ",
+          "sign_name_te": "ఐత్వం",
+          "form": "ఙై",
+          "translit": "ṅai"
+        },
+        {
+          "sign_id": "otvam",
+          "vowel": "ఒ",
+          "sign_name_te": "ఒత్వం",
+          "form": "ఙొ",
+          "translit": "ṅo"
+        },
+        {
+          "sign_id": "ootvam",
+          "vowel": "ఓ",
+          "sign_name_te": "ఓత్వం",
+          "form": "ఙో",
+          "translit": "ṅō"
+        },
+        {
+          "sign_id": "autvam",
+          "vowel": "ఔ",
+          "sign_name_te": "ఔత్వం",
+          "form": "ఙౌ",
+          "translit": "ṅau"
+        },
+        {
+          "sign_id": "sunna",
+          "vowel": "అం",
+          "sign_name_te": "సున్న",
+          "form": "ఙం",
+          "translit": "ṅaṁ"
+        },
+        {
+          "sign_id": "visarga",
+          "vowel": "అః",
+          "sign_name_te": "విసర్గ",
+          "form": "ఙః",
+          "translit": "ṅaḥ"
+        }
+      ]
+    },
+    {
+      "char": "చ",
+      "translit": "ca",
+      "varga": "చ-వర్గం (Palatal)",
+      "aspirated": false,
+      "retroflex": false,
+      "chapter": 4,
+      "ottu_tier": 2,
+      "dvitva_example": "చ్చ",
+      "gunintam": [
+        {
+          "sign_id": "talakattu",
+          "vowel": "అ",
+          "sign_name_te": "తలకట్టు",
+          "form": "చ",
+          "translit": "ca"
+        },
+        {
+          "sign_id": "dirgham",
+          "vowel": "ఆ",
+          "sign_name_te": "దీర్ఘం",
+          "form": "చా",
+          "translit": "cā"
+        },
+        {
+          "sign_id": "gudi",
+          "vowel": "ఇ",
+          "sign_name_te": "గుడి",
+          "form": "చి",
+          "translit": "ci"
+        },
+        {
+          "sign_id": "gudi_dirgham",
+          "vowel": "ఈ",
+          "sign_name_te": "గుడి దీర్ఘం",
+          "form": "చీ",
+          "translit": "cī"
+        },
+        {
+          "sign_id": "kommu",
+          "vowel": "ఉ",
+          "sign_name_te": "కొమ్ము",
+          "form": "చు",
+          "translit": "cu"
+        },
+        {
+          "sign_id": "kommu_dirgham",
+          "vowel": "ఊ",
+          "sign_name_te": "కొమ్ము దీర్ఘం",
+          "form": "చూ",
+          "translit": "cū"
+        },
+        {
+          "sign_id": "vatrusudi",
+          "vowel": "ఋ",
+          "sign_name_te": "వట్రుసుడి",
+          "form": "చృ",
+          "translit": "cṛ"
+        },
+        {
+          "sign_id": "etvam",
+          "vowel": "ఎ",
+          "sign_name_te": "ఎత్వం",
+          "form": "చె",
+          "translit": "ce"
+        },
+        {
+          "sign_id": "eetvam",
+          "vowel": "ఏ",
+          "sign_name_te": "ఏత్వం",
+          "form": "చే",
+          "translit": "cē"
+        },
+        {
+          "sign_id": "aitvam",
+          "vowel": "ఐ",
+          "sign_name_te": "ఐత్వం",
+          "form": "చై",
+          "translit": "cai"
+        },
+        {
+          "sign_id": "otvam",
+          "vowel": "ఒ",
+          "sign_name_te": "ఒత్వం",
+          "form": "చొ",
+          "translit": "co"
+        },
+        {
+          "sign_id": "ootvam",
+          "vowel": "ఓ",
+          "sign_name_te": "ఓత్వం",
+          "form": "చో",
+          "translit": "cō"
+        },
+        {
+          "sign_id": "autvam",
+          "vowel": "ఔ",
+          "sign_name_te": "ఔత్వం",
+          "form": "చౌ",
+          "translit": "cau"
+        },
+        {
+          "sign_id": "sunna",
+          "vowel": "అం",
+          "sign_name_te": "సున్న",
+          "form": "చం",
+          "translit": "caṁ"
+        },
+        {
+          "sign_id": "visarga",
+          "vowel": "అః",
+          "sign_name_te": "విసర్గ",
+          "form": "చః",
+          "translit": "caḥ"
+        }
+      ]
+    },
+    {
+      "char": "ఛ",
+      "translit": "cha",
+      "varga": "చ-వర్గం (Palatal)",
+      "aspirated": true,
+      "retroflex": false,
+      "chapter": 7,
+      "ottu_tier": 2,
+      "dvitva_example": "ఛ్ఛ",
+      "gunintam": [
+        {
+          "sign_id": "talakattu",
+          "vowel": "అ",
+          "sign_name_te": "తలకట్టు",
+          "form": "ఛ",
+          "translit": "cha"
+        },
+        {
+          "sign_id": "dirgham",
+          "vowel": "ఆ",
+          "sign_name_te": "దీర్ఘం",
+          "form": "ఛా",
+          "translit": "chā"
+        },
+        {
+          "sign_id": "gudi",
+          "vowel": "ఇ",
+          "sign_name_te": "గుడి",
+          "form": "ఛి",
+          "translit": "chi"
+        },
+        {
+          "sign_id": "gudi_dirgham",
+          "vowel": "ఈ",
+          "sign_name_te": "గుడి దీర్ఘం",
+          "form": "ఛీ",
+          "translit": "chī"
+        },
+        {
+          "sign_id": "kommu",
+          "vowel": "ఉ",
+          "sign_name_te": "కొమ్ము",
+          "form": "ఛు",
+          "translit": "chu"
+        },
+        {
+          "sign_id": "kommu_dirgham",
+          "vowel": "ఊ",
+          "sign_name_te": "కొమ్ము దీర్ఘం",
+          "form": "ఛూ",
+          "translit": "chū"
+        },
+        {
+          "sign_id": "vatrusudi",
+          "vowel": "ఋ",
+          "sign_name_te": "వట్రుసుడి",
+          "form": "ఛృ",
+          "translit": "chṛ"
+        },
+        {
+          "sign_id": "etvam",
+          "vowel": "ఎ",
+          "sign_name_te": "ఎత్వం",
+          "form": "ఛె",
+          "translit": "che"
+        },
+        {
+          "sign_id": "eetvam",
+          "vowel": "ఏ",
+          "sign_name_te": "ఏత్వం",
+          "form": "ఛే",
+          "translit": "chē"
+        },
+        {
+          "sign_id": "aitvam",
+          "vowel": "ఐ",
+          "sign_name_te": "ఐత్వం",
+          "form": "ఛై",
+          "translit": "chai"
+        },
+        {
+          "sign_id": "otvam",
+          "vowel": "ఒ",
+          "sign_name_te": "ఒత్వం",
+          "form": "ఛొ",
+          "translit": "cho"
+        },
+        {
+          "sign_id": "ootvam",
+          "vowel": "ఓ",
+          "sign_name_te": "ఓత్వం",
+          "form": "ఛో",
+          "translit": "chō"
+        },
+        {
+          "sign_id": "autvam",
+          "vowel": "ఔ",
+          "sign_name_te": "ఔత్వం",
+          "form": "ఛౌ",
+          "translit": "chau"
+        },
+        {
+          "sign_id": "sunna",
+          "vowel": "అం",
+          "sign_name_te": "సున్న",
+          "form": "ఛం",
+          "translit": "chaṁ"
+        },
+        {
+          "sign_id": "visarga",
+          "vowel": "అః",
+          "sign_name_te": "విసర్గ",
+          "form": "ఛః",
+          "translit": "chaḥ"
+        }
+      ]
+    },
+    {
+      "char": "జ",
+      "translit": "ja",
+      "varga": "చ-వర్గం (Palatal)",
+      "aspirated": false,
+      "retroflex": false,
+      "chapter": 5,
+      "ottu_tier": 1,
+      "dvitva_example": "జ్జ",
+      "gunintam": [
+        {
+          "sign_id": "talakattu",
+          "vowel": "అ",
+          "sign_name_te": "తలకట్టు",
+          "form": "జ",
+          "translit": "ja"
+        },
+        {
+          "sign_id": "dirgham",
+          "vowel": "ఆ",
+          "sign_name_te": "దీర్ఘం",
+          "form": "జా",
+          "translit": "jā"
+        },
+        {
+          "sign_id": "gudi",
+          "vowel": "ఇ",
+          "sign_name_te": "గుడి",
+          "form": "జి",
+          "translit": "ji"
+        },
+        {
+          "sign_id": "gudi_dirgham",
+          "vowel": "ఈ",
+          "sign_name_te": "గుడి దీర్ఘం",
+          "form": "జీ",
+          "translit": "jī"
+        },
+        {
+          "sign_id": "kommu",
+          "vowel": "ఉ",
+          "sign_name_te": "కొమ్ము",
+          "form": "జు",
+          "translit": "ju"
+        },
+        {
+          "sign_id": "kommu_dirgham",
+          "vowel": "ఊ",
+          "sign_name_te": "కొమ్ము దీర్ఘం",
+          "form": "జూ",
+          "translit": "jū"
+        },
+        {
+          "sign_id": "vatrusudi",
+          "vowel": "ఋ",
+          "sign_name_te": "వట్రుసుడి",
+          "form": "జృ",
+          "translit": "jṛ"
+        },
+        {
+          "sign_id": "etvam",
+          "vowel": "ఎ",
+          "sign_name_te": "ఎత్వం",
+          "form": "జె",
+          "translit": "je"
+        },
+        {
+          "sign_id": "eetvam",
+          "vowel": "ఏ",
+          "sign_name_te": "ఏత్వం",
+          "form": "జే",
+          "translit": "jē"
+        },
+        {
+          "sign_id": "aitvam",
+          "vowel": "ఐ",
+          "sign_name_te": "ఐత్వం",
+          "form": "జై",
+          "translit": "jai"
+        },
+        {
+          "sign_id": "otvam",
+          "vowel": "ఒ",
+          "sign_name_te": "ఒత్వం",
+          "form": "జొ",
+          "translit": "jo"
+        },
+        {
+          "sign_id": "ootvam",
+          "vowel": "ఓ",
+          "sign_name_te": "ఓత్వం",
+          "form": "జో",
+          "translit": "jō"
+        },
+        {
+          "sign_id": "autvam",
+          "vowel": "ఔ",
+          "sign_name_te": "ఔత్వం",
+          "form": "జౌ",
+          "translit": "jau"
+        },
+        {
+          "sign_id": "sunna",
+          "vowel": "అం",
+          "sign_name_te": "సున్న",
+          "form": "జం",
+          "translit": "jaṁ"
+        },
+        {
+          "sign_id": "visarga",
+          "vowel": "అః",
+          "sign_name_te": "విసర్గ",
+          "form": "జః",
+          "translit": "jaḥ"
+        }
+      ]
+    },
+    {
+      "char": "ఝ",
+      "translit": "jha",
+      "varga": "చ-వర్గం (Palatal)",
+      "aspirated": true,
+      "retroflex": false,
+      "chapter": 7,
+      "ottu_tier": 2,
+      "dvitva_example": "ఝ్ఝ",
+      "gunintam": [
+        {
+          "sign_id": "talakattu",
+          "vowel": "అ",
+          "sign_name_te": "తలకట్టు",
+          "form": "ఝ",
+          "translit": "jha"
+        },
+        {
+          "sign_id": "dirgham",
+          "vowel": "ఆ",
+          "sign_name_te": "దీర్ఘం",
+          "form": "ఝా",
+          "translit": "jhā"
+        },
+        {
+          "sign_id": "gudi",
+          "vowel": "ఇ",
+          "sign_name_te": "గుడి",
+          "form": "ఝి",
+          "translit": "jhi"
+        },
+        {
+          "sign_id": "gudi_dirgham",
+          "vowel": "ఈ",
+          "sign_name_te": "గుడి దీర్ఘం",
+          "form": "ఝీ",
+          "translit": "jhī"
+        },
+        {
+          "sign_id": "kommu",
+          "vowel": "ఉ",
+          "sign_name_te": "కొమ్ము",
+          "form": "ఝు",
+          "translit": "jhu"
+        },
+        {
+          "sign_id": "kommu_dirgham",
+          "vowel": "ఊ",
+          "sign_name_te": "కొమ్ము దీర్ఘం",
+          "form": "ఝూ",
+          "translit": "jhū"
+        },
+        {
+          "sign_id": "vatrusudi",
+          "vowel": "ఋ",
+          "sign_name_te": "వట్రుసుడి",
+          "form": "ఝృ",
+          "translit": "jhṛ"
+        },
+        {
+          "sign_id": "etvam",
+          "vowel": "ఎ",
+          "sign_name_te": "ఎత్వం",
+          "form": "ఝె",
+          "translit": "jhe"
+        },
+        {
+          "sign_id": "eetvam",
+          "vowel": "ఏ",
+          "sign_name_te": "ఏత్వం",
+          "form": "ఝే",
+          "translit": "jhē"
+        },
+        {
+          "sign_id": "aitvam",
+          "vowel": "ఐ",
+          "sign_name_te": "ఐత్వం",
+          "form": "ఝై",
+          "translit": "jhai"
+        },
+        {
+          "sign_id": "otvam",
+          "vowel": "ఒ",
+          "sign_name_te": "ఒత్వం",
+          "form": "ఝొ",
+          "translit": "jho"
+        },
+        {
+          "sign_id": "ootvam",
+          "vowel": "ఓ",
+          "sign_name_te": "ఓత్వం",
+          "form": "ఝో",
+          "translit": "jhō"
+        },
+        {
+          "sign_id": "autvam",
+          "vowel": "ఔ",
+          "sign_name_te": "ఔత్వం",
+          "form": "ఝౌ",
+          "translit": "jhau"
+        },
+        {
+          "sign_id": "sunna",
+          "vowel": "అం",
+          "sign_name_te": "సున్న",
+          "form": "ఝం",
+          "translit": "jhaṁ"
+        },
+        {
+          "sign_id": "visarga",
+          "vowel": "అః",
+          "sign_name_te": "విసర్గ",
+          "form": "ఝః",
+          "translit": "jhaḥ"
+        }
+      ]
+    },
+    {
+      "char": "ఞ",
+      "translit": "ña",
+      "varga": "చ-వర్గం (Palatal)",
+      "aspirated": false,
+      "retroflex": false,
+      "chapter": 8,
+      "ottu_tier": 1,
+      "dvitva_example": "ఞ్ఞ",
+      "gunintam": [
+        {
+          "sign_id": "talakattu",
+          "vowel": "అ",
+          "sign_name_te": "తలకట్టు",
+          "form": "ఞ",
+          "translit": "ña"
+        },
+        {
+          "sign_id": "dirgham",
+          "vowel": "ఆ",
+          "sign_name_te": "దీర్ఘం",
+          "form": "ఞా",
+          "translit": "ñā"
+        },
+        {
+          "sign_id": "gudi",
+          "vowel": "ఇ",
+          "sign_name_te": "గుడి",
+          "form": "ఞి",
+          "translit": "ñi"
+        },
+        {
+          "sign_id": "gudi_dirgham",
+          "vowel": "ఈ",
+          "sign_name_te": "గుడి దీర్ఘం",
+          "form": "ఞీ",
+          "translit": "ñī"
+        },
+        {
+          "sign_id": "kommu",
+          "vowel": "ఉ",
+          "sign_name_te": "కొమ్ము",
+          "form": "ఞు",
+          "translit": "ñu"
+        },
+        {
+          "sign_id": "kommu_dirgham",
+          "vowel": "ఊ",
+          "sign_name_te": "కొమ్ము దీర్ఘం",
+          "form": "ఞూ",
+          "translit": "ñū"
+        },
+        {
+          "sign_id": "vatrusudi",
+          "vowel": "ఋ",
+          "sign_name_te": "వట్రుసుడి",
+          "form": "ఞృ",
+          "translit": "ñṛ"
+        },
+        {
+          "sign_id": "etvam",
+          "vowel": "ఎ",
+          "sign_name_te": "ఎత్వం",
+          "form": "ఞె",
+          "translit": "ñe"
+        },
+        {
+          "sign_id": "eetvam",
+          "vowel": "ఏ",
+          "sign_name_te": "ఏత్వం",
+          "form": "ఞే",
+          "translit": "ñē"
+        },
+        {
+          "sign_id": "aitvam",
+          "vowel": "ఐ",
+          "sign_name_te": "ఐత్వం",
+          "form": "ఞై",
+          "translit": "ñai"
+        },
+        {
+          "sign_id": "otvam",
+          "vowel": "ఒ",
+          "sign_name_te": "ఒత్వం",
+          "form": "ఞొ",
+          "translit": "ño"
+        },
+        {
+          "sign_id": "ootvam",
+          "vowel": "ఓ",
+          "sign_name_te": "ఓత్వం",
+          "form": "ఞో",
+          "translit": "ñō"
+        },
+        {
+          "sign_id": "autvam",
+          "vowel": "ఔ",
+          "sign_name_te": "ఔత్వం",
+          "form": "ఞౌ",
+          "translit": "ñau"
+        },
+        {
+          "sign_id": "sunna",
+          "vowel": "అం",
+          "sign_name_te": "సున్న",
+          "form": "ఞం",
+          "translit": "ñaṁ"
+        },
+        {
+          "sign_id": "visarga",
+          "vowel": "అః",
+          "sign_name_te": "విసర్గ",
+          "form": "ఞః",
+          "translit": "ñaḥ"
+        }
+      ]
+    },
+    {
+      "char": "ట",
+      "translit": "ṭa",
+      "varga": "ట-వర్గం (Retroflex)",
+      "aspirated": false,
+      "retroflex": true,
+      "chapter": 5,
+      "ottu_tier": 1,
+      "dvitva_example": "ట్ట",
+      "gunintam": [
+        {
+          "sign_id": "talakattu",
+          "vowel": "అ",
+          "sign_name_te": "తలకట్టు",
+          "form": "ట",
+          "translit": "ṭa"
+        },
+        {
+          "sign_id": "dirgham",
+          "vowel": "ఆ",
+          "sign_name_te": "దీర్ఘం",
+          "form": "టా",
+          "translit": "ṭā"
+        },
+        {
+          "sign_id": "gudi",
+          "vowel": "ఇ",
+          "sign_name_te": "గుడి",
+          "form": "టి",
+          "translit": "ṭi"
+        },
+        {
+          "sign_id": "gudi_dirgham",
+          "vowel": "ఈ",
+          "sign_name_te": "గుడి దీర్ఘం",
+          "form": "టీ",
+          "translit": "ṭī"
+        },
+        {
+          "sign_id": "kommu",
+          "vowel": "ఉ",
+          "sign_name_te": "కొమ్ము",
+          "form": "టు",
+          "translit": "ṭu"
+        },
+        {
+          "sign_id": "kommu_dirgham",
+          "vowel": "ఊ",
+          "sign_name_te": "కొమ్ము దీర్ఘం",
+          "form": "టూ",
+          "translit": "ṭū"
+        },
+        {
+          "sign_id": "vatrusudi",
+          "vowel": "ఋ",
+          "sign_name_te": "వట్రుసుడి",
+          "form": "టృ",
+          "translit": "ṭṛ"
+        },
+        {
+          "sign_id": "etvam",
+          "vowel": "ఎ",
+          "sign_name_te": "ఎత్వం",
+          "form": "టె",
+          "translit": "ṭe"
+        },
+        {
+          "sign_id": "eetvam",
+          "vowel": "ఏ",
+          "sign_name_te": "ఏత్వం",
+          "form": "టే",
+          "translit": "ṭē"
+        },
+        {
+          "sign_id": "aitvam",
+          "vowel": "ఐ",
+          "sign_name_te": "ఐత్వం",
+          "form": "టై",
+          "translit": "ṭai"
+        },
+        {
+          "sign_id": "otvam",
+          "vowel": "ఒ",
+          "sign_name_te": "ఒత్వం",
+          "form": "టొ",
+          "translit": "ṭo"
+        },
+        {
+          "sign_id": "ootvam",
+          "vowel": "ఓ",
+          "sign_name_te": "ఓత్వం",
+          "form": "టో",
+          "translit": "ṭō"
+        },
+        {
+          "sign_id": "autvam",
+          "vowel": "ఔ",
+          "sign_name_te": "ఔత్వం",
+          "form": "టౌ",
+          "translit": "ṭau"
+        },
+        {
+          "sign_id": "sunna",
+          "vowel": "అం",
+          "sign_name_te": "సున్న",
+          "form": "టం",
+          "translit": "ṭaṁ"
+        },
+        {
+          "sign_id": "visarga",
+          "vowel": "అః",
+          "sign_name_te": "విసర్గ",
+          "form": "టః",
+          "translit": "ṭaḥ"
+        }
+      ]
+    },
+    {
+      "char": "ఠ",
+      "translit": "ṭha",
+      "varga": "ట-వర్గం (Retroflex)",
+      "aspirated": true,
+      "retroflex": true,
+      "chapter": 8,
+      "ottu_tier": 1,
+      "dvitva_example": "ఠ్ఠ",
+      "gunintam": [
+        {
+          "sign_id": "talakattu",
+          "vowel": "అ",
+          "sign_name_te": "తలకట్టు",
+          "form": "ఠ",
+          "translit": "ṭha"
+        },
+        {
+          "sign_id": "dirgham",
+          "vowel": "ఆ",
+          "sign_name_te": "దీర్ఘం",
+          "form": "ఠా",
+          "translit": "ṭhā"
+        },
+        {
+          "sign_id": "gudi",
+          "vowel": "ఇ",
+          "sign_name_te": "గుడి",
+          "form": "ఠి",
+          "translit": "ṭhi"
+        },
+        {
+          "sign_id": "gudi_dirgham",
+          "vowel": "ఈ",
+          "sign_name_te": "గుడి దీర్ఘం",
+          "form": "ఠీ",
+          "translit": "ṭhī"
+        },
+        {
+          "sign_id": "kommu",
+          "vowel": "ఉ",
+          "sign_name_te": "కొమ్ము",
+          "form": "ఠు",
+          "translit": "ṭhu"
+        },
+        {
+          "sign_id": "kommu_dirgham",
+          "vowel": "ఊ",
+          "sign_name_te": "కొమ్ము దీర్ఘం",
+          "form": "ఠూ",
+          "translit": "ṭhū"
+        },
+        {
+          "sign_id": "vatrusudi",
+          "vowel": "ఋ",
+          "sign_name_te": "వట్రుసుడి",
+          "form": "ఠృ",
+          "translit": "ṭhṛ"
+        },
+        {
+          "sign_id": "etvam",
+          "vowel": "ఎ",
+          "sign_name_te": "ఎత్వం",
+          "form": "ఠె",
+          "translit": "ṭhe"
+        },
+        {
+          "sign_id": "eetvam",
+          "vowel": "ఏ",
+          "sign_name_te": "ఏత్వం",
+          "form": "ఠే",
+          "translit": "ṭhē"
+        },
+        {
+          "sign_id": "aitvam",
+          "vowel": "ఐ",
+          "sign_name_te": "ఐత్వం",
+          "form": "ఠై",
+          "translit": "ṭhai"
+        },
+        {
+          "sign_id": "otvam",
+          "vowel": "ఒ",
+          "sign_name_te": "ఒత్వం",
+          "form": "ఠొ",
+          "translit": "ṭho"
+        },
+        {
+          "sign_id": "ootvam",
+          "vowel": "ఓ",
+          "sign_name_te": "ఓత్వం",
+          "form": "ఠో",
+          "translit": "ṭhō"
+        },
+        {
+          "sign_id": "autvam",
+          "vowel": "ఔ",
+          "sign_name_te": "ఔత్వం",
+          "form": "ఠౌ",
+          "translit": "ṭhau"
+        },
+        {
+          "sign_id": "sunna",
+          "vowel": "అం",
+          "sign_name_te": "సున్న",
+          "form": "ఠం",
+          "translit": "ṭhaṁ"
+        },
+        {
+          "sign_id": "visarga",
+          "vowel": "అః",
+          "sign_name_te": "విసర్గ",
+          "form": "ఠః",
+          "translit": "ṭhaḥ"
+        }
+      ]
+    },
+    {
+      "char": "డ",
+      "translit": "ḍa",
+      "varga": "ట-వర్గం (Retroflex)",
+      "aspirated": false,
+      "retroflex": true,
+      "chapter": 1,
+      "ottu_tier": 1,
+      "dvitva_example": "డ్డ",
+      "gunintam": [
+        {
+          "sign_id": "talakattu",
+          "vowel": "అ",
+          "sign_name_te": "తలకట్టు",
+          "form": "డ",
+          "translit": "ḍa"
+        },
+        {
+          "sign_id": "dirgham",
+          "vowel": "ఆ",
+          "sign_name_te": "దీర్ఘం",
+          "form": "డా",
+          "translit": "ḍā"
+        },
+        {
+          "sign_id": "gudi",
+          "vowel": "ఇ",
+          "sign_name_te": "గుడి",
+          "form": "డి",
+          "translit": "ḍi"
+        },
+        {
+          "sign_id": "gudi_dirgham",
+          "vowel": "ఈ",
+          "sign_name_te": "గుడి దీర్ఘం",
+          "form": "డీ",
+          "translit": "ḍī"
+        },
+        {
+          "sign_id": "kommu",
+          "vowel": "ఉ",
+          "sign_name_te": "కొమ్ము",
+          "form": "డు",
+          "translit": "ḍu"
+        },
+        {
+          "sign_id": "kommu_dirgham",
+          "vowel": "ఊ",
+          "sign_name_te": "కొమ్ము దీర్ఘం",
+          "form": "డూ",
+          "translit": "ḍū"
+        },
+        {
+          "sign_id": "vatrusudi",
+          "vowel": "ఋ",
+          "sign_name_te": "వట్రుసుడి",
+          "form": "డృ",
+          "translit": "ḍṛ"
+        },
+        {
+          "sign_id": "etvam",
+          "vowel": "ఎ",
+          "sign_name_te": "ఎత్వం",
+          "form": "డె",
+          "translit": "ḍe"
+        },
+        {
+          "sign_id": "eetvam",
+          "vowel": "ఏ",
+          "sign_name_te": "ఏత్వం",
+          "form": "డే",
+          "translit": "ḍē"
+        },
+        {
+          "sign_id": "aitvam",
+          "vowel": "ఐ",
+          "sign_name_te": "ఐత్వం",
+          "form": "డై",
+          "translit": "ḍai"
+        },
+        {
+          "sign_id": "otvam",
+          "vowel": "ఒ",
+          "sign_name_te": "ఒత్వం",
+          "form": "డొ",
+          "translit": "ḍo"
+        },
+        {
+          "sign_id": "ootvam",
+          "vowel": "ఓ",
+          "sign_name_te": "ఓత్వం",
+          "form": "డో",
+          "translit": "ḍō"
+        },
+        {
+          "sign_id": "autvam",
+          "vowel": "ఔ",
+          "sign_name_te": "ఔత్వం",
+          "form": "డౌ",
+          "translit": "ḍau"
+        },
+        {
+          "sign_id": "sunna",
+          "vowel": "అం",
+          "sign_name_te": "సున్న",
+          "form": "డం",
+          "translit": "ḍaṁ"
+        },
+        {
+          "sign_id": "visarga",
+          "vowel": "అః",
+          "sign_name_te": "విసర్గ",
+          "form": "డః",
+          "translit": "ḍaḥ"
+        }
+      ]
+    },
+    {
+      "char": "ఢ",
+      "translit": "ḍha",
+      "varga": "ట-వర్గం (Retroflex)",
+      "aspirated": true,
+      "retroflex": true,
+      "chapter": 8,
+      "ottu_tier": 1,
+      "dvitva_example": "ఢ్ఢ",
+      "gunintam": [
+        {
+          "sign_id": "talakattu",
+          "vowel": "అ",
+          "sign_name_te": "తలకట్టు",
+          "form": "ఢ",
+          "translit": "ḍha"
+        },
+        {
+          "sign_id": "dirgham",
+          "vowel": "ఆ",
+          "sign_name_te": "దీర్ఘం",
+          "form": "ఢా",
+          "translit": "ḍhā"
+        },
+        {
+          "sign_id": "gudi",
+          "vowel": "ఇ",
+          "sign_name_te": "గుడి",
+          "form": "ఢి",
+          "translit": "ḍhi"
+        },
+        {
+          "sign_id": "gudi_dirgham",
+          "vowel": "ఈ",
+          "sign_name_te": "గుడి దీర్ఘం",
+          "form": "ఢీ",
+          "translit": "ḍhī"
+        },
+        {
+          "sign_id": "kommu",
+          "vowel": "ఉ",
+          "sign_name_te": "కొమ్ము",
+          "form": "ఢు",
+          "translit": "ḍhu"
+        },
+        {
+          "sign_id": "kommu_dirgham",
+          "vowel": "ఊ",
+          "sign_name_te": "కొమ్ము దీర్ఘం",
+          "form": "ఢూ",
+          "translit": "ḍhū"
+        },
+        {
+          "sign_id": "vatrusudi",
+          "vowel": "ఋ",
+          "sign_name_te": "వట్రుసుడి",
+          "form": "ఢృ",
+          "translit": "ḍhṛ"
+        },
+        {
+          "sign_id": "etvam",
+          "vowel": "ఎ",
+          "sign_name_te": "ఎత్వం",
+          "form": "ఢె",
+          "translit": "ḍhe"
+        },
+        {
+          "sign_id": "eetvam",
+          "vowel": "ఏ",
+          "sign_name_te": "ఏత్వం",
+          "form": "ఢే",
+          "translit": "ḍhē"
+        },
+        {
+          "sign_id": "aitvam",
+          "vowel": "ఐ",
+          "sign_name_te": "ఐత్వం",
+          "form": "ఢై",
+          "translit": "ḍhai"
+        },
+        {
+          "sign_id": "otvam",
+          "vowel": "ఒ",
+          "sign_name_te": "ఒత్వం",
+          "form": "ఢొ",
+          "translit": "ḍho"
+        },
+        {
+          "sign_id": "ootvam",
+          "vowel": "ఓ",
+          "sign_name_te": "ఓత్వం",
+          "form": "ఢో",
+          "translit": "ḍhō"
+        },
+        {
+          "sign_id": "autvam",
+          "vowel": "ఔ",
+          "sign_name_te": "ఔత్వం",
+          "form": "ఢౌ",
+          "translit": "ḍhau"
+        },
+        {
+          "sign_id": "sunna",
+          "vowel": "అం",
+          "sign_name_te": "సున్న",
+          "form": "ఢం",
+          "translit": "ḍhaṁ"
+        },
+        {
+          "sign_id": "visarga",
+          "vowel": "అః",
+          "sign_name_te": "విసర్గ",
+          "form": "ఢః",
+          "translit": "ḍhaḥ"
+        }
+      ]
+    },
+    {
+      "char": "ణ",
+      "translit": "ṇa",
+      "varga": "ట-వర్గం (Retroflex)",
+      "aspirated": false,
+      "retroflex": true,
+      "chapter": 8,
+      "ottu_tier": 1,
+      "dvitva_example": "ణ్ణ",
+      "gunintam": [
+        {
+          "sign_id": "talakattu",
+          "vowel": "అ",
+          "sign_name_te": "తలకట్టు",
+          "form": "ణ",
+          "translit": "ṇa"
+        },
+        {
+          "sign_id": "dirgham",
+          "vowel": "ఆ",
+          "sign_name_te": "దీర్ఘం",
+          "form": "ణా",
+          "translit": "ṇā"
+        },
+        {
+          "sign_id": "gudi",
+          "vowel": "ఇ",
+          "sign_name_te": "గుడి",
+          "form": "ణి",
+          "translit": "ṇi"
+        },
+        {
+          "sign_id": "gudi_dirgham",
+          "vowel": "ఈ",
+          "sign_name_te": "గుడి దీర్ఘం",
+          "form": "ణీ",
+          "translit": "ṇī"
+        },
+        {
+          "sign_id": "kommu",
+          "vowel": "ఉ",
+          "sign_name_te": "కొమ్ము",
+          "form": "ణు",
+          "translit": "ṇu"
+        },
+        {
+          "sign_id": "kommu_dirgham",
+          "vowel": "ఊ",
+          "sign_name_te": "కొమ్ము దీర్ఘం",
+          "form": "ణూ",
+          "translit": "ṇū"
+        },
+        {
+          "sign_id": "vatrusudi",
+          "vowel": "ఋ",
+          "sign_name_te": "వట్రుసుడి",
+          "form": "ణృ",
+          "translit": "ṇṛ"
+        },
+        {
+          "sign_id": "etvam",
+          "vowel": "ఎ",
+          "sign_name_te": "ఎత్వం",
+          "form": "ణె",
+          "translit": "ṇe"
+        },
+        {
+          "sign_id": "eetvam",
+          "vowel": "ఏ",
+          "sign_name_te": "ఏత్వం",
+          "form": "ణే",
+          "translit": "ṇē"
+        },
+        {
+          "sign_id": "aitvam",
+          "vowel": "ఐ",
+          "sign_name_te": "ఐత్వం",
+          "form": "ణై",
+          "translit": "ṇai"
+        },
+        {
+          "sign_id": "otvam",
+          "vowel": "ఒ",
+          "sign_name_te": "ఒత్వం",
+          "form": "ణొ",
+          "translit": "ṇo"
+        },
+        {
+          "sign_id": "ootvam",
+          "vowel": "ఓ",
+          "sign_name_te": "ఓత్వం",
+          "form": "ణో",
+          "translit": "ṇō"
+        },
+        {
+          "sign_id": "autvam",
+          "vowel": "ఔ",
+          "sign_name_te": "ఔత్వం",
+          "form": "ణౌ",
+          "translit": "ṇau"
+        },
+        {
+          "sign_id": "sunna",
+          "vowel": "అం",
+          "sign_name_te": "సున్న",
+          "form": "ణం",
+          "translit": "ṇaṁ"
+        },
+        {
+          "sign_id": "visarga",
+          "vowel": "అః",
+          "sign_name_te": "విసర్గ",
+          "form": "ణః",
+          "translit": "ṇaḥ"
+        }
+      ]
+    },
+    {
+      "char": "త",
+      "translit": "ta",
+      "varga": "త-వర్గం (Dental)",
+      "aspirated": false,
+      "retroflex": false,
+      "chapter": 2,
+      "ottu_tier": 3,
+      "dvitva_example": "త్త",
+      "gunintam": [
+        {
+          "sign_id": "talakattu",
+          "vowel": "అ",
+          "sign_name_te": "తలకట్టు",
+          "form": "త",
+          "translit": "ta"
+        },
+        {
+          "sign_id": "dirgham",
+          "vowel": "ఆ",
+          "sign_name_te": "దీర్ఘం",
+          "form": "తా",
+          "translit": "tā"
+        },
+        {
+          "sign_id": "gudi",
+          "vowel": "ఇ",
+          "sign_name_te": "గుడి",
+          "form": "తి",
+          "translit": "ti"
+        },
+        {
+          "sign_id": "gudi_dirgham",
+          "vowel": "ఈ",
+          "sign_name_te": "గుడి దీర్ఘం",
+          "form": "తీ",
+          "translit": "tī"
+        },
+        {
+          "sign_id": "kommu",
+          "vowel": "ఉ",
+          "sign_name_te": "కొమ్ము",
+          "form": "తు",
+          "translit": "tu"
+        },
+        {
+          "sign_id": "kommu_dirgham",
+          "vowel": "ఊ",
+          "sign_name_te": "కొమ్ము దీర్ఘం",
+          "form": "తూ",
+          "translit": "tū"
+        },
+        {
+          "sign_id": "vatrusudi",
+          "vowel": "ఋ",
+          "sign_name_te": "వట్రుసుడి",
+          "form": "తృ",
+          "translit": "tṛ"
+        },
+        {
+          "sign_id": "etvam",
+          "vowel": "ఎ",
+          "sign_name_te": "ఎత్వం",
+          "form": "తె",
+          "translit": "te"
+        },
+        {
+          "sign_id": "eetvam",
+          "vowel": "ఏ",
+          "sign_name_te": "ఏత్వం",
+          "form": "తే",
+          "translit": "tē"
+        },
+        {
+          "sign_id": "aitvam",
+          "vowel": "ఐ",
+          "sign_name_te": "ఐత్వం",
+          "form": "తై",
+          "translit": "tai"
+        },
+        {
+          "sign_id": "otvam",
+          "vowel": "ఒ",
+          "sign_name_te": "ఒత్వం",
+          "form": "తొ",
+          "translit": "to"
+        },
+        {
+          "sign_id": "ootvam",
+          "vowel": "ఓ",
+          "sign_name_te": "ఓత్వం",
+          "form": "తో",
+          "translit": "tō"
+        },
+        {
+          "sign_id": "autvam",
+          "vowel": "ఔ",
+          "sign_name_te": "ఔత్వం",
+          "form": "తౌ",
+          "translit": "tau"
+        },
+        {
+          "sign_id": "sunna",
+          "vowel": "అం",
+          "sign_name_te": "సున్న",
+          "form": "తం",
+          "translit": "taṁ"
+        },
+        {
+          "sign_id": "visarga",
+          "vowel": "అః",
+          "sign_name_te": "విసర్గ",
+          "form": "తః",
+          "translit": "taḥ"
+        }
+      ]
+    },
+    {
+      "char": "థ",
+      "translit": "tha",
+      "varga": "త-వర్గం (Dental)",
+      "aspirated": true,
+      "retroflex": false,
+      "chapter": 8,
+      "ottu_tier": 2,
+      "dvitva_example": "థ్థ",
+      "gunintam": [
+        {
+          "sign_id": "talakattu",
+          "vowel": "అ",
+          "sign_name_te": "తలకట్టు",
+          "form": "థ",
+          "translit": "tha"
+        },
+        {
+          "sign_id": "dirgham",
+          "vowel": "ఆ",
+          "sign_name_te": "దీర్ఘం",
+          "form": "థా",
+          "translit": "thā"
+        },
+        {
+          "sign_id": "gudi",
+          "vowel": "ఇ",
+          "sign_name_te": "గుడి",
+          "form": "థి",
+          "translit": "thi"
+        },
+        {
+          "sign_id": "gudi_dirgham",
+          "vowel": "ఈ",
+          "sign_name_te": "గుడి దీర్ఘం",
+          "form": "థీ",
+          "translit": "thī"
+        },
+        {
+          "sign_id": "kommu",
+          "vowel": "ఉ",
+          "sign_name_te": "కొమ్ము",
+          "form": "థు",
+          "translit": "thu"
+        },
+        {
+          "sign_id": "kommu_dirgham",
+          "vowel": "ఊ",
+          "sign_name_te": "కొమ్ము దీర్ఘం",
+          "form": "థూ",
+          "translit": "thū"
+        },
+        {
+          "sign_id": "vatrusudi",
+          "vowel": "ఋ",
+          "sign_name_te": "వట్రుసుడి",
+          "form": "థృ",
+          "translit": "thṛ"
+        },
+        {
+          "sign_id": "etvam",
+          "vowel": "ఎ",
+          "sign_name_te": "ఎత్వం",
+          "form": "థె",
+          "translit": "the"
+        },
+        {
+          "sign_id": "eetvam",
+          "vowel": "ఏ",
+          "sign_name_te": "ఏత్వం",
+          "form": "థే",
+          "translit": "thē"
+        },
+        {
+          "sign_id": "aitvam",
+          "vowel": "ఐ",
+          "sign_name_te": "ఐత్వం",
+          "form": "థై",
+          "translit": "thai"
+        },
+        {
+          "sign_id": "otvam",
+          "vowel": "ఒ",
+          "sign_name_te": "ఒత్వం",
+          "form": "థొ",
+          "translit": "tho"
+        },
+        {
+          "sign_id": "ootvam",
+          "vowel": "ఓ",
+          "sign_name_te": "ఓత్వం",
+          "form": "థో",
+          "translit": "thō"
+        },
+        {
+          "sign_id": "autvam",
+          "vowel": "ఔ",
+          "sign_name_te": "ఔత్వం",
+          "form": "థౌ",
+          "translit": "thau"
+        },
+        {
+          "sign_id": "sunna",
+          "vowel": "అం",
+          "sign_name_te": "సున్న",
+          "form": "థం",
+          "translit": "thaṁ"
+        },
+        {
+          "sign_id": "visarga",
+          "vowel": "అః",
+          "sign_name_te": "విసర్గ",
+          "form": "థః",
+          "translit": "thaḥ"
+        }
+      ]
+    },
+    {
+      "char": "ద",
+      "translit": "da",
+      "varga": "త-వర్గం (Dental)",
+      "aspirated": false,
+      "retroflex": false,
+      "chapter": 5,
+      "ottu_tier": 2,
+      "dvitva_example": "ద్ద",
+      "gunintam": [
+        {
+          "sign_id": "talakattu",
+          "vowel": "అ",
+          "sign_name_te": "తలకట్టు",
+          "form": "ద",
+          "translit": "da"
+        },
+        {
+          "sign_id": "dirgham",
+          "vowel": "ఆ",
+          "sign_name_te": "దీర్ఘం",
+          "form": "దా",
+          "translit": "dā"
+        },
+        {
+          "sign_id": "gudi",
+          "vowel": "ఇ",
+          "sign_name_te": "గుడి",
+          "form": "ది",
+          "translit": "di"
+        },
+        {
+          "sign_id": "gudi_dirgham",
+          "vowel": "ఈ",
+          "sign_name_te": "గుడి దీర్ఘం",
+          "form": "దీ",
+          "translit": "dī"
+        },
+        {
+          "sign_id": "kommu",
+          "vowel": "ఉ",
+          "sign_name_te": "కొమ్ము",
+          "form": "దు",
+          "translit": "du"
+        },
+        {
+          "sign_id": "kommu_dirgham",
+          "vowel": "ఊ",
+          "sign_name_te": "కొమ్ము దీర్ఘం",
+          "form": "దూ",
+          "translit": "dū"
+        },
+        {
+          "sign_id": "vatrusudi",
+          "vowel": "ఋ",
+          "sign_name_te": "వట్రుసుడి",
+          "form": "దృ",
+          "translit": "dṛ"
+        },
+        {
+          "sign_id": "etvam",
+          "vowel": "ఎ",
+          "sign_name_te": "ఎత్వం",
+          "form": "దె",
+          "translit": "de"
+        },
+        {
+          "sign_id": "eetvam",
+          "vowel": "ఏ",
+          "sign_name_te": "ఏత్వం",
+          "form": "దే",
+          "translit": "dē"
+        },
+        {
+          "sign_id": "aitvam",
+          "vowel": "ఐ",
+          "sign_name_te": "ఐత్వం",
+          "form": "దై",
+          "translit": "dai"
+        },
+        {
+          "sign_id": "otvam",
+          "vowel": "ఒ",
+          "sign_name_te": "ఒత్వం",
+          "form": "దొ",
+          "translit": "do"
+        },
+        {
+          "sign_id": "ootvam",
+          "vowel": "ఓ",
+          "sign_name_te": "ఓత్వం",
+          "form": "దో",
+          "translit": "dō"
+        },
+        {
+          "sign_id": "autvam",
+          "vowel": "ఔ",
+          "sign_name_te": "ఔత్వం",
+          "form": "దౌ",
+          "translit": "dau"
+        },
+        {
+          "sign_id": "sunna",
+          "vowel": "అం",
+          "sign_name_te": "సున్న",
+          "form": "దం",
+          "translit": "daṁ"
+        },
+        {
+          "sign_id": "visarga",
+          "vowel": "అః",
+          "sign_name_te": "విసర్గ",
+          "form": "దః",
+          "translit": "daḥ"
+        }
+      ]
+    },
+    {
+      "char": "ధ",
+      "translit": "dha",
+      "varga": "త-వర్గం (Dental)",
+      "aspirated": true,
+      "retroflex": false,
+      "chapter": 8,
+      "ottu_tier": 2,
+      "dvitva_example": "ధ్ధ",
+      "gunintam": [
+        {
+          "sign_id": "talakattu",
+          "vowel": "అ",
+          "sign_name_te": "తలకట్టు",
+          "form": "ధ",
+          "translit": "dha"
+        },
+        {
+          "sign_id": "dirgham",
+          "vowel": "ఆ",
+          "sign_name_te": "దీర్ఘం",
+          "form": "ధా",
+          "translit": "dhā"
+        },
+        {
+          "sign_id": "gudi",
+          "vowel": "ఇ",
+          "sign_name_te": "గుడి",
+          "form": "ధి",
+          "translit": "dhi"
+        },
+        {
+          "sign_id": "gudi_dirgham",
+          "vowel": "ఈ",
+          "sign_name_te": "గుడి దీర్ఘం",
+          "form": "ధీ",
+          "translit": "dhī"
+        },
+        {
+          "sign_id": "kommu",
+          "vowel": "ఉ",
+          "sign_name_te": "కొమ్ము",
+          "form": "ధు",
+          "translit": "dhu"
+        },
+        {
+          "sign_id": "kommu_dirgham",
+          "vowel": "ఊ",
+          "sign_name_te": "కొమ్ము దీర్ఘం",
+          "form": "ధూ",
+          "translit": "dhū"
+        },
+        {
+          "sign_id": "vatrusudi",
+          "vowel": "ఋ",
+          "sign_name_te": "వట్రుసుడి",
+          "form": "ధృ",
+          "translit": "dhṛ"
+        },
+        {
+          "sign_id": "etvam",
+          "vowel": "ఎ",
+          "sign_name_te": "ఎత్వం",
+          "form": "ధె",
+          "translit": "dhe"
+        },
+        {
+          "sign_id": "eetvam",
+          "vowel": "ఏ",
+          "sign_name_te": "ఏత్వం",
+          "form": "ధే",
+          "translit": "dhē"
+        },
+        {
+          "sign_id": "aitvam",
+          "vowel": "ఐ",
+          "sign_name_te": "ఐత్వం",
+          "form": "ధై",
+          "translit": "dhai"
+        },
+        {
+          "sign_id": "otvam",
+          "vowel": "ఒ",
+          "sign_name_te": "ఒత్వం",
+          "form": "ధొ",
+          "translit": "dho"
+        },
+        {
+          "sign_id": "ootvam",
+          "vowel": "ఓ",
+          "sign_name_te": "ఓత్వం",
+          "form": "ధో",
+          "translit": "dhō"
+        },
+        {
+          "sign_id": "autvam",
+          "vowel": "ఔ",
+          "sign_name_te": "ఔత్వం",
+          "form": "ధౌ",
+          "translit": "dhau"
+        },
+        {
+          "sign_id": "sunna",
+          "vowel": "అం",
+          "sign_name_te": "సున్న",
+          "form": "ధం",
+          "translit": "dhaṁ"
+        },
+        {
+          "sign_id": "visarga",
+          "vowel": "అః",
+          "sign_name_te": "విసర్గ",
+          "form": "ధః",
+          "translit": "dhaḥ"
+        }
+      ]
+    },
+    {
+      "char": "న",
+      "translit": "na",
+      "varga": "త-వర్గం (Dental)",
+      "aspirated": false,
+      "retroflex": false,
+      "chapter": 1,
+      "ottu_tier": 3,
+      "dvitva_example": "న్న",
+      "gunintam": [
+        {
+          "sign_id": "talakattu",
+          "vowel": "అ",
+          "sign_name_te": "తలకట్టు",
+          "form": "న",
+          "translit": "na"
+        },
+        {
+          "sign_id": "dirgham",
+          "vowel": "ఆ",
+          "sign_name_te": "దీర్ఘం",
+          "form": "నా",
+          "translit": "nā"
+        },
+        {
+          "sign_id": "gudi",
+          "vowel": "ఇ",
+          "sign_name_te": "గుడి",
+          "form": "ని",
+          "translit": "ni"
+        },
+        {
+          "sign_id": "gudi_dirgham",
+          "vowel": "ఈ",
+          "sign_name_te": "గుడి దీర్ఘం",
+          "form": "నీ",
+          "translit": "nī"
+        },
+        {
+          "sign_id": "kommu",
+          "vowel": "ఉ",
+          "sign_name_te": "కొమ్ము",
+          "form": "ను",
+          "translit": "nu"
+        },
+        {
+          "sign_id": "kommu_dirgham",
+          "vowel": "ఊ",
+          "sign_name_te": "కొమ్ము దీర్ఘం",
+          "form": "నూ",
+          "translit": "nū"
+        },
+        {
+          "sign_id": "vatrusudi",
+          "vowel": "ఋ",
+          "sign_name_te": "వట్రుసుడి",
+          "form": "నృ",
+          "translit": "nṛ"
+        },
+        {
+          "sign_id": "etvam",
+          "vowel": "ఎ",
+          "sign_name_te": "ఎత్వం",
+          "form": "నె",
+          "translit": "ne"
+        },
+        {
+          "sign_id": "eetvam",
+          "vowel": "ఏ",
+          "sign_name_te": "ఏత్వం",
+          "form": "నే",
+          "translit": "nē"
+        },
+        {
+          "sign_id": "aitvam",
+          "vowel": "ఐ",
+          "sign_name_te": "ఐత్వం",
+          "form": "నై",
+          "translit": "nai"
+        },
+        {
+          "sign_id": "otvam",
+          "vowel": "ఒ",
+          "sign_name_te": "ఒత్వం",
+          "form": "నొ",
+          "translit": "no"
+        },
+        {
+          "sign_id": "ootvam",
+          "vowel": "ఓ",
+          "sign_name_te": "ఓత్వం",
+          "form": "నో",
+          "translit": "nō"
+        },
+        {
+          "sign_id": "autvam",
+          "vowel": "ఔ",
+          "sign_name_te": "ఔత్వం",
+          "form": "నౌ",
+          "translit": "nau"
+        },
+        {
+          "sign_id": "sunna",
+          "vowel": "అం",
+          "sign_name_te": "సున్న",
+          "form": "నం",
+          "translit": "naṁ"
+        },
+        {
+          "sign_id": "visarga",
+          "vowel": "అః",
+          "sign_name_te": "విసర్గ",
+          "form": "నః",
+          "translit": "naḥ"
+        }
+      ]
+    },
+    {
+      "char": "ప",
+      "translit": "pa",
+      "varga": "ప-వర్గం (Labial)",
+      "aspirated": false,
+      "retroflex": false,
+      "chapter": 1,
+      "ottu_tier": 2,
+      "dvitva_example": "ప్ప",
+      "gunintam": [
+        {
+          "sign_id": "talakattu",
+          "vowel": "అ",
+          "sign_name_te": "తలకట్టు",
+          "form": "ప",
+          "translit": "pa"
+        },
+        {
+          "sign_id": "dirgham",
+          "vowel": "ఆ",
+          "sign_name_te": "దీర్ఘం",
+          "form": "పా",
+          "translit": "pā"
+        },
+        {
+          "sign_id": "gudi",
+          "vowel": "ఇ",
+          "sign_name_te": "గుడి",
+          "form": "పి",
+          "translit": "pi"
+        },
+        {
+          "sign_id": "gudi_dirgham",
+          "vowel": "ఈ",
+          "sign_name_te": "గుడి దీర్ఘం",
+          "form": "పీ",
+          "translit": "pī"
+        },
+        {
+          "sign_id": "kommu",
+          "vowel": "ఉ",
+          "sign_name_te": "కొమ్ము",
+          "form": "పు",
+          "translit": "pu"
+        },
+        {
+          "sign_id": "kommu_dirgham",
+          "vowel": "ఊ",
+          "sign_name_te": "కొమ్ము దీర్ఘం",
+          "form": "పూ",
+          "translit": "pū"
+        },
+        {
+          "sign_id": "vatrusudi",
+          "vowel": "ఋ",
+          "sign_name_te": "వట్రుసుడి",
+          "form": "పృ",
+          "translit": "pṛ"
+        },
+        {
+          "sign_id": "etvam",
+          "vowel": "ఎ",
+          "sign_name_te": "ఎత్వం",
+          "form": "పె",
+          "translit": "pe"
+        },
+        {
+          "sign_id": "eetvam",
+          "vowel": "ఏ",
+          "sign_name_te": "ఏత్వం",
+          "form": "పే",
+          "translit": "pē"
+        },
+        {
+          "sign_id": "aitvam",
+          "vowel": "ఐ",
+          "sign_name_te": "ఐత్వం",
+          "form": "పై",
+          "translit": "pai"
+        },
+        {
+          "sign_id": "otvam",
+          "vowel": "ఒ",
+          "sign_name_te": "ఒత్వం",
+          "form": "పొ",
+          "translit": "po"
+        },
+        {
+          "sign_id": "ootvam",
+          "vowel": "ఓ",
+          "sign_name_te": "ఓత్వం",
+          "form": "పో",
+          "translit": "pō"
+        },
+        {
+          "sign_id": "autvam",
+          "vowel": "ఔ",
+          "sign_name_te": "ఔత్వం",
+          "form": "పౌ",
+          "translit": "pau"
+        },
+        {
+          "sign_id": "sunna",
+          "vowel": "అం",
+          "sign_name_te": "సున్న",
+          "form": "పం",
+          "translit": "paṁ"
+        },
+        {
+          "sign_id": "visarga",
+          "vowel": "అః",
+          "sign_name_te": "విసర్గ",
+          "form": "పః",
+          "translit": "paḥ"
+        }
+      ]
+    },
+    {
+      "char": "ఫ",
+      "translit": "pha",
+      "varga": "ప-వర్గం (Labial)",
+      "aspirated": true,
+      "retroflex": false,
+      "chapter": 8,
+      "ottu_tier": 2,
+      "dvitva_example": "ఫ్ఫ",
+      "gunintam": [
+        {
+          "sign_id": "talakattu",
+          "vowel": "అ",
+          "sign_name_te": "తలకట్టు",
+          "form": "ఫ",
+          "translit": "pha"
+        },
+        {
+          "sign_id": "dirgham",
+          "vowel": "ఆ",
+          "sign_name_te": "దీర్ఘం",
+          "form": "ఫా",
+          "translit": "phā"
+        },
+        {
+          "sign_id": "gudi",
+          "vowel": "ఇ",
+          "sign_name_te": "గుడి",
+          "form": "ఫి",
+          "translit": "phi"
+        },
+        {
+          "sign_id": "gudi_dirgham",
+          "vowel": "ఈ",
+          "sign_name_te": "గుడి దీర్ఘం",
+          "form": "ఫీ",
+          "translit": "phī"
+        },
+        {
+          "sign_id": "kommu",
+          "vowel": "ఉ",
+          "sign_name_te": "కొమ్ము",
+          "form": "ఫు",
+          "translit": "phu"
+        },
+        {
+          "sign_id": "kommu_dirgham",
+          "vowel": "ఊ",
+          "sign_name_te": "కొమ్ము దీర్ఘం",
+          "form": "ఫూ",
+          "translit": "phū"
+        },
+        {
+          "sign_id": "vatrusudi",
+          "vowel": "ఋ",
+          "sign_name_te": "వట్రుసుడి",
+          "form": "ఫృ",
+          "translit": "phṛ"
+        },
+        {
+          "sign_id": "etvam",
+          "vowel": "ఎ",
+          "sign_name_te": "ఎత్వం",
+          "form": "ఫె",
+          "translit": "phe"
+        },
+        {
+          "sign_id": "eetvam",
+          "vowel": "ఏ",
+          "sign_name_te": "ఏత్వం",
+          "form": "ఫే",
+          "translit": "phē"
+        },
+        {
+          "sign_id": "aitvam",
+          "vowel": "ఐ",
+          "sign_name_te": "ఐత్వం",
+          "form": "ఫై",
+          "translit": "phai"
+        },
+        {
+          "sign_id": "otvam",
+          "vowel": "ఒ",
+          "sign_name_te": "ఒత్వం",
+          "form": "ఫొ",
+          "translit": "pho"
+        },
+        {
+          "sign_id": "ootvam",
+          "vowel": "ఓ",
+          "sign_name_te": "ఓత్వం",
+          "form": "ఫో",
+          "translit": "phō"
+        },
+        {
+          "sign_id": "autvam",
+          "vowel": "ఔ",
+          "sign_name_te": "ఔత్వం",
+          "form": "ఫౌ",
+          "translit": "phau"
+        },
+        {
+          "sign_id": "sunna",
+          "vowel": "అం",
+          "sign_name_te": "సున్న",
+          "form": "ఫం",
+          "translit": "phaṁ"
+        },
+        {
+          "sign_id": "visarga",
+          "vowel": "అః",
+          "sign_name_te": "విసర్గ",
+          "form": "ఫః",
+          "translit": "phaḥ"
+        }
+      ]
+    },
+    {
+      "char": "బ",
+      "translit": "ba",
+      "varga": "ప-వర్గం (Labial)",
+      "aspirated": false,
+      "retroflex": false,
+      "chapter": 3,
+      "ottu_tier": 1,
+      "dvitva_example": "బ్బ",
+      "gunintam": [
+        {
+          "sign_id": "talakattu",
+          "vowel": "అ",
+          "sign_name_te": "తలకట్టు",
+          "form": "బ",
+          "translit": "ba"
+        },
+        {
+          "sign_id": "dirgham",
+          "vowel": "ఆ",
+          "sign_name_te": "దీర్ఘం",
+          "form": "బా",
+          "translit": "bā"
+        },
+        {
+          "sign_id": "gudi",
+          "vowel": "ఇ",
+          "sign_name_te": "గుడి",
+          "form": "బి",
+          "translit": "bi"
+        },
+        {
+          "sign_id": "gudi_dirgham",
+          "vowel": "ఈ",
+          "sign_name_te": "గుడి దీర్ఘం",
+          "form": "బీ",
+          "translit": "bī"
+        },
+        {
+          "sign_id": "kommu",
+          "vowel": "ఉ",
+          "sign_name_te": "కొమ్ము",
+          "form": "బు",
+          "translit": "bu"
+        },
+        {
+          "sign_id": "kommu_dirgham",
+          "vowel": "ఊ",
+          "sign_name_te": "కొమ్ము దీర్ఘం",
+          "form": "బూ",
+          "translit": "bū"
+        },
+        {
+          "sign_id": "vatrusudi",
+          "vowel": "ఋ",
+          "sign_name_te": "వట్రుసుడి",
+          "form": "బృ",
+          "translit": "bṛ"
+        },
+        {
+          "sign_id": "etvam",
+          "vowel": "ఎ",
+          "sign_name_te": "ఎత్వం",
+          "form": "బె",
+          "translit": "be"
+        },
+        {
+          "sign_id": "eetvam",
+          "vowel": "ఏ",
+          "sign_name_te": "ఏత్వం",
+          "form": "బే",
+          "translit": "bē"
+        },
+        {
+          "sign_id": "aitvam",
+          "vowel": "ఐ",
+          "sign_name_te": "ఐత్వం",
+          "form": "బై",
+          "translit": "bai"
+        },
+        {
+          "sign_id": "otvam",
+          "vowel": "ఒ",
+          "sign_name_te": "ఒత్వం",
+          "form": "బొ",
+          "translit": "bo"
+        },
+        {
+          "sign_id": "ootvam",
+          "vowel": "ఓ",
+          "sign_name_te": "ఓత్వం",
+          "form": "బో",
+          "translit": "bō"
+        },
+        {
+          "sign_id": "autvam",
+          "vowel": "ఔ",
+          "sign_name_te": "ఔత్వం",
+          "form": "బౌ",
+          "translit": "bau"
+        },
+        {
+          "sign_id": "sunna",
+          "vowel": "అం",
+          "sign_name_te": "సున్న",
+          "form": "బం",
+          "translit": "baṁ"
+        },
+        {
+          "sign_id": "visarga",
+          "vowel": "అః",
+          "sign_name_te": "విసర్గ",
+          "form": "బః",
+          "translit": "baḥ"
+        }
+      ]
+    },
+    {
+      "char": "భ",
+      "translit": "bha",
+      "varga": "ప-వర్గం (Labial)",
+      "aspirated": true,
+      "retroflex": false,
+      "chapter": 8,
+      "ottu_tier": 2,
+      "dvitva_example": "భ్భ",
+      "gunintam": [
+        {
+          "sign_id": "talakattu",
+          "vowel": "అ",
+          "sign_name_te": "తలకట్టు",
+          "form": "భ",
+          "translit": "bha"
+        },
+        {
+          "sign_id": "dirgham",
+          "vowel": "ఆ",
+          "sign_name_te": "దీర్ఘం",
+          "form": "భా",
+          "translit": "bhā"
+        },
+        {
+          "sign_id": "gudi",
+          "vowel": "ఇ",
+          "sign_name_te": "గుడి",
+          "form": "భి",
+          "translit": "bhi"
+        },
+        {
+          "sign_id": "gudi_dirgham",
+          "vowel": "ఈ",
+          "sign_name_te": "గుడి దీర్ఘం",
+          "form": "భీ",
+          "translit": "bhī"
+        },
+        {
+          "sign_id": "kommu",
+          "vowel": "ఉ",
+          "sign_name_te": "కొమ్ము",
+          "form": "భు",
+          "translit": "bhu"
+        },
+        {
+          "sign_id": "kommu_dirgham",
+          "vowel": "ఊ",
+          "sign_name_te": "కొమ్ము దీర్ఘం",
+          "form": "భూ",
+          "translit": "bhū"
+        },
+        {
+          "sign_id": "vatrusudi",
+          "vowel": "ఋ",
+          "sign_name_te": "వట్రుసుడి",
+          "form": "భృ",
+          "translit": "bhṛ"
+        },
+        {
+          "sign_id": "etvam",
+          "vowel": "ఎ",
+          "sign_name_te": "ఎత్వం",
+          "form": "భె",
+          "translit": "bhe"
+        },
+        {
+          "sign_id": "eetvam",
+          "vowel": "ఏ",
+          "sign_name_te": "ఏత్వం",
+          "form": "భే",
+          "translit": "bhē"
+        },
+        {
+          "sign_id": "aitvam",
+          "vowel": "ఐ",
+          "sign_name_te": "ఐత్వం",
+          "form": "భై",
+          "translit": "bhai"
+        },
+        {
+          "sign_id": "otvam",
+          "vowel": "ఒ",
+          "sign_name_te": "ఒత్వం",
+          "form": "భొ",
+          "translit": "bho"
+        },
+        {
+          "sign_id": "ootvam",
+          "vowel": "ఓ",
+          "sign_name_te": "ఓత్వం",
+          "form": "భో",
+          "translit": "bhō"
+        },
+        {
+          "sign_id": "autvam",
+          "vowel": "ఔ",
+          "sign_name_te": "ఔత్వం",
+          "form": "భౌ",
+          "translit": "bhau"
+        },
+        {
+          "sign_id": "sunna",
+          "vowel": "అం",
+          "sign_name_te": "సున్న",
+          "form": "భం",
+          "translit": "bhaṁ"
+        },
+        {
+          "sign_id": "visarga",
+          "vowel": "అః",
+          "sign_name_te": "విసర్గ",
+          "form": "భః",
+          "translit": "bhaḥ"
+        }
+      ]
+    },
+    {
+      "char": "మ",
+      "translit": "ma",
+      "varga": "ప-వర్గం (Labial)",
+      "aspirated": false,
+      "retroflex": false,
+      "chapter": 4,
+      "ottu_tier": 3,
+      "dvitva_example": "మ్మ",
+      "gunintam": [
+        {
+          "sign_id": "talakattu",
+          "vowel": "అ",
+          "sign_name_te": "తలకట్టు",
+          "form": "మ",
+          "translit": "ma"
+        },
+        {
+          "sign_id": "dirgham",
+          "vowel": "ఆ",
+          "sign_name_te": "దీర్ఘం",
+          "form": "మా",
+          "translit": "mā"
+        },
+        {
+          "sign_id": "gudi",
+          "vowel": "ఇ",
+          "sign_name_te": "గుడి",
+          "form": "మి",
+          "translit": "mi"
+        },
+        {
+          "sign_id": "gudi_dirgham",
+          "vowel": "ఈ",
+          "sign_name_te": "గుడి దీర్ఘం",
+          "form": "మీ",
+          "translit": "mī"
+        },
+        {
+          "sign_id": "kommu",
+          "vowel": "ఉ",
+          "sign_name_te": "కొమ్ము",
+          "form": "ము",
+          "translit": "mu"
+        },
+        {
+          "sign_id": "kommu_dirgham",
+          "vowel": "ఊ",
+          "sign_name_te": "కొమ్ము దీర్ఘం",
+          "form": "మూ",
+          "translit": "mū"
+        },
+        {
+          "sign_id": "vatrusudi",
+          "vowel": "ఋ",
+          "sign_name_te": "వట్రుసుడి",
+          "form": "మృ",
+          "translit": "mṛ"
+        },
+        {
+          "sign_id": "etvam",
+          "vowel": "ఎ",
+          "sign_name_te": "ఎత్వం",
+          "form": "మె",
+          "translit": "me"
+        },
+        {
+          "sign_id": "eetvam",
+          "vowel": "ఏ",
+          "sign_name_te": "ఏత్వం",
+          "form": "మే",
+          "translit": "mē"
+        },
+        {
+          "sign_id": "aitvam",
+          "vowel": "ఐ",
+          "sign_name_te": "ఐత్వం",
+          "form": "మై",
+          "translit": "mai"
+        },
+        {
+          "sign_id": "otvam",
+          "vowel": "ఒ",
+          "sign_name_te": "ఒత్వం",
+          "form": "మొ",
+          "translit": "mo"
+        },
+        {
+          "sign_id": "ootvam",
+          "vowel": "ఓ",
+          "sign_name_te": "ఓత్వం",
+          "form": "మో",
+          "translit": "mō"
+        },
+        {
+          "sign_id": "autvam",
+          "vowel": "ఔ",
+          "sign_name_te": "ఔత్వం",
+          "form": "మౌ",
+          "translit": "mau"
+        },
+        {
+          "sign_id": "sunna",
+          "vowel": "అం",
+          "sign_name_te": "సున్న",
+          "form": "మం",
+          "translit": "maṁ"
+        },
+        {
+          "sign_id": "visarga",
+          "vowel": "అః",
+          "sign_name_te": "విసర్గ",
+          "form": "మః",
+          "translit": "maḥ"
+        }
+      ]
+    },
+    {
+      "char": "య",
+      "translit": "ya",
+      "varga": "అంతస్థాలు (Approximants)",
+      "aspirated": false,
+      "retroflex": false,
+      "chapter": 4,
+      "ottu_tier": 3,
+      "dvitva_example": "య్య",
+      "gunintam": [
+        {
+          "sign_id": "talakattu",
+          "vowel": "అ",
+          "sign_name_te": "తలకట్టు",
+          "form": "య",
+          "translit": "ya"
+        },
+        {
+          "sign_id": "dirgham",
+          "vowel": "ఆ",
+          "sign_name_te": "దీర్ఘం",
+          "form": "యా",
+          "translit": "yā"
+        },
+        {
+          "sign_id": "gudi",
+          "vowel": "ఇ",
+          "sign_name_te": "గుడి",
+          "form": "యి",
+          "translit": "yi"
+        },
+        {
+          "sign_id": "gudi_dirgham",
+          "vowel": "ఈ",
+          "sign_name_te": "గుడి దీర్ఘం",
+          "form": "యీ",
+          "translit": "yī"
+        },
+        {
+          "sign_id": "kommu",
+          "vowel": "ఉ",
+          "sign_name_te": "కొమ్ము",
+          "form": "యు",
+          "translit": "yu"
+        },
+        {
+          "sign_id": "kommu_dirgham",
+          "vowel": "ఊ",
+          "sign_name_te": "కొమ్ము దీర్ఘం",
+          "form": "యూ",
+          "translit": "yū"
+        },
+        {
+          "sign_id": "vatrusudi",
+          "vowel": "ఋ",
+          "sign_name_te": "వట్రుసుడి",
+          "form": "యృ",
+          "translit": "yṛ"
+        },
+        {
+          "sign_id": "etvam",
+          "vowel": "ఎ",
+          "sign_name_te": "ఎత్వం",
+          "form": "యె",
+          "translit": "ye"
+        },
+        {
+          "sign_id": "eetvam",
+          "vowel": "ఏ",
+          "sign_name_te": "ఏత్వం",
+          "form": "యే",
+          "translit": "yē"
+        },
+        {
+          "sign_id": "aitvam",
+          "vowel": "ఐ",
+          "sign_name_te": "ఐత్వం",
+          "form": "యై",
+          "translit": "yai"
+        },
+        {
+          "sign_id": "otvam",
+          "vowel": "ఒ",
+          "sign_name_te": "ఒత్వం",
+          "form": "యొ",
+          "translit": "yo"
+        },
+        {
+          "sign_id": "ootvam",
+          "vowel": "ఓ",
+          "sign_name_te": "ఓత్వం",
+          "form": "యో",
+          "translit": "yō"
+        },
+        {
+          "sign_id": "autvam",
+          "vowel": "ఔ",
+          "sign_name_te": "ఔత్వం",
+          "form": "యౌ",
+          "translit": "yau"
+        },
+        {
+          "sign_id": "sunna",
+          "vowel": "అం",
+          "sign_name_te": "సున్న",
+          "form": "యం",
+          "translit": "yaṁ"
+        },
+        {
+          "sign_id": "visarga",
+          "vowel": "అః",
+          "sign_name_te": "విసర్గ",
+          "form": "యః",
+          "translit": "yaḥ"
+        }
+      ]
+    },
+    {
+      "char": "ర",
+      "translit": "ra",
+      "varga": "అంతస్థాలు (Approximants)",
+      "aspirated": false,
+      "retroflex": false,
+      "chapter": 3,
+      "ottu_tier": 3,
+      "dvitva_example": "ర్ర",
+      "gunintam": [
+        {
+          "sign_id": "talakattu",
+          "vowel": "అ",
+          "sign_name_te": "తలకట్టు",
+          "form": "ర",
+          "translit": "ra"
+        },
+        {
+          "sign_id": "dirgham",
+          "vowel": "ఆ",
+          "sign_name_te": "దీర్ఘం",
+          "form": "రా",
+          "translit": "rā"
+        },
+        {
+          "sign_id": "gudi",
+          "vowel": "ఇ",
+          "sign_name_te": "గుడి",
+          "form": "రి",
+          "translit": "ri"
+        },
+        {
+          "sign_id": "gudi_dirgham",
+          "vowel": "ఈ",
+          "sign_name_te": "గుడి దీర్ఘం",
+          "form": "రీ",
+          "translit": "rī"
+        },
+        {
+          "sign_id": "kommu",
+          "vowel": "ఉ",
+          "sign_name_te": "కొమ్ము",
+          "form": "రు",
+          "translit": "ru"
+        },
+        {
+          "sign_id": "kommu_dirgham",
+          "vowel": "ఊ",
+          "sign_name_te": "కొమ్ము దీర్ఘం",
+          "form": "రూ",
+          "translit": "rū"
+        },
+        {
+          "sign_id": "vatrusudi",
+          "vowel": "ఋ",
+          "sign_name_te": "వట్రుసుడి",
+          "form": "రృ",
+          "translit": "rṛ"
+        },
+        {
+          "sign_id": "etvam",
+          "vowel": "ఎ",
+          "sign_name_te": "ఎత్వం",
+          "form": "రె",
+          "translit": "re"
+        },
+        {
+          "sign_id": "eetvam",
+          "vowel": "ఏ",
+          "sign_name_te": "ఏత్వం",
+          "form": "రే",
+          "translit": "rē"
+        },
+        {
+          "sign_id": "aitvam",
+          "vowel": "ఐ",
+          "sign_name_te": "ఐత్వం",
+          "form": "రై",
+          "translit": "rai"
+        },
+        {
+          "sign_id": "otvam",
+          "vowel": "ఒ",
+          "sign_name_te": "ఒత్వం",
+          "form": "రొ",
+          "translit": "ro"
+        },
+        {
+          "sign_id": "ootvam",
+          "vowel": "ఓ",
+          "sign_name_te": "ఓత్వం",
+          "form": "రో",
+          "translit": "rō"
+        },
+        {
+          "sign_id": "autvam",
+          "vowel": "ఔ",
+          "sign_name_te": "ఔత్వం",
+          "form": "రౌ",
+          "translit": "rau"
+        },
+        {
+          "sign_id": "sunna",
+          "vowel": "అం",
+          "sign_name_te": "సున్న",
+          "form": "రం",
+          "translit": "raṁ"
+        },
+        {
+          "sign_id": "visarga",
+          "vowel": "అః",
+          "sign_name_te": "విసర్గ",
+          "form": "రః",
+          "translit": "raḥ"
+        }
+      ]
+    },
+    {
+      "char": "ల",
+      "translit": "la",
+      "varga": "అంతస్థాలు (Approximants)",
+      "aspirated": false,
+      "retroflex": false,
+      "chapter": 3,
+      "ottu_tier": 3,
+      "dvitva_example": "ల్ల",
+      "gunintam": [
+        {
+          "sign_id": "talakattu",
+          "vowel": "అ",
+          "sign_name_te": "తలకట్టు",
+          "form": "ల",
+          "translit": "la"
+        },
+        {
+          "sign_id": "dirgham",
+          "vowel": "ఆ",
+          "sign_name_te": "దీర్ఘం",
+          "form": "లా",
+          "translit": "lā"
+        },
+        {
+          "sign_id": "gudi",
+          "vowel": "ఇ",
+          "sign_name_te": "గుడి",
+          "form": "లి",
+          "translit": "li"
+        },
+        {
+          "sign_id": "gudi_dirgham",
+          "vowel": "ఈ",
+          "sign_name_te": "గుడి దీర్ఘం",
+          "form": "లీ",
+          "translit": "lī"
+        },
+        {
+          "sign_id": "kommu",
+          "vowel": "ఉ",
+          "sign_name_te": "కొమ్ము",
+          "form": "లు",
+          "translit": "lu"
+        },
+        {
+          "sign_id": "kommu_dirgham",
+          "vowel": "ఊ",
+          "sign_name_te": "కొమ్ము దీర్ఘం",
+          "form": "లూ",
+          "translit": "lū"
+        },
+        {
+          "sign_id": "vatrusudi",
+          "vowel": "ఋ",
+          "sign_name_te": "వట్రుసుడి",
+          "form": "లృ",
+          "translit": "lṛ"
+        },
+        {
+          "sign_id": "etvam",
+          "vowel": "ఎ",
+          "sign_name_te": "ఎత్వం",
+          "form": "లె",
+          "translit": "le"
+        },
+        {
+          "sign_id": "eetvam",
+          "vowel": "ఏ",
+          "sign_name_te": "ఏత్వం",
+          "form": "లే",
+          "translit": "lē"
+        },
+        {
+          "sign_id": "aitvam",
+          "vowel": "ఐ",
+          "sign_name_te": "ఐత్వం",
+          "form": "లై",
+          "translit": "lai"
+        },
+        {
+          "sign_id": "otvam",
+          "vowel": "ఒ",
+          "sign_name_te": "ఒత్వం",
+          "form": "లొ",
+          "translit": "lo"
+        },
+        {
+          "sign_id": "ootvam",
+          "vowel": "ఓ",
+          "sign_name_te": "ఓత్వం",
+          "form": "లో",
+          "translit": "lō"
+        },
+        {
+          "sign_id": "autvam",
+          "vowel": "ఔ",
+          "sign_name_te": "ఔత్వం",
+          "form": "లౌ",
+          "translit": "lau"
+        },
+        {
+          "sign_id": "sunna",
+          "vowel": "అం",
+          "sign_name_te": "సున్న",
+          "form": "లం",
+          "translit": "laṁ"
+        },
+        {
+          "sign_id": "visarga",
+          "vowel": "అః",
+          "sign_name_te": "విసర్గ",
+          "form": "లః",
+          "translit": "laḥ"
+        }
+      ]
+    },
+    {
+      "char": "వ",
+      "translit": "va",
+      "varga": "అంతస్థాలు (Approximants)",
+      "aspirated": false,
+      "retroflex": false,
+      "chapter": 1,
+      "ottu_tier": 3,
+      "dvitva_example": "వ్వ",
+      "gunintam": [
+        {
+          "sign_id": "talakattu",
+          "vowel": "అ",
+          "sign_name_te": "తలకట్టు",
+          "form": "వ",
+          "translit": "va"
+        },
+        {
+          "sign_id": "dirgham",
+          "vowel": "ఆ",
+          "sign_name_te": "దీర్ఘం",
+          "form": "వా",
+          "translit": "vā"
+        },
+        {
+          "sign_id": "gudi",
+          "vowel": "ఇ",
+          "sign_name_te": "గుడి",
+          "form": "వి",
+          "translit": "vi"
+        },
+        {
+          "sign_id": "gudi_dirgham",
+          "vowel": "ఈ",
+          "sign_name_te": "గుడి దీర్ఘం",
+          "form": "వీ",
+          "translit": "vī"
+        },
+        {
+          "sign_id": "kommu",
+          "vowel": "ఉ",
+          "sign_name_te": "కొమ్ము",
+          "form": "వు",
+          "translit": "vu"
+        },
+        {
+          "sign_id": "kommu_dirgham",
+          "vowel": "ఊ",
+          "sign_name_te": "కొమ్ము దీర్ఘం",
+          "form": "వూ",
+          "translit": "vū"
+        },
+        {
+          "sign_id": "vatrusudi",
+          "vowel": "ఋ",
+          "sign_name_te": "వట్రుసుడి",
+          "form": "వృ",
+          "translit": "vṛ"
+        },
+        {
+          "sign_id": "etvam",
+          "vowel": "ఎ",
+          "sign_name_te": "ఎత్వం",
+          "form": "వె",
+          "translit": "ve"
+        },
+        {
+          "sign_id": "eetvam",
+          "vowel": "ఏ",
+          "sign_name_te": "ఏత్వం",
+          "form": "వే",
+          "translit": "vē"
+        },
+        {
+          "sign_id": "aitvam",
+          "vowel": "ఐ",
+          "sign_name_te": "ఐత్వం",
+          "form": "వై",
+          "translit": "vai"
+        },
+        {
+          "sign_id": "otvam",
+          "vowel": "ఒ",
+          "sign_name_te": "ఒత్వం",
+          "form": "వొ",
+          "translit": "vo"
+        },
+        {
+          "sign_id": "ootvam",
+          "vowel": "ఓ",
+          "sign_name_te": "ఓత్వం",
+          "form": "వో",
+          "translit": "vō"
+        },
+        {
+          "sign_id": "autvam",
+          "vowel": "ఔ",
+          "sign_name_te": "ఔత్వం",
+          "form": "వౌ",
+          "translit": "vau"
+        },
+        {
+          "sign_id": "sunna",
+          "vowel": "అం",
+          "sign_name_te": "సున్న",
+          "form": "వం",
+          "translit": "vaṁ"
+        },
+        {
+          "sign_id": "visarga",
+          "vowel": "అః",
+          "sign_name_te": "విసర్గ",
+          "form": "వః",
+          "translit": "vaḥ"
+        }
+      ]
+    },
+    {
+      "char": "శ",
+      "translit": "śa",
+      "varga": "ఊష్మాలు (Sibilants)",
+      "aspirated": false,
+      "retroflex": false,
+      "chapter": 8,
+      "ottu_tier": 2,
+      "dvitva_example": "శ్శ",
+      "gunintam": [
+        {
+          "sign_id": "talakattu",
+          "vowel": "అ",
+          "sign_name_te": "తలకట్టు",
+          "form": "శ",
+          "translit": "śa"
+        },
+        {
+          "sign_id": "dirgham",
+          "vowel": "ఆ",
+          "sign_name_te": "దీర్ఘం",
+          "form": "శా",
+          "translit": "śā"
+        },
+        {
+          "sign_id": "gudi",
+          "vowel": "ఇ",
+          "sign_name_te": "గుడి",
+          "form": "శి",
+          "translit": "śi"
+        },
+        {
+          "sign_id": "gudi_dirgham",
+          "vowel": "ఈ",
+          "sign_name_te": "గుడి దీర్ఘం",
+          "form": "శీ",
+          "translit": "śī"
+        },
+        {
+          "sign_id": "kommu",
+          "vowel": "ఉ",
+          "sign_name_te": "కొమ్ము",
+          "form": "శు",
+          "translit": "śu"
+        },
+        {
+          "sign_id": "kommu_dirgham",
+          "vowel": "ఊ",
+          "sign_name_te": "కొమ్ము దీర్ఘం",
+          "form": "శూ",
+          "translit": "śū"
+        },
+        {
+          "sign_id": "vatrusudi",
+          "vowel": "ఋ",
+          "sign_name_te": "వట్రుసుడి",
+          "form": "శృ",
+          "translit": "śṛ"
+        },
+        {
+          "sign_id": "etvam",
+          "vowel": "ఎ",
+          "sign_name_te": "ఎత్వం",
+          "form": "శె",
+          "translit": "śe"
+        },
+        {
+          "sign_id": "eetvam",
+          "vowel": "ఏ",
+          "sign_name_te": "ఏత్వం",
+          "form": "శే",
+          "translit": "śē"
+        },
+        {
+          "sign_id": "aitvam",
+          "vowel": "ఐ",
+          "sign_name_te": "ఐత్వం",
+          "form": "శై",
+          "translit": "śai"
+        },
+        {
+          "sign_id": "otvam",
+          "vowel": "ఒ",
+          "sign_name_te": "ఒత్వం",
+          "form": "శొ",
+          "translit": "śo"
+        },
+        {
+          "sign_id": "ootvam",
+          "vowel": "ఓ",
+          "sign_name_te": "ఓత్వం",
+          "form": "శో",
+          "translit": "śō"
+        },
+        {
+          "sign_id": "autvam",
+          "vowel": "ఔ",
+          "sign_name_te": "ఔత్వం",
+          "form": "శౌ",
+          "translit": "śau"
+        },
+        {
+          "sign_id": "sunna",
+          "vowel": "అం",
+          "sign_name_te": "సున్న",
+          "form": "శం",
+          "translit": "śaṁ"
+        },
+        {
+          "sign_id": "visarga",
+          "vowel": "అః",
+          "sign_name_te": "విసర్గ",
+          "form": "శః",
+          "translit": "śaḥ"
+        }
+      ]
+    },
+    {
+      "char": "ష",
+      "translit": "ṣa",
+      "varga": "ఊష్మాలు (Sibilants)",
+      "aspirated": false,
+      "retroflex": true,
+      "chapter": 8,
+      "ottu_tier": 2,
+      "dvitva_example": "ష్ష",
+      "gunintam": [
+        {
+          "sign_id": "talakattu",
+          "vowel": "అ",
+          "sign_name_te": "తలకట్టు",
+          "form": "ష",
+          "translit": "ṣa"
+        },
+        {
+          "sign_id": "dirgham",
+          "vowel": "ఆ",
+          "sign_name_te": "దీర్ఘం",
+          "form": "షా",
+          "translit": "ṣā"
+        },
+        {
+          "sign_id": "gudi",
+          "vowel": "ఇ",
+          "sign_name_te": "గుడి",
+          "form": "షి",
+          "translit": "ṣi"
+        },
+        {
+          "sign_id": "gudi_dirgham",
+          "vowel": "ఈ",
+          "sign_name_te": "గుడి దీర్ఘం",
+          "form": "షీ",
+          "translit": "ṣī"
+        },
+        {
+          "sign_id": "kommu",
+          "vowel": "ఉ",
+          "sign_name_te": "కొమ్ము",
+          "form": "షు",
+          "translit": "ṣu"
+        },
+        {
+          "sign_id": "kommu_dirgham",
+          "vowel": "ఊ",
+          "sign_name_te": "కొమ్ము దీర్ఘం",
+          "form": "షూ",
+          "translit": "ṣū"
+        },
+        {
+          "sign_id": "vatrusudi",
+          "vowel": "ఋ",
+          "sign_name_te": "వట్రుసుడి",
+          "form": "షృ",
+          "translit": "ṣṛ"
+        },
+        {
+          "sign_id": "etvam",
+          "vowel": "ఎ",
+          "sign_name_te": "ఎత్వం",
+          "form": "షె",
+          "translit": "ṣe"
+        },
+        {
+          "sign_id": "eetvam",
+          "vowel": "ఏ",
+          "sign_name_te": "ఏత్వం",
+          "form": "షే",
+          "translit": "ṣē"
+        },
+        {
+          "sign_id": "aitvam",
+          "vowel": "ఐ",
+          "sign_name_te": "ఐత్వం",
+          "form": "షై",
+          "translit": "ṣai"
+        },
+        {
+          "sign_id": "otvam",
+          "vowel": "ఒ",
+          "sign_name_te": "ఒత్వం",
+          "form": "షొ",
+          "translit": "ṣo"
+        },
+        {
+          "sign_id": "ootvam",
+          "vowel": "ఓ",
+          "sign_name_te": "ఓత్వం",
+          "form": "షో",
+          "translit": "ṣō"
+        },
+        {
+          "sign_id": "autvam",
+          "vowel": "ఔ",
+          "sign_name_te": "ఔత్వం",
+          "form": "షౌ",
+          "translit": "ṣau"
+        },
+        {
+          "sign_id": "sunna",
+          "vowel": "అం",
+          "sign_name_te": "సున్న",
+          "form": "షం",
+          "translit": "ṣaṁ"
+        },
+        {
+          "sign_id": "visarga",
+          "vowel": "అః",
+          "sign_name_te": "విసర్గ",
+          "form": "షః",
+          "translit": "ṣaḥ"
+        }
+      ]
+    },
+    {
+      "char": "స",
+      "translit": "sa",
+      "varga": "ఊష్మాలు (Sibilants)",
+      "aspirated": false,
+      "retroflex": false,
+      "chapter": 1,
+      "ottu_tier": 2,
+      "dvitva_example": "స్స",
+      "gunintam": [
+        {
+          "sign_id": "talakattu",
+          "vowel": "అ",
+          "sign_name_te": "తలకట్టు",
+          "form": "స",
+          "translit": "sa"
+        },
+        {
+          "sign_id": "dirgham",
+          "vowel": "ఆ",
+          "sign_name_te": "దీర్ఘం",
+          "form": "సా",
+          "translit": "sā"
+        },
+        {
+          "sign_id": "gudi",
+          "vowel": "ఇ",
+          "sign_name_te": "గుడి",
+          "form": "సి",
+          "translit": "si"
+        },
+        {
+          "sign_id": "gudi_dirgham",
+          "vowel": "ఈ",
+          "sign_name_te": "గుడి దీర్ఘం",
+          "form": "సీ",
+          "translit": "sī"
+        },
+        {
+          "sign_id": "kommu",
+          "vowel": "ఉ",
+          "sign_name_te": "కొమ్ము",
+          "form": "సు",
+          "translit": "su"
+        },
+        {
+          "sign_id": "kommu_dirgham",
+          "vowel": "ఊ",
+          "sign_name_te": "కొమ్ము దీర్ఘం",
+          "form": "సూ",
+          "translit": "sū"
+        },
+        {
+          "sign_id": "vatrusudi",
+          "vowel": "ఋ",
+          "sign_name_te": "వట్రుసుడి",
+          "form": "సృ",
+          "translit": "sṛ"
+        },
+        {
+          "sign_id": "etvam",
+          "vowel": "ఎ",
+          "sign_name_te": "ఎత్వం",
+          "form": "సె",
+          "translit": "se"
+        },
+        {
+          "sign_id": "eetvam",
+          "vowel": "ఏ",
+          "sign_name_te": "ఏత్వం",
+          "form": "సే",
+          "translit": "sē"
+        },
+        {
+          "sign_id": "aitvam",
+          "vowel": "ఐ",
+          "sign_name_te": "ఐత్వం",
+          "form": "సై",
+          "translit": "sai"
+        },
+        {
+          "sign_id": "otvam",
+          "vowel": "ఒ",
+          "sign_name_te": "ఒత్వం",
+          "form": "సొ",
+          "translit": "so"
+        },
+        {
+          "sign_id": "ootvam",
+          "vowel": "ఓ",
+          "sign_name_te": "ఓత్వం",
+          "form": "సో",
+          "translit": "sō"
+        },
+        {
+          "sign_id": "autvam",
+          "vowel": "ఔ",
+          "sign_name_te": "ఔత్వం",
+          "form": "సౌ",
+          "translit": "sau"
+        },
+        {
+          "sign_id": "sunna",
+          "vowel": "అం",
+          "sign_name_te": "సున్న",
+          "form": "సం",
+          "translit": "saṁ"
+        },
+        {
+          "sign_id": "visarga",
+          "vowel": "అః",
+          "sign_name_te": "విసర్గ",
+          "form": "సః",
+          "translit": "saḥ"
+        }
+      ]
+    },
+    {
+      "char": "హ",
+      "translit": "ha",
+      "varga": "ఊష్మాలు (Sibilants)",
+      "aspirated": false,
+      "retroflex": false,
+      "chapter": 8,
+      "ottu_tier": 2,
+      "dvitva_example": "హ్హ",
+      "gunintam": [
+        {
+          "sign_id": "talakattu",
+          "vowel": "అ",
+          "sign_name_te": "తలకట్టు",
+          "form": "హ",
+          "translit": "ha"
+        },
+        {
+          "sign_id": "dirgham",
+          "vowel": "ఆ",
+          "sign_name_te": "దీర్ఘం",
+          "form": "హా",
+          "translit": "hā"
+        },
+        {
+          "sign_id": "gudi",
+          "vowel": "ఇ",
+          "sign_name_te": "గుడి",
+          "form": "హి",
+          "translit": "hi"
+        },
+        {
+          "sign_id": "gudi_dirgham",
+          "vowel": "ఈ",
+          "sign_name_te": "గుడి దీర్ఘం",
+          "form": "హీ",
+          "translit": "hī"
+        },
+        {
+          "sign_id": "kommu",
+          "vowel": "ఉ",
+          "sign_name_te": "కొమ్ము",
+          "form": "హు",
+          "translit": "hu"
+        },
+        {
+          "sign_id": "kommu_dirgham",
+          "vowel": "ఊ",
+          "sign_name_te": "కొమ్ము దీర్ఘం",
+          "form": "హూ",
+          "translit": "hū"
+        },
+        {
+          "sign_id": "vatrusudi",
+          "vowel": "ఋ",
+          "sign_name_te": "వట్రుసుడి",
+          "form": "హృ",
+          "translit": "hṛ"
+        },
+        {
+          "sign_id": "etvam",
+          "vowel": "ఎ",
+          "sign_name_te": "ఎత్వం",
+          "form": "హె",
+          "translit": "he"
+        },
+        {
+          "sign_id": "eetvam",
+          "vowel": "ఏ",
+          "sign_name_te": "ఏత్వం",
+          "form": "హే",
+          "translit": "hē"
+        },
+        {
+          "sign_id": "aitvam",
+          "vowel": "ఐ",
+          "sign_name_te": "ఐత్వం",
+          "form": "హై",
+          "translit": "hai"
+        },
+        {
+          "sign_id": "otvam",
+          "vowel": "ఒ",
+          "sign_name_te": "ఒత్వం",
+          "form": "హొ",
+          "translit": "ho"
+        },
+        {
+          "sign_id": "ootvam",
+          "vowel": "ఓ",
+          "sign_name_te": "ఓత్వం",
+          "form": "హో",
+          "translit": "hō"
+        },
+        {
+          "sign_id": "autvam",
+          "vowel": "ఔ",
+          "sign_name_te": "ఔత్వం",
+          "form": "హౌ",
+          "translit": "hau"
+        },
+        {
+          "sign_id": "sunna",
+          "vowel": "అం",
+          "sign_name_te": "సున్న",
+          "form": "హం",
+          "translit": "haṁ"
+        },
+        {
+          "sign_id": "visarga",
+          "vowel": "అః",
+          "sign_name_te": "విసర్గ",
+          "form": "హః",
+          "translit": "haḥ"
+        }
+      ]
+    },
+    {
+      "char": "ళ",
+      "translit": "ḷa",
+      "varga": "అదనపు (Additional)",
+      "aspirated": false,
+      "retroflex": true,
+      "chapter": 8,
+      "ottu_tier": 1,
+      "dvitva_example": "ళ్ళ",
+      "gunintam": [
+        {
+          "sign_id": "talakattu",
+          "vowel": "అ",
+          "sign_name_te": "తలకట్టు",
+          "form": "ళ",
+          "translit": "ḷa"
+        },
+        {
+          "sign_id": "dirgham",
+          "vowel": "ఆ",
+          "sign_name_te": "దీర్ఘం",
+          "form": "ళా",
+          "translit": "ḷā"
+        },
+        {
+          "sign_id": "gudi",
+          "vowel": "ఇ",
+          "sign_name_te": "గుడి",
+          "form": "ళి",
+          "translit": "ḷi"
+        },
+        {
+          "sign_id": "gudi_dirgham",
+          "vowel": "ఈ",
+          "sign_name_te": "గుడి దీర్ఘం",
+          "form": "ళీ",
+          "translit": "ḷī"
+        },
+        {
+          "sign_id": "kommu",
+          "vowel": "ఉ",
+          "sign_name_te": "కొమ్ము",
+          "form": "ళు",
+          "translit": "ḷu"
+        },
+        {
+          "sign_id": "kommu_dirgham",
+          "vowel": "ఊ",
+          "sign_name_te": "కొమ్ము దీర్ఘం",
+          "form": "ళూ",
+          "translit": "ḷū"
+        },
+        {
+          "sign_id": "vatrusudi",
+          "vowel": "ఋ",
+          "sign_name_te": "వట్రుసుడి",
+          "form": "ళృ",
+          "translit": "ḷṛ"
+        },
+        {
+          "sign_id": "etvam",
+          "vowel": "ఎ",
+          "sign_name_te": "ఎత్వం",
+          "form": "ళె",
+          "translit": "ḷe"
+        },
+        {
+          "sign_id": "eetvam",
+          "vowel": "ఏ",
+          "sign_name_te": "ఏత్వం",
+          "form": "ళే",
+          "translit": "ḷē"
+        },
+        {
+          "sign_id": "aitvam",
+          "vowel": "ఐ",
+          "sign_name_te": "ఐత్వం",
+          "form": "ళై",
+          "translit": "ḷai"
+        },
+        {
+          "sign_id": "otvam",
+          "vowel": "ఒ",
+          "sign_name_te": "ఒత్వం",
+          "form": "ళొ",
+          "translit": "ḷo"
+        },
+        {
+          "sign_id": "ootvam",
+          "vowel": "ఓ",
+          "sign_name_te": "ఓత్వం",
+          "form": "ళో",
+          "translit": "ḷō"
+        },
+        {
+          "sign_id": "autvam",
+          "vowel": "ఔ",
+          "sign_name_te": "ఔత్వం",
+          "form": "ళౌ",
+          "translit": "ḷau"
+        },
+        {
+          "sign_id": "sunna",
+          "vowel": "అం",
+          "sign_name_te": "సున్న",
+          "form": "ళం",
+          "translit": "ḷaṁ"
+        },
+        {
+          "sign_id": "visarga",
+          "vowel": "అః",
+          "sign_name_te": "విసర్గ",
+          "form": "ళః",
+          "translit": "ḷaḥ"
+        }
+      ]
+    },
+    {
+      "char": "క్ష",
+      "translit": "kṣa",
+      "varga": "అదనపు (Additional)",
+      "aspirated": false,
+      "retroflex": false,
+      "chapter": 8,
+      "ottu_tier": 2,
+      "dvitva_example": "క్ష",
+      "gunintam": [
+        {
+          "sign_id": "talakattu",
+          "vowel": "అ",
+          "sign_name_te": "తలకట్టు",
+          "form": "క్ష",
+          "translit": "kṣa"
+        },
+        {
+          "sign_id": "dirgham",
+          "vowel": "ఆ",
+          "sign_name_te": "దీర్ఘం",
+          "form": "క్షా",
+          "translit": "kṣā"
+        },
+        {
+          "sign_id": "gudi",
+          "vowel": "ఇ",
+          "sign_name_te": "గుడి",
+          "form": "క్షి",
+          "translit": "kṣi"
+        },
+        {
+          "sign_id": "gudi_dirgham",
+          "vowel": "ఈ",
+          "sign_name_te": "గుడి దీర్ఘం",
+          "form": "క్షీ",
+          "translit": "kṣī"
+        },
+        {
+          "sign_id": "kommu",
+          "vowel": "ఉ",
+          "sign_name_te": "కొమ్ము",
+          "form": "క్షు",
+          "translit": "kṣu"
+        },
+        {
+          "sign_id": "kommu_dirgham",
+          "vowel": "ఊ",
+          "sign_name_te": "కొమ్ము దీర్ఘం",
+          "form": "క్షూ",
+          "translit": "kṣū"
+        },
+        {
+          "sign_id": "vatrusudi",
+          "vowel": "ఋ",
+          "sign_name_te": "వట్రుసుడి",
+          "form": "క్షృ",
+          "translit": "kṣṛ"
+        },
+        {
+          "sign_id": "etvam",
+          "vowel": "ఎ",
+          "sign_name_te": "ఎత్వం",
+          "form": "క్షె",
+          "translit": "kṣe"
+        },
+        {
+          "sign_id": "eetvam",
+          "vowel": "ఏ",
+          "sign_name_te": "ఏత్వం",
+          "form": "క్షే",
+          "translit": "kṣē"
+        },
+        {
+          "sign_id": "aitvam",
+          "vowel": "ఐ",
+          "sign_name_te": "ఐత్వం",
+          "form": "క్షై",
+          "translit": "kṣai"
+        },
+        {
+          "sign_id": "otvam",
+          "vowel": "ఒ",
+          "sign_name_te": "ఒత్వం",
+          "form": "క్షొ",
+          "translit": "kṣo"
+        },
+        {
+          "sign_id": "ootvam",
+          "vowel": "ఓ",
+          "sign_name_te": "ఓత్వం",
+          "form": "క్షో",
+          "translit": "kṣō"
+        },
+        {
+          "sign_id": "autvam",
+          "vowel": "ఔ",
+          "sign_name_te": "ఔత్వం",
+          "form": "క్షౌ",
+          "translit": "kṣau"
+        },
+        {
+          "sign_id": "sunna",
+          "vowel": "అం",
+          "sign_name_te": "సున్న",
+          "form": "క్షం",
+          "translit": "kṣaṁ"
+        },
+        {
+          "sign_id": "visarga",
+          "vowel": "అః",
+          "sign_name_te": "విసర్గ",
+          "form": "క్షః",
+          "translit": "kṣaḥ"
+        }
+      ]
+    },
+    {
+      "char": "ఱ",
+      "translit": "ṟa",
+      "varga": "అదనపు (Additional)",
+      "aspirated": false,
+      "retroflex": false,
+      "chapter": 8,
+      "ottu_tier": 1,
+      "dvitva_example": "ఱ్ఱ",
+      "gunintam": [
+        {
+          "sign_id": "talakattu",
+          "vowel": "అ",
+          "sign_name_te": "తలకట్టు",
+          "form": "ఱ",
+          "translit": "ṟa"
+        },
+        {
+          "sign_id": "dirgham",
+          "vowel": "ఆ",
+          "sign_name_te": "దీర్ఘం",
+          "form": "ఱా",
+          "translit": "ṟā"
+        },
+        {
+          "sign_id": "gudi",
+          "vowel": "ఇ",
+          "sign_name_te": "గుడి",
+          "form": "ఱి",
+          "translit": "ṟi"
+        },
+        {
+          "sign_id": "gudi_dirgham",
+          "vowel": "ఈ",
+          "sign_name_te": "గుడి దీర్ఘం",
+          "form": "ఱీ",
+          "translit": "ṟī"
+        },
+        {
+          "sign_id": "kommu",
+          "vowel": "ఉ",
+          "sign_name_te": "కొమ్ము",
+          "form": "ఱు",
+          "translit": "ṟu"
+        },
+        {
+          "sign_id": "kommu_dirgham",
+          "vowel": "ఊ",
+          "sign_name_te": "కొమ్ము దీర్ఘం",
+          "form": "ఱూ",
+          "translit": "ṟū"
+        },
+        {
+          "sign_id": "vatrusudi",
+          "vowel": "ఋ",
+          "sign_name_te": "వట్రుసుడి",
+          "form": "ఱృ",
+          "translit": "ṟṛ"
+        },
+        {
+          "sign_id": "etvam",
+          "vowel": "ఎ",
+          "sign_name_te": "ఎత్వం",
+          "form": "ఱె",
+          "translit": "ṟe"
+        },
+        {
+          "sign_id": "eetvam",
+          "vowel": "ఏ",
+          "sign_name_te": "ఏత్వం",
+          "form": "ఱే",
+          "translit": "ṟē"
+        },
+        {
+          "sign_id": "aitvam",
+          "vowel": "ఐ",
+          "sign_name_te": "ఐత్వం",
+          "form": "ఱై",
+          "translit": "ṟai"
+        },
+        {
+          "sign_id": "otvam",
+          "vowel": "ఒ",
+          "sign_name_te": "ఒత్వం",
+          "form": "ఱొ",
+          "translit": "ṟo"
+        },
+        {
+          "sign_id": "ootvam",
+          "vowel": "ఓ",
+          "sign_name_te": "ఓత్వం",
+          "form": "ఱో",
+          "translit": "ṟō"
+        },
+        {
+          "sign_id": "autvam",
+          "vowel": "ఔ",
+          "sign_name_te": "ఔత్వం",
+          "form": "ఱౌ",
+          "translit": "ṟau"
+        },
+        {
+          "sign_id": "sunna",
+          "vowel": "అం",
+          "sign_name_te": "సున్న",
+          "form": "ఱం",
+          "translit": "ṟaṁ"
+        },
+        {
+          "sign_id": "visarga",
+          "vowel": "అః",
+          "sign_name_te": "విసర్గ",
+          "form": "ఱః",
+          "translit": "ṟaḥ"
+        }
+      ]
+    }
+  ],
+  "gunintam_signs": [
+    {
+      "id": "talakattu",
+      "vowel": "అ",
+      "sign": "",
+      "name_te": "తలకట్టు",
+      "name_en": "Talakattu (a)",
+      "translit": "a"
+    },
+    {
+      "id": "dirgham",
+      "vowel": "ఆ",
+      "sign": "ా",
+      "name_te": "దీర్ఘం",
+      "name_en": "Dirgham (ā)",
+      "translit": "ā"
+    },
+    {
+      "id": "gudi",
+      "vowel": "ఇ",
+      "sign": "ి",
+      "name_te": "గుడి",
+      "name_en": "Gudi (i)",
+      "translit": "i"
+    },
+    {
+      "id": "gudi_dirgham",
+      "vowel": "ఈ",
+      "sign": "ీ",
+      "name_te": "గుడి దీర్ఘం",
+      "name_en": "Gudi Dirgham (ī)",
+      "translit": "ī"
+    },
+    {
+      "id": "kommu",
+      "vowel": "ఉ",
+      "sign": "ు",
+      "name_te": "కొమ్ము",
+      "name_en": "Kommu (u)",
+      "translit": "u"
+    },
+    {
+      "id": "kommu_dirgham",
+      "vowel": "ఊ",
+      "sign": "ూ",
+      "name_te": "కొమ్ము దీర్ఘం",
+      "name_en": "Kommu Dirgham (ū)",
+      "translit": "ū"
+    },
+    {
+      "id": "vatrusudi",
+      "vowel": "ఋ",
+      "sign": "ృ",
+      "name_te": "వట్రుసుడి",
+      "name_en": "Vatrusudi (ṛ)",
+      "translit": "ṛ"
+    },
+    {
+      "id": "etvam",
+      "vowel": "ఎ",
+      "sign": "ె",
+      "name_te": "ఎత్వం",
+      "name_en": "Etvam (e)",
+      "translit": "e"
+    },
+    {
+      "id": "eetvam",
+      "vowel": "ఏ",
+      "sign": "ే",
+      "name_te": "ఏత్వం",
+      "name_en": "Ētvam (ē)",
+      "translit": "ē"
+    },
+    {
+      "id": "aitvam",
+      "vowel": "ఐ",
+      "sign": "ై",
+      "name_te": "ఐత్వం",
+      "name_en": "Aitvam (ai)",
+      "translit": "ai"
+    },
+    {
+      "id": "otvam",
+      "vowel": "ఒ",
+      "sign": "ొ",
+      "name_te": "ఒత్వం",
+      "name_en": "Otvam (o)",
+      "translit": "o"
+    },
+    {
+      "id": "ootvam",
+      "vowel": "ఓ",
+      "sign": "ో",
+      "name_te": "ఓత్వం",
+      "name_en": "Ōtvam (ō)",
+      "translit": "ō"
+    },
+    {
+      "id": "autvam",
+      "vowel": "ఔ",
+      "sign": "ౌ",
+      "name_te": "ఔత్వం",
+      "name_en": "Autvam (au)",
+      "translit": "au"
+    },
+    {
+      "id": "sunna",
+      "vowel": "అం",
+      "sign": "ం",
+      "name_te": "సున్న",
+      "name_en": "Sunna (ṁ)",
+      "translit": "aṁ"
+    },
+    {
+      "id": "visarga",
+      "vowel": "అః",
+      "sign": "ః",
+      "name_te": "విసర్గ",
+      "name_en": "Visarga (ḥ)",
+      "translit": "aḥ"
+    }
+  ],
+  "padabandham_lessons": [
+    {
+      "id": "pb_1",
+      "chapter": 1,
+      "lesson_te": "పడవ",
+      "lesson_en": "Boat",
+      "boxes": [
+        "ప",
+        "డ",
+        "వ"
+      ],
+      "combos": [
+        {
+          "indices": [
+            1,
+            2,
+            3
+          ],
+          "word": "పడవ",
+          "translit": "paḍava",
+          "meaning": "Boat"
+        },
+        {
+          "indices": [
+            3,
+            2
+          ],
+          "word": "వడ",
+          "translit": "vaḍa",
+          "meaning": "Savory fritter"
+        }
+      ]
+    },
+    {
+      "id": "pb_2",
+      "chapter": 1,
+      "lesson_te": "చందమామ రావె",
+      "lesson_en": "Come, Moon",
+      "boxes": [
+        "ప",
+        "డ",
+        "వ",
+        "న",
+        "స"
+      ],
+      "combos": [
+        {
+          "indices": [
+            1,
+            4,
+            5
+          ],
+          "word": "పనస",
+          "translit": "panasa",
+          "meaning": "Jackfruit"
+        },
+        {
+          "indices": [
+            3,
+            5
+          ],
+          "word": "వస",
+          "translit": "vasa",
+          "meaning": "Sweet flag herb"
+        },
+        {
+          "indices": [
+            4,
+            2
+          ],
+          "word": "నడ",
+          "translit": "naḍa",
+          "meaning": "Walk (root)"
+        }
+      ]
+    },
+    {
+      "id": "pb_3",
+      "chapter": 3,
+      "lesson_te": "తకధిమితోం & అరక",
+      "lesson_en": "Rhythm & Plough",
+      "boxes": [
+        "త",
+        "బ",
+        "ల",
+        "అ",
+        "ర",
+        "క"
+      ],
+      "combos": [
+        {
+          "indices": [
+            1,
+            2,
+            3
+          ],
+          "word": "తబల",
+          "translit": "tabala",
+          "meaning": "Tabla drum"
+        },
+        {
+          "indices": [
+            1,
+            3
+          ],
+          "word": "తల",
+          "translit": "tala",
+          "meaning": "Head"
+        },
+        {
+          "indices": [
+            4,
+            5,
+            6
+          ],
+          "word": "అరక",
+          "translit": "araka",
+          "meaning": "Plough"
+        },
+        {
+          "indices": [
+            6,
+            5,
+            6,
+            5
+          ],
+          "word": "కరకర",
+          "translit": "karakara",
+          "meaning": "Crunchy sound"
+        }
+      ]
+    }
+  ]
+}

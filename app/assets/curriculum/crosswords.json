@@ -1,0 +1,807 @@
+[
+  {
+    "id": "cw_l1_padava",
+    "title_te": "సరళ పదకేళి — 1 (పడవ & అరక)",
+    "title_en": "Level 1: Simple Words (No Gunintalu)",
+    "level": 1,
+    "grade_range": "Grade 1",
+    "node_id": "LG-02",
+    "rows": 4,
+    "cols": 5,
+    "grid": [
+      [
+        null,
+        null,
+        null,
+        "వ",
+        null
+      ],
+      [
+        null,
+        null,
+        "ప",
+        "డ",
+        "వ"
+      ],
+      [
+        "త",
+        "బ",
+        "ల",
+        null,
+        null
+      ],
+      [
+        "ల",
+        null,
+        "క",
+        null,
+        null
+      ]
+    ],
+    "tile_bank": [
+      "క",
+      "డ",
+      "త",
+      "ప",
+      "బ",
+      "ల",
+      "వ"
+    ],
+    "clues": [
+      {
+        "number": 2,
+        "direction": "across",
+        "row": 1,
+        "col": 2,
+        "word": "పడవ",
+        "aksharas": [
+          "ప",
+          "డ",
+          "వ"
+        ],
+        "translit": "paḍava",
+        "clue_en": "Floats on water",
+        "clue_te": "నీటి మీద నడిచేది",
+        "hint": "3 letters: ప-డ-వ",
+        "picture_emoji": "⛵"
+      },
+      {
+        "number": 3,
+        "direction": "across",
+        "row": 2,
+        "col": 0,
+        "word": "తబల",
+        "aksharas": [
+          "త",
+          "బ",
+          "ల"
+        ],
+        "translit": "tabala",
+        "clue_en": "Classical hand drum",
+        "clue_te": "సంగీత వాయిద్యం",
+        "hint": "Starts with త",
+        "picture_emoji": "🥁"
+      },
+      {
+        "number": 1,
+        "direction": "down",
+        "row": 0,
+        "col": 3,
+        "word": "వడ",
+        "aksharas": [
+          "వ",
+          "డ"
+        ],
+        "translit": "vaḍa",
+        "clue_en": "Crispy South Indian snack",
+        "clue_te": "రుచికరమైన తిండి",
+        "hint": "2 letters: వ-డ",
+        "picture_emoji": "🍩"
+      },
+      {
+        "number": 2,
+        "direction": "down",
+        "row": 1,
+        "col": 2,
+        "word": "పలక",
+        "aksharas": [
+          "ప",
+          "ల",
+          "క"
+        ],
+        "translit": "palaka",
+        "clue_en": "Writing slate for school",
+        "clue_te": "అక్షరాలు రాసేది",
+        "hint": "Connects ప, ల, క",
+        "picture_emoji": "📝"
+      },
+      {
+        "number": 3,
+        "direction": "down",
+        "row": 2,
+        "col": 0,
+        "word": "తల",
+        "aksharas": [
+          "త",
+          "ల"
+        ],
+        "translit": "tala",
+        "clue_en": "Top part of the body",
+        "clue_te": "శరీరం పై భాగం",
+        "hint": "2 letters: త-ల",
+        "picture_emoji": "🗣️"
+      }
+    ]
+  },
+  {
+    "id": "cw_l2_gunintalu",
+    "title_te": "గుణింతాలు & ఒత్తుల పదకేళి — 2",
+    "title_en": "Level 2: Gunintalu & Ottulu",
+    "level": 2,
+    "grade_range": "Grade 2",
+    "node_id": "LG-09",
+    "rows": 4,
+    "cols": 4,
+    "grid": [
+      [
+        null,
+        null,
+        null,
+        "ఆ"
+      ],
+      [
+        null,
+        null,
+        "పూ",
+        "ట"
+      ],
+      [
+        null,
+        "పా",
+        "లు",
+        null
+      ],
+      [
+        "తో",
+        "ట",
+        null,
+        null
+      ]
+    ],
+    "tile_bank": [
+      "ఆ",
+      "ట",
+      "తో",
+      "పా",
+      "పూ",
+      "లు"
+    ],
+    "clues": [
+      {
+        "number": 2,
+        "direction": "across",
+        "row": 1,
+        "col": 2,
+        "word": "పూట",
+        "aksharas": [
+          "పూ",
+          "ట"
+        ],
+        "translit": "pūṭa",
+        "clue_en": "Time of day / mealtime",
+        "clue_te": "రోజులోని భాగం",
+        "hint": "Ends with ట",
+        "picture_emoji": "🌤️"
+      },
+      {
+        "number": 3,
+        "direction": "across",
+        "row": 2,
+        "col": 1,
+        "word": "పాలు",
+        "aksharas": [
+          "పా",
+          "లు"
+        ],
+        "translit": "pālu",
+        "clue_en": "White healthy drink",
+        "clue_te": "ఆవు ఇచ్చేది",
+        "hint": "Ends with లు",
+        "picture_emoji": "🥛"
+      },
+      {
+        "number": 4,
+        "direction": "across",
+        "row": 3,
+        "col": 0,
+        "word": "తోట",
+        "aksharas": [
+          "తో",
+          "ట"
+        ],
+        "translit": "tōṭa",
+        "clue_en": "Garden full of plants",
+        "clue_te": "మొక్కలు ఉండే చోటు",
+        "hint": "Uses ఓత్వం (ో)",
+        "picture_emoji": "🌳"
+      },
+      {
+        "number": 1,
+        "direction": "down",
+        "row": 0,
+        "col": 3,
+        "word": "ఆట",
+        "aksharas": [
+          "ఆ",
+          "ట"
+        ],
+        "translit": "āṭa",
+        "clue_en": "Fun game to play",
+        "clue_te": "పిల్లలు ఆడేది",
+        "hint": "Ends with ట",
+        "picture_emoji": "⚽"
+      },
+      {
+        "number": 2,
+        "direction": "down",
+        "row": 1,
+        "col": 2,
+        "word": "పూలు",
+        "aksharas": [
+          "పూ",
+          "లు"
+        ],
+        "translit": "pūlu",
+        "clue_en": "Blossoms in a garden",
+        "clue_te": "తోటలో విరిసేవి",
+        "hint": "Starts with పూ",
+        "picture_emoji": "🌸"
+      },
+      {
+        "number": 3,
+        "direction": "down",
+        "row": 2,
+        "col": 1,
+        "word": "పాట",
+        "aksharas": [
+          "పా",
+          "ట"
+        ],
+        "translit": "pāṭa",
+        "clue_en": "A melodious song",
+        "clue_te": "వినడానికి ఇంపైనది",
+        "hint": "Uses దీర్ఘం (ా)",
+        "picture_emoji": "🎵"
+      }
+    ]
+  },
+  {
+    "id": "cw_l3_grammar",
+    "title_te": "వ్యాకరణ పదకేళి — 3",
+    "title_en": "Level 3: Plurals, Opposites & Grammar",
+    "level": 3,
+    "grade_range": "Grades 3–5",
+    "node_id": "LG-12",
+    "rows": 6,
+    "cols": 8,
+    "grid": [
+      [
+        null,
+        null,
+        null,
+        null,
+        "వె",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        "లు",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        "తె",
+        "లు",
+        "గు",
+        null,
+        null,
+        null
+      ],
+      [
+        "ప",
+        "గ",
+        "లు",
+        null,
+        null,
+        "బా",
+        "లి",
+        "క"
+      ],
+      [
+        null,
+        null,
+        "పు",
+        "స్త",
+        "కా",
+        "లు",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "డు",
+        null,
+        null
+      ]
+    ],
+    "tile_bank": [
+      "క",
+      "కా",
+      "గ",
+      "గు",
+      "డు",
+      "తె",
+      "ప",
+      "పు",
+      "బా",
+      "లి",
+      "లు",
+      "వె",
+      "స్త"
+    ],
+    "clues": [
+      {
+        "number": 2,
+        "direction": "across",
+        "row": 2,
+        "col": 2,
+        "word": "తెలుగు",
+        "aksharas": [
+          "తె",
+          "లు",
+          "గు"
+        ],
+        "translit": "telugu",
+        "clue_en": "Our sweet language ('Italian of the East')",
+        "clue_te": "మన మాతృభాష",
+        "hint": "3 syllables",
+        "picture_emoji": "📖"
+      },
+      {
+        "number": 3,
+        "direction": "across",
+        "row": 3,
+        "col": 0,
+        "word": "పగలు",
+        "aksharas": [
+          "ప",
+          "గ",
+          "లు"
+        ],
+        "translit": "pagalu",
+        "clue_en": "Opposite of రాత్రి (night)",
+        "clue_te": "రాత్రికి వ్యతిరేక పదం",
+        "hint": "Ends with లు",
+        "picture_emoji": "☀️"
+      },
+      {
+        "number": 4,
+        "direction": "across",
+        "row": 3,
+        "col": 5,
+        "word": "బాలిక",
+        "aksharas": [
+          "బా",
+          "లి",
+          "క"
+        ],
+        "translit": "bālika",
+        "clue_en": "Young girl (feminine noun)",
+        "clue_te": "చిన్న పిల్ల",
+        "hint": "Starts with బా",
+        "picture_emoji": "👧"
+      },
+      {
+        "number": 5,
+        "direction": "across",
+        "row": 4,
+        "col": 2,
+        "word": "పుస్తకాలు",
+        "aksharas": [
+          "పు",
+          "స్త",
+          "కా",
+          "లు"
+        ],
+        "translit": "pustakālu",
+        "clue_en": "Plural of పుస్తకం (book)",
+        "clue_te": "పుస్తకం — బహువచనం",
+        "hint": "Ends with లు",
+        "picture_emoji": "📚"
+      },
+      {
+        "number": 1,
+        "direction": "down",
+        "row": 0,
+        "col": 4,
+        "word": "వెలుగు",
+        "aksharas": [
+          "వె",
+          "లు",
+          "గు"
+        ],
+        "translit": "velugu",
+        "clue_en": "Light — opposite of చీకటి (darkness)",
+        "clue_te": "చీకటికి వ్యతిరేక పదం",
+        "hint": "Ends with గు",
+        "picture_emoji": "💡"
+      },
+      {
+        "number": 2,
+        "direction": "down",
+        "row": 2,
+        "col": 2,
+        "word": "తెలుపు",
+        "aksharas": [
+          "తె",
+          "లు",
+          "పు"
+        ],
+        "translit": "telupu",
+        "clue_en": "Color white (adjective / విశేషణం)",
+        "clue_te": "నలుపుకు వ్యతిరేక రంగు",
+        "hint": "Starts with తె",
+        "picture_emoji": "⚪"
+      },
+      {
+        "number": 4,
+        "direction": "down",
+        "row": 3,
+        "col": 5,
+        "word": "బాలుడు",
+        "aksharas": [
+          "బా",
+          "లు",
+          "డు"
+        ],
+        "translit": "bāluḍu",
+        "clue_en": "Young boy (masculine noun)",
+        "clue_te": "చిన్న పిల్లవాడు",
+        "hint": "Middle syllable లు",
+        "picture_emoji": "👦"
+      }
+    ]
+  },
+  {
+    "id": "cw_l4_sandhi_samasa",
+    "title_te": "సంధి & సమాస పదకేళి — 4",
+    "title_en": "Level 4: Sandhi & Samasa Mastery",
+    "level": 4,
+    "grade_range": "Grades 6–8",
+    "node_id": "LG-19",
+    "rows": 5,
+    "cols": 9,
+    "grid": [
+      [
+        null,
+        null,
+        null,
+        null,
+        "న",
+        null,
+        "మ",
+        "హ",
+        "ర్షి"
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        "వ",
+        null,
+        "హా",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        "ప",
+        "ర",
+        "మా",
+        "త్మ",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        "సా",
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "క",
+        "ష్ట",
+        "సు",
+        "ఖా",
+        "లు",
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "tile_bank": [
+      "క",
+      "ఖా",
+      "త్మ",
+      "న",
+      "ప",
+      "మ",
+      "మా",
+      "ర",
+      "ర్షి",
+      "లు",
+      "వ",
+      "ష్ట",
+      "సా",
+      "సు",
+      "హ",
+      "హా"
+    ],
+    "clues": [
+      {
+        "number": 2,
+        "direction": "across",
+        "row": 0,
+        "col": 6,
+        "word": "మహర్షి",
+        "aksharas": [
+          "మ",
+          "హ",
+          "ర్షి"
+        ],
+        "translit": "maharṣi",
+        "clue_en": "గుణ సంధి: మహా + ఋషి",
+        "clue_te": "మహా + ఋషి = ?",
+        "hint": "ఆ + ఋ = అర్",
+        "picture_emoji": "🧘"
+      },
+      {
+        "number": 3,
+        "direction": "across",
+        "row": 2,
+        "col": 3,
+        "word": "పరమాత్మ",
+        "aksharas": [
+          "ప",
+          "ర",
+          "మా",
+          "త్మ"
+        ],
+        "translit": "paramātma",
+        "clue_en": "సవర్ణదీర్ఘ సంధి: పరమ + ఆత్మ",
+        "clue_te": "పరమ + ఆత్మ = ?",
+        "hint": "అ + ఆ = ఆ",
+        "picture_emoji": "✨"
+      },
+      {
+        "number": 4,
+        "direction": "across",
+        "row": 4,
+        "col": 0,
+        "word": "కష్టసుఖాలు",
+        "aksharas": [
+          "క",
+          "ష్ట",
+          "సు",
+          "ఖా",
+          "లు"
+        ],
+        "translit": "kaṣṭasukhālu",
+        "clue_en": "ద్వంద్వ సమాసం: కష్టమును సుఖమును",
+        "clue_te": "కష్టము మరియు సుఖము",
+        "hint": "Ends with లు",
+        "picture_emoji": "⚖️"
+      },
+      {
+        "number": 1,
+        "direction": "down",
+        "row": 0,
+        "col": 4,
+        "word": "నవరసాలు",
+        "aksharas": [
+          "న",
+          "వ",
+          "ర",
+          "సా",
+          "లు"
+        ],
+        "translit": "navarasālu",
+        "clue_en": "ద్విగు సమాసం: నవ (9) సంఖ్య గల రసాలు",
+        "clue_te": "తొమ్మిది రసాలు",
+        "hint": "Middle syllable ర",
+        "picture_emoji": "🎭"
+      },
+      {
+        "number": 2,
+        "direction": "down",
+        "row": 0,
+        "col": 6,
+        "word": "మహాత్మ",
+        "aksharas": [
+          "మ",
+          "హా",
+          "త్మ"
+        ],
+        "translit": "mahātma",
+        "clue_en": "Great soul: మహా + ఆత్మ",
+        "clue_te": "మహా + ఆత్మ = ?",
+        "hint": "Ends with త్మ",
+        "picture_emoji": "🕊️"
+      }
+    ]
+  },
+  {
+    "id": "cw_l5_literary",
+    "title_te": "సాహిత్య & ఛందస్సు పదకేళి — 5",
+    "title_en": "Level 5: Chandassu, Alankaralu & Epics",
+    "level": 5,
+    "grade_range": "Grades 9–10",
+    "node_id": "LG-29",
+    "rows": 5,
+    "cols": 7,
+    "grid": [
+      [
+        null,
+        null,
+        null,
+        null,
+        "ఉ",
+        "ప",
+        "మ"
+      ],
+      [
+        null,
+        "రూ",
+        null,
+        null,
+        "త్ప",
+        null,
+        null
+      ],
+      [
+        "చం",
+        "ప",
+        "క",
+        "మా",
+        "ల",
+        null,
+        null
+      ],
+      [
+        null,
+        "కం",
+        null,
+        null,
+        "మా",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        "ల",
+        null,
+        null
+      ]
+    ],
+    "tile_bank": [
+      "ఉ",
+      "క",
+      "కం",
+      "చం",
+      "త్ప",
+      "ప",
+      "మ",
+      "మా",
+      "రూ",
+      "ల"
+    ],
+    "clues": [
+      {
+        "number": 1,
+        "direction": "across",
+        "row": 0,
+        "col": 4,
+        "word": "ఉపమ",
+        "aksharas": [
+          "ఉ",
+          "ప",
+          "మ"
+        ],
+        "translit": "upama",
+        "clue_en": "Simile figure of speech (పోలిక)",
+        "clue_te": "అందమైన పోలిక చెప్పే అలంకారం",
+        "hint": "Starts with ఉ",
+        "picture_emoji": "🪞"
+      },
+      {
+        "number": 3,
+        "direction": "across",
+        "row": 2,
+        "col": 0,
+        "word": "చంపకమాల",
+        "aksharas": [
+          "చం",
+          "ప",
+          "క",
+          "మా",
+          "ల"
+        ],
+        "translit": "campakamāla",
+        "clue_en": "Famous 21-syllable Telugu Vritta meter (న-జ-భ-జ-జ-జ-ర)",
+        "clue_te": "21 అక్షరాల వృత్త పద్యం",
+        "hint": "Ends with మాల",
+        "picture_emoji": "📜"
+      },
+      {
+        "number": 1,
+        "direction": "down",
+        "row": 0,
+        "col": 4,
+        "word": "ఉత్పలమాల",
+        "aksharas": [
+          "ఉ",
+          "త్ప",
+          "ల",
+          "మా",
+          "ల"
+        ],
+        "translit": "utpalamāla",
+        "clue_en": "Famous 20-syllable Telugu Vritta meter (భ-ర-న-భ-భ-ర-వ)",
+        "clue_te": "20 అక్షరాల వృత్త పద్యం",
+        "hint": "Starts with ఉ",
+        "picture_emoji": "🪷"
+      },
+      {
+        "number": 2,
+        "direction": "down",
+        "row": 1,
+        "col": 1,
+        "word": "రూపకం",
+        "aksharas": [
+          "రూ",
+          "ప",
+          "కం"
+        ],
+        "translit": "rūpakaṁ",
+        "clue_en": "Metaphor figure of speech (అభేదం)",
+        "clue_te": "ఉపమేయ ఉపమానాలకు అభేదం",
+        "hint": "Contains ప",
+        "picture_emoji": "🎭"
+      }
+    ]
+  }
+]

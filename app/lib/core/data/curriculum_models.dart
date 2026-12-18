@@ -1,0 +1,451 @@
+class LearningGraphNode {
+  const LearningGraphNode({
+    required this.id,
+    required this.grade,
+    required this.tier,
+    required this.tierName,
+    required this.titleTe,
+    required this.titleEn,
+    required this.prereqs,
+    required this.targetChars,
+    required this.games,
+    required this.apScertRef,
+  });
+
+  final String id;
+  final int grade;
+  final int tier;
+  final String tierName;
+  final String titleTe;
+  final String titleEn;
+  final List<String> prereqs;
+  final List<String> targetChars;
+  final List<String> games;
+  final String apScertRef;
+
+  factory LearningGraphNode.fromJson(Map<String, dynamic> j) =>
+      LearningGraphNode(
+        id: j['id'] as String,
+        grade: j['grade'] as int,
+        tier: j['tier'] as int,
+        tierName: j['tier_name'] as String,
+        titleTe: j['title_te'] as String,
+        titleEn: j['title_en'] as String,
+        prereqs: List<String>.from(j['prereqs'] as List),
+        targetChars: List<String>.from(j['target_chars'] as List),
+        games: List<String>.from(j['games'] as List),
+        apScertRef: j['ap_scert_ref'] as String,
+      );
+}
+
+class AchuluItem {
+  const AchuluItem({
+    required this.char,
+    required this.translit,
+    required this.ipa,
+    required this.length,
+    required this.example,
+    required this.chapter,
+  });
+
+  final String char;
+  final String translit;
+  final String ipa;
+  final String length;
+  final String example;
+  final int chapter;
+
+  factory AchuluItem.fromJson(Map<String, dynamic> j) => AchuluItem(
+        char: j['char'] as String,
+        translit: j['translit'] as String,
+        ipa: j['ipa'] as String,
+        length: j['length'] as String,
+        example: j['example'] as String,
+        chapter: j['chapter'] as int,
+      );
+}
+
+class GunintamForm {
+  const GunintamForm({
+    required this.signId,
+    required this.vowel,
+    required this.signNameTe,
+    required this.form,
+    required this.translit,
+  });
+
+  final String signId;
+  final String vowel;
+  final String signNameTe;
+  final String form;
+  final String translit;
+
+  factory GunintamForm.fromJson(Map<String, dynamic> j) => GunintamForm(
+        signId: j['sign_id'] as String,
+        vowel: j['vowel'] as String,
+        signNameTe: j['sign_name_te'] as String,
+        form: j['form'] as String,
+        translit: j['translit'] as String,
+      );
+}
+
+class HalluluItem {
+  const HalluluItem({
+    required this.char,
+    required this.translit,
+    required this.varga,
+    required this.aspirated,
+    required this.retroflex,
+    required this.chapter,
+    required this.ottuTier,
+    required this.dvitvaExample,
+    required this.gunintam,
+  });
+
+  final String char;
+  final String translit;
+  final String varga;
+  final bool aspirated;
+  final bool retroflex;
+  final int chapter;
+  final int ottuTier;
+  final String dvitvaExample;
+  final List<GunintamForm> gunintam;
+
+  factory HalluluItem.fromJson(Map<String, dynamic> j) => HalluluItem(
+        char: j['char'] as String,
+        translit: j['translit'] as String,
+        varga: j['varga'] as String,
+        aspirated: j['aspirated'] as bool,
+        retroflex: j['retroflex'] as bool,
+        chapter: j['chapter'] as int,
+        ottuTier: j['ottu_tier'] as int,
+        dvitvaExample: j['dvitva_example'] as String,
+        gunintam: (j['gunintam'] as List)
+            .map((e) => GunintamForm.fromJson(e as Map<String, dynamic>))
+            .toList(),
+      );
+}
+
+class PadabandhamCombo {
+  const PadabandhamCombo({
+    required this.indices,
+    required this.word,
+    required this.translit,
+    required this.meaning,
+  });
+
+  final List<int> indices;
+  final String word;
+  final String translit;
+  final String meaning;
+
+  factory PadabandhamCombo.fromJson(Map<String, dynamic> j) => PadabandhamCombo(
+        indices: List<int>.from(j['indices'] as List),
+        word: j['word'] as String,
+        translit: j['translit'] as String,
+        meaning: j['meaning'] as String,
+      );
+}
+
+class PadabandhamLesson {
+  const PadabandhamLesson({
+    required this.id,
+    required this.chapter,
+    required this.lessonTe,
+    required this.lessonEn,
+    required this.boxes,
+    required this.combos,
+  });
+
+  final String id;
+  final int chapter;
+  final String lessonTe;
+  final String lessonEn;
+  final List<String> boxes;
+  final List<PadabandhamCombo> combos;
+
+  factory PadabandhamLesson.fromJson(Map<String, dynamic> j) =>
+      PadabandhamLesson(
+        id: j['id'] as String,
+        chapter: j['chapter'] as int,
+        lessonTe: j['lesson_te'] as String,
+        lessonEn: j['lesson_en'] as String,
+        boxes: List<String>.from(j['boxes'] as List),
+        combos: (j['combos'] as List)
+            .map((e) => PadabandhamCombo.fromJson(e as Map<String, dynamic>))
+            .toList(),
+      );
+}
+
+class VarnamalaData {
+  const VarnamalaData({
+    required this.achulu,
+    required this.hallulu,
+    required this.padabandhamLessons,
+  });
+
+  final List<AchuluItem> achulu;
+  final List<HalluluItem> hallulu;
+  final List<PadabandhamLesson> padabandhamLessons;
+
+  factory VarnamalaData.fromJson(Map<String, dynamic> j) => VarnamalaData(
+        achulu: (j['achulu'] as List)
+            .map((e) => AchuluItem.fromJson(e as Map<String, dynamic>))
+            .toList(),
+        hallulu: (j['hallulu'] as List)
+            .map((e) => HalluluItem.fromJson(e as Map<String, dynamic>))
+            .toList(),
+        padabandhamLessons: (j['padabandham_lessons'] as List)
+            .map((e) => PadabandhamLesson.fromJson(e as Map<String, dynamic>))
+            .toList(),
+      );
+}
+
+class CrosswordClue {
+  const CrosswordClue({
+    required this.number,
+    required this.direction,
+    required this.row,
+    required this.col,
+    required this.word,
+    required this.aksharas,
+    required this.translit,
+    required this.clueEn,
+    required this.clueTe,
+    required this.hint,
+    required this.pictureEmoji,
+  });
+
+  final int number;
+  final String direction; // 'across' | 'down'
+  final int row;
+  final int col;
+  final String word;
+  final List<String> aksharas;
+  final String translit;
+  final String clueEn;
+  final String clueTe;
+  final String hint;
+  final String pictureEmoji;
+
+  factory CrosswordClue.fromJson(Map<String, dynamic> j) => CrosswordClue(
+        number: j['number'] as int,
+        direction: j['direction'] as String,
+        row: j['row'] as int,
+        col: j['col'] as int,
+        word: j['word'] as String,
+        aksharas: List<String>.from(j['aksharas'] as List),
+        translit: j['translit'] as String,
+        clueEn: j['clue_en'] as String,
+        clueTe: j['clue_te'] as String,
+        hint: j['hint'] as String,
+        pictureEmoji: j['picture_emoji'] as String,
+      );
+}
+
+class CrosswordPuzzle {
+  const CrosswordPuzzle({
+    required this.id,
+    required this.titleTe,
+    required this.titleEn,
+    required this.level,
+    required this.gradeRange,
+    required this.nodeId,
+    required this.rows,
+    required this.cols,
+    required this.grid,
+    required this.tileBank,
+    required this.clues,
+  });
+
+  final String id;
+  final String titleTe;
+  final String titleEn;
+  final int level;
+  final String gradeRange;
+  final String nodeId;
+  final int rows;
+  final int cols;
+  final List<List<String?>> grid;
+  final List<String> tileBank;
+  final List<CrosswordClue> clues;
+
+  factory CrosswordPuzzle.fromJson(Map<String, dynamic> j) => CrosswordPuzzle(
+        id: j['id'] as String,
+        titleTe: j['title_te'] as String,
+        titleEn: j['title_en'] as String,
+        level: j['level'] as int,
+        gradeRange: j['grade_range'] as String,
+        nodeId: j['node_id'] as String,
+        rows: j['rows'] as int,
+        cols: j['cols'] as int,
+        grid: (j['grid'] as List)
+            .map((r) => (r as List).map((c) => c as String?).toList())
+            .toList(),
+        tileBank: List<String>.from(j['tile_bank'] as List),
+        clues: (j['clues'] as List)
+            .map((e) => CrosswordClue.fromJson(e as Map<String, dynamic>))
+            .toList(),
+      );
+}
+
+class PictureWordCard {
+  const PictureWordCard({
+    required this.id,
+    required this.mode,
+    required this.grade,
+    required this.nodeId,
+    required this.word,
+    required this.translit,
+    required this.meaning,
+    required this.emoji,
+    required this.trapWords,
+  });
+
+  final String id;
+  final int mode;
+  final int grade;
+  final String nodeId;
+  final String word;
+  final String translit;
+  final String meaning;
+  final String emoji;
+  final List<String> trapWords;
+
+  factory PictureWordCard.fromJson(Map<String, dynamic> j) => PictureWordCard(
+        id: j['id'] as String,
+        mode: j['mode'] as int,
+        grade: j['grade'] as int,
+        nodeId: j['node_id'] as String,
+        word: j['word'] as String,
+        translit: j['translit'] as String,
+        meaning: j['meaning'] as String,
+        emoji: j['emoji'] as String,
+        trapWords: List<String>.from(j['trap_words'] as List),
+      );
+}
+
+class PronunciationPrompt {
+  const PronunciationPrompt({
+    required this.promptTe,
+    required this.translit,
+    required this.meaning,
+    required this.focus,
+  });
+
+  final String promptTe;
+  final String translit;
+  final String meaning;
+  final String focus;
+
+  factory PronunciationPrompt.fromJson(Map<String, dynamic> j) =>
+      PronunciationPrompt(
+        promptTe: j['prompt_te'] as String,
+        translit: j['translit'] as String,
+        meaning: j['meaning'] as String,
+        focus: j['focus'] as String,
+      );
+}
+
+class ChoiceQuestion {
+  const ChoiceQuestion({
+    required this.prompt,
+    required this.question,
+    required this.options,
+    required this.answer,
+    this.translit = '',
+  });
+
+  final String prompt;
+  final String question;
+  final List<String> options;
+  final String answer;
+  final String translit;
+
+  factory ChoiceQuestion.fromJson(Map<String, dynamic> j, String promptKey) =>
+      ChoiceQuestion(
+        prompt: j[promptKey] as String,
+        question: j['question'] as String,
+        options: List<String>.from(j['options'] as List),
+        answer: j['answer'] as String,
+        translit: (j['translit'] as String?) ?? '',
+      );
+}
+
+class MatchPair {
+  const MatchPair({required this.left, required this.right});
+
+  final String left;
+  final String right;
+
+  factory MatchPair.fromJson(Map<String, dynamic> j) => MatchPair(
+        left: j['left'] as String,
+        right: j['right'] as String,
+      );
+}
+
+class AssessmentPack {
+  const AssessmentPack({
+    required this.id,
+    required this.nodeId,
+    required this.titleTe,
+    required this.titleEn,
+    required this.passOverall,
+    required this.minSkill,
+    required this.pronunciation,
+    required this.reading,
+    required this.listening,
+    required this.matching,
+  });
+
+  final String id;
+  final String nodeId;
+  final String titleTe;
+  final String titleEn;
+  final int passOverall;
+  final int minSkill;
+  final List<PronunciationPrompt> pronunciation;
+  final List<ChoiceQuestion> reading;
+  final List<ChoiceQuestion> listening;
+  final List<MatchPair> matching;
+
+  factory AssessmentPack.fromJson(Map<String, dynamic> j) => AssessmentPack(
+        id: j['id'] as String,
+        nodeId: j['node_id'] as String,
+        titleTe: j['title_te'] as String,
+        titleEn: j['title_en'] as String,
+        passOverall: j['pass_overall'] as int,
+        minSkill: j['min_skill'] as int,
+        pronunciation: (j['pronunciation'] as List)
+            .map((e) => PronunciationPrompt.fromJson(e as Map<String, dynamic>))
+            .toList(),
+        reading: (j['reading'] as List)
+            .map((e) => ChoiceQuestion.fromJson(
+                e as Map<String, dynamic>, 'prompt_te'))
+            .toList(),
+        listening: (j['listening'] as List)
+            .map((e) => ChoiceQuestion.fromJson(
+                e as Map<String, dynamic>, 'audio_text'))
+            .toList(),
+        matching: (j['matching'] as List)
+            .map((e) => MatchPair.fromJson(e as Map<String, dynamic>))
+            .toList(),
+      );
+}
+
+class CurriculumBundle {
+  const CurriculumBundle({
+    required this.graphNodes,
+    required this.varnamala,
+    required this.crosswords,
+    required this.pictureWords,
+    required this.assessments,
+  });
+
+  final List<LearningGraphNode> graphNodes;
+  final VarnamalaData varnamala;
+  final List<CrosswordPuzzle> crosswords;
+  final List<PictureWordCard> pictureWords;
+  final List<AssessmentPack> assessments;
+}

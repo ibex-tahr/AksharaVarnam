@@ -1,0 +1,295 @@
+[
+  {
+    "id": "test_lg01",
+    "node_id": "LG-01",
+    "title_te": "మొదటి అక్షరాలు — చతుర్విధ పరీక్ష",
+    "title_en": "LG-01 Mastery Test (4 Skills)",
+    "pass_overall": 80,
+    "min_skill": 65,
+    "pronunciation": [
+      {
+        "prompt_te": "పడవ",
+        "translit": "paḍava",
+        "meaning": "Boat",
+        "focus": "Retroflex డ vs clear ప/వ"
+      },
+      {
+        "prompt_te": "పనస",
+        "translit": "panasa",
+        "meaning": "Jackfruit",
+        "focus": "Clear dental న & స"
+      },
+      {
+        "prompt_te": "వడ",
+        "translit": "vaḍa",
+        "meaning": "Vada",
+        "focus": "Short vowels without lengthening"
+      }
+    ],
+    "reading": [
+      {
+        "prompt_te": "పడవ",
+        "question": "What does this word mean?",
+        "options": [
+          "Boat",
+          "Jackfruit",
+          "House",
+          "Tree"
+        ],
+        "answer": "Boat"
+      },
+      {
+        "prompt_te": "పనస",
+        "question": "Pick the correct transliteration:",
+        "options": [
+          "paḍava",
+          "panasa",
+          "vaḍa",
+          "tala"
+        ],
+        "answer": "panasa"
+      },
+      {
+        "prompt_te": "వడ",
+        "question": "Which letters build this word?",
+        "options": [
+          "వ + డ",
+          "ప + డ",
+          "న + స",
+          "ప + న"
+        ],
+        "answer": "వ + డ"
+      }
+    ],
+    "listening": [
+      {
+        "audio_text": "పడవ",
+        "translit": "paḍava",
+        "question": "Listen and tap the matching Telugu word:",
+        "options": [
+          "పడవ",
+          "పనస",
+          "వడ",
+          "వస"
+        ],
+        "answer": "పడవ"
+      },
+      {
+        "audio_text": "పనస",
+        "translit": "panasa",
+        "question": "Listen and tap the matching Telugu word:",
+        "options": [
+          "వడ",
+          "నడ",
+          "పనస",
+          "పడవ"
+        ],
+        "answer": "పనస"
+      },
+      {
+        "audio_text": "న",
+        "translit": "na",
+        "question": "Listen and tap the letter you hear:",
+        "options": [
+          "ప",
+          "డ",
+          "వ",
+          "న"
+        ],
+        "answer": "న"
+      }
+    ],
+    "matching": [
+      {
+        "left": "⛵ Boat",
+        "right": "పడవ"
+      },
+      {
+        "left": "🍈 Jackfruit",
+        "right": "పనస"
+      },
+      {
+        "left": "🍩 Vada",
+        "right": "వడ"
+      },
+      {
+        "left": "🔊 na",
+        "right": "న"
+      }
+    ]
+  },
+  {
+    "id": "test_lg07",
+    "node_id": "LG-07",
+    "title_te": "గుణింతాలు — చతుర్విధ పరీక్ష",
+    "title_en": "LG-07 Gunintalu Test (4 Skills)",
+    "pass_overall": 80,
+    "min_skill": 65,
+    "pronunciation": [
+      {
+        "prompt_te": "వాన",
+        "translit": "vāna",
+        "meaning": "Rain",
+        "focus": "Long vowel వా (ā) vs short న (a)"
+      },
+      {
+        "prompt_te": "చిలక",
+        "translit": "cilaka",
+        "meaning": "Parrot",
+        "focus": "Short గుడి (ి) on చ"
+      },
+      {
+        "prompt_te": "పూలు",
+        "translit": "pūlu",
+        "meaning": "Flowers",
+        "focus": "Long కొమ్ము దీర్ఘం (ూ) on ప"
+      }
+    ],
+    "reading": [
+      {
+        "prompt_te": "చిలక",
+        "question": "What does చిలక mean?",
+        "options": [
+          "Parrot",
+          "Monkey",
+          "Rain",
+          "Flower"
+        ],
+        "answer": "Parrot"
+      },
+      {
+        "prompt_te": "కోతి",
+        "question": "Which vowel sign is on క?",
+        "options": [
+          "ఓత్వం (ో)",
+          "గుడి (ి)",
+          "దీర్ఘం (ా)",
+          "కొమ్ము (ు)"
+        ],
+        "answer": "ఓత్వం (ో)"
+      }
+    ],
+    "listening": [
+      {
+        "audio_text": "వాన",
+        "translit": "vāna",
+        "question": "Tap the word you hear:",
+        "options": [
+          "వనం",
+          "వాన",
+          "పాన",
+          "నవ"
+        ],
+        "answer": "వాన"
+      },
+      {
+        "audio_text": "పూలు",
+        "translit": "pūlu",
+        "question": "Tap the word you hear:",
+        "options": [
+          "పులి",
+          "పూలు",
+          "పాలు",
+          "పలక"
+        ],
+        "answer": "పూలు"
+      }
+    ],
+    "matching": [
+      {
+        "left": "🌧️ Rain",
+        "right": "వాన"
+      },
+      {
+        "left": "🦜 Parrot",
+        "right": "చిలక"
+      },
+      {
+        "left": "🐒 Monkey",
+        "right": "కోతి"
+      },
+      {
+        "left": "🌸 Flowers",
+        "right": "పూలు"
+      }
+    ]
+  },
+  {
+    "id": "test_lg19",
+    "node_id": "LG-19",
+    "title_te": "సంధులు & సమాసాలు — చతుర్విధ పరీక్ష",
+    "title_en": "LG-19 Sandhi Mastery Test (4 Skills)",
+    "pass_overall": 80,
+    "min_skill": 65,
+    "pronunciation": [
+      {
+        "prompt_te": "రాజేంద్రుడు",
+        "translit": "rājēndruḍu",
+        "meaning": "King of kings",
+        "focus": "Clear long ఏ and cluster ంద్రు"
+      },
+      {
+        "prompt_te": "మహర్షి",
+        "translit": "maharṣi",
+        "meaning": "Great sage",
+        "focus": "Aspirated హ + retroflex ర్షి"
+      }
+    ],
+    "reading": [
+      {
+        "prompt_te": "పరమ + ఆత్మ",
+        "question": "Combine using సవర్ణదీర్ఘ సంధి:",
+        "options": [
+          "పరమాత్మ",
+          "పరమేత్మ",
+          "పరమత్మ",
+          "పరమోత్మ"
+        ],
+        "answer": "పరమాత్మ"
+      },
+      {
+        "prompt_te": "మహా + ఋషి",
+        "question": "Which Sandhi forms మహర్షి?",
+        "options": [
+          "గుణ సంధి",
+          "సవర్ణదీర్ఘ సంధి",
+          "ఉత్వ సంధి",
+          "ఇత్వ సంధి"
+        ],
+        "answer": "గుణ సంధి"
+      }
+    ],
+    "listening": [
+      {
+        "audio_text": "పరమాత్మ",
+        "translit": "paramātma",
+        "question": "Identify the Sandhi type of the word you hear:",
+        "options": [
+          "సవర్ణదీర్ఘ సంధి",
+          "గుణ సంధి",
+          "అత్వ సంధి",
+          "ఉత్వ సంధి"
+        ],
+        "answer": "సవర్ణదీర్ఘ సంధి"
+      }
+    ],
+    "matching": [
+      {
+        "left": "పరమ + ఆత్మ",
+        "right": "పరమాత్మ"
+      },
+      {
+        "left": "రాజ + ఇంద్రుడు",
+        "right": "రాజేంద్రుడు"
+      },
+      {
+        "left": "మహా + ఋషి",
+        "right": "మహర్షి"
+      },
+      {
+        "left": "మేన + అత్త",
+        "right": "మేనత్త"
+      }
+    ]
+  }
+]

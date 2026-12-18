@@ -1,0 +1,118 @@
+"""Automated verification tests for the Telugu Akshara engine & curriculum seed pipeline."""
+
+from __future__ import annotations
+
+import json
+from collections import deque
+from pathlib import Path
+
+from build_seed_data import (
+    OUTPUT_DIR,
+    build_assessments,
+    build_crosswords,
+    build_learning_graph,
+    build_picture_words,
+    build_varnamala_and_gunintalu,
+    main,
+)
+from telugu_akshara import has_gunintam_or_ottu, tokenize_aksharas
+
+
+def test_akshara_tokenization() -> None:
+    assert tokenize_aksharas("పడవ") == ["ప", "డ", "వ"]
+    assert tokenize_aksharas("తెలుగు") == ["తె", "లు", "గు"]
+    assert tokenize_aksharas("అమ్మ") == ["అ", "మ్మ"]
+    assert tokenize_aksharas("విద్యార్థి") == ["వి", "ద్యా", "ర్థి"]
+    assert tokenize_aksharas("లక్ష్మి") == ["ల", "క్ష్మి"]
+    assert tokenize_aksharas("దండ") == ["దం", "డ"]
+    assert tokenize_aksharas("రాష్ట్రం") == ["రా", "ష్ట్రం"]
+    assert tokenize_aksharas("దుఃఖం") == ["దుః", "ఖం"]
+
+
+def test_learning_graph_dag_integrity() -> None:
+    nodes = build_learning_graph()
+    assert len(nodes) == 30, f"Expected 30 nodes, got {len(nodes)}"
+
+    node_ids = {n["id"] for n in nodes}
+    assert len(node_ids) == 30
+
+    # Verify grades 1..10 are all covered
+    grades = {n["grade"] for n in nodes}
+    assert grades == set(range(1, 11)), f"Missing grades: {set(range(1, 11)) - grades}"
+
+    # Verify strict DAG via Kahn's topological sort
+    in_degree = {n["id"]: 0 for n in nodes}
+    adj = {n["id"]: [] for n in nodes}
+    for n in nodes:
+        for prereq in n["prereqs"]:
+            assert prereq in node_ids, f"Unknown prereq {prereq} in {n['id']}"
+            adj[prereq].append(n["id"])
+            in_degree[n["id"]] += 1
+
+    q = deque([nid for nid, deg in in_degree.items() if deg == 0])
+    visited = 0
+    while q:
+        curr = q.popleft()
+        visited += 1
+        for nxt in adj[curr]:
+            in_degree[nxt] -= 1
+            if in_degree[nxt] == 0:
+                q.append(nxt)
+
+    assert visited == len(nodes), "Cycle detected in Learning Graph!"
+
+
+def test_crosswords_valid_akshara_grids() -> None:
+    puzzles = build_crosswords()
+    assert [p["level"] for p in puzzles] == [1, 2, 3, 4, 5]
+
+    for p in puzzles:
+        grid = p["grid"]
+        rows, cols = p["rows"], p["cols"]
+        assert len(grid) == rows
+        assert all(len(r) == cols for r in grid)
+        assert len(p["clues"]) >= 4, f"Too few clues placed in {p['id']}"
+
+        # Verify Level 1 truly has zero gunintalu or ottulu
+        if p["level"] == 1:
+            for clue in p["clues"]:
+                assert not has_gunintam_or_ottu(clue["word"]), (
+                    f"Level 1 word {clue['word']} should not have gunintalu/ottulu"
+                )
+
+        # Verify every clue matches the grid cell-by-cell
+        for clue in p["clues"]:
+            dr, dc = (0, 1) if clue["direction"] == "across" else (1, 0)
+            aks = tokenize_aksharas(clue["word"])
+            assert aks == clue["aksharas"]
+            for i, ak in enumerate(aks):
+                cell = grid[clue["row"] + dr * i][clue["col"] + dc * i]
+                assert cell == ak, f"Mismatch in {p['id']} for {clue['word']} at index {i}"
+
+
+def test_varnamala_picture_words_and_assessments() -> None:
+    vg = build_varnamala_and_gunintalu()
+    assert len(vg["achulu"]) == 15
+    assert len(vg["hallulu"]) == 36
+    assert all(len(h["gunintam"]) == 15 for h in vg["hallulu"])
+
+    pws = build_picture_words()
+    assert {pw["mode"] for pw in pws} == {1, 2, 3, 4}
+
+    tests = build_assessments()
+    for t in tests:
+        for skill in ("pronunciation", "reading", "listening", "matching"):
+            assert len(t[skill]) >= 1
+
+
+def test_build_outputs_valid_json() -> None:
+    main()
+    for fname in (
+        "learning_graph.json",
+        "varnamala_and_gunintalu.json",
+        "crosswords.json",
+        "picture_words.json",
+        "assessments.json",
+    ):
+        data = json.loads((OUTPUT_DIR / fname).read_text(encoding="utf-8"))
+        assert data
