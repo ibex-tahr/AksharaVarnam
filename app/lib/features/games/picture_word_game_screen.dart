@@ -7,6 +7,7 @@ import '../../core/data/curriculum_models.dart';
 import '../../core/data/curriculum_repository.dart';
 import '../../core/fsrs/fsrs_engine.dart';
 import '../../core/theme/app_theme.dart';
+import '../handwriting/word_scribe_pad_screen.dart';
 
 /// Match Picture to Word (`చిత్రం – పదం జతపరచడం`) Quiz Game.
 ///
@@ -433,10 +434,33 @@ class _PictureWordGameScreenState extends ConsumerState<PictureWordGameScreen> {
                       textAlign: TextAlign.center,
                     ),
                   const SizedBox(height: 12),
-                  FilledButton.icon(
-                    onPressed: _nextCard,
-                    icon: const Icon(Icons.arrow_forward),
-                    label: const Text('Next Picture'),
+                  Wrap(
+                    spacing: 8,
+                    runSpacing: 8,
+                    alignment: WrapAlignment.center,
+                    children: [
+                      if (isTextbookImage)
+                        OutlinedButton.icon(
+                          onPressed: () {
+                            Navigator.of(context).push(
+                              MaterialPageRoute<void>(
+                                builder: (_) => WordScribePadView(
+                                  cards: widget.cards,
+                                  initialWord: card.word,
+                                  embedded: false,
+                                ),
+                              ),
+                            );
+                          },
+                          icon: const Icon(Icons.edit_note, size: 18),
+                          label: const Text('Write Word'),
+                        ),
+                      FilledButton.icon(
+                        onPressed: _nextCard,
+                        icon: const Icon(Icons.arrow_forward),
+                        label: const Text('Next Picture'),
+                      ),
+                    ],
                   ),
                 ] else if (deck.length > 1) ...[
                   const SizedBox(height: 4),

@@ -682,6 +682,97 @@ class DictionaryEntry {
       );
 }
 
+class PadyaWordTiming {
+  const PadyaWordTiming({
+    required this.text,
+    required this.spoken,
+    required this.startMs,
+    required this.endMs,
+    required this.wordDurationMs,
+  });
+
+  final String text;
+  final String spoken;
+  final int startMs;
+  final int endMs;
+  final int wordDurationMs;
+
+  factory PadyaWordTiming.fromJson(Map<String, dynamic> j) => PadyaWordTiming(
+        text: j['text'] as String,
+        spoken: (j['spoken'] as String?) ?? (j['text'] as String),
+        startMs: j['start_ms'] as int,
+        endMs: j['end_ms'] as int,
+        wordDurationMs: (j['word_duration_ms'] as int?) ?? 700,
+      );
+}
+
+class PadyaLine {
+  const PadyaLine({
+    required this.text,
+    required this.translit,
+    required this.durationMs,
+    required this.words,
+  });
+
+  final String text;
+  final String translit;
+  final int durationMs;
+  final List<PadyaWordTiming> words;
+
+  factory PadyaLine.fromJson(Map<String, dynamic> j) => PadyaLine(
+        text: j['text'] as String,
+        translit: (j['translit'] as String?) ?? '',
+        durationMs: j['duration_ms'] as int,
+        words: (j['words'] as List)
+            .map((e) => PadyaWordTiming.fromJson(e as Map<String, dynamic>))
+            .toList(),
+      );
+}
+
+class PadyaRatnam {
+  const PadyaRatnam({
+    required this.id,
+    required this.number,
+    required this.page,
+    required this.poetTe,
+    required this.poetEn,
+    required this.titleTe,
+    required this.titleEn,
+    required this.imageAsset,
+    required this.meaningTe,
+    required this.meaningEn,
+    required this.lines,
+  });
+
+  final String id;
+  final int number;
+  final int page;
+  final String poetTe;
+  final String poetEn;
+  final String titleTe;
+  final String titleEn;
+  final String imageAsset;
+  final String meaningTe;
+  final String meaningEn;
+  final List<PadyaLine> lines;
+
+  factory PadyaRatnam.fromJson(Map<String, dynamic> j) => PadyaRatnam(
+        id: j['id'] as String,
+        number: j['number'] as int,
+        page: j['page'] as int,
+        poetTe: j['poet_te'] as String,
+        poetEn: j['poet_en'] as String,
+        titleTe: j['title_te'] as String,
+        titleEn: j['title_en'] as String,
+        imageAsset: j['image_asset'] as String,
+        meaningTe: j['meaning_te'] as String,
+        meaningEn: j['meaning_en'] as String,
+        lines: (j['lines'] as List)
+            .map((e) => PadyaLine.fromJson(e as Map<String, dynamic>))
+            .toList(),
+      );
+}
+
 class CurriculumBundle {
   const CurriculumBundle({
     required this.graphNodes,
@@ -690,6 +781,7 @@ class CurriculumBundle {
     required this.pictureWords,
     required this.assessments,
     required this.grammarLabs,
+    this.padyaRatnalu = const [],
   });
 
   final List<LearningGraphNode> graphNodes;
@@ -698,4 +790,5 @@ class CurriculumBundle {
   final List<PictureWordCard> pictureWords;
   final List<AssessmentPack> assessments;
   final GrammarLabsData grammarLabs;
+  final List<PadyaRatnam> padyaRatnalu;
 }

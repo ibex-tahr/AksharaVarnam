@@ -1,6 +1,7 @@
 import 'package:flutter/gestures.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../core/telugu/akshara_utils.dart';
 import '../../core/theme/app_theme.dart';
 import 'glyph_shape_evaluator.dart';
 
@@ -15,12 +16,16 @@ class TeluguHandwritingPad extends StatefulWidget {
     this.transliteration = '',
     this.onScored,
     this.onDrawingChanged,
+    this.guideFontSize,
+    this.headerTitle,
   });
 
   final String targetGlyph;
   final String transliteration;
   final ValueChanged<int>? onScored;
   final ValueChanged<bool>? onDrawingChanged;
+  final double? guideFontSize;
+  final String? headerTitle;
 
   @override
   State<TeluguHandwritingPad> createState() => _TeluguHandwritingPadState();
@@ -33,6 +38,23 @@ class _TeluguHandwritingPadState extends State<TeluguHandwritingPad> {
   bool _showGuide = true;
   bool _evaluating = false;
   GlyphEvaluationResult? _evaluation;
+
+  double _effectiveFontSize(double maxWidth) {
+    if (widget.guideFontSize != null) return widget.guideFontSize!;
+    final count = AksharaUtils.tokenize(widget.targetGlyph).length;
+    final base = switch (count) {
+      <= 1 => 128.0,
+      2 => 98.0,
+      3 => 78.0,
+      4 => 64.0,
+      _ => 52.0,
+    };
+    // Ensure multi-letter words never clip horizontally on narrower screens
+    if (count > 1 && maxWidth < 360) {
+      return (base * (maxWidth / 360.0)).clamp(42.0, base);
+    }
+    return base;
+  }
 
   @override
   void didUpdateWidget(covariant TeluguHandwritingPad oldWidget) {
@@ -100,16 +122,18 @@ class _TeluguHandwritingPadState extends State<TeluguHandwritingPad> {
     widget.onDrawingChanged?.call(false);
   }
 
-  /// Runs 100% offline pixel/distance-field Telugu glyph shape validation.
+  /// Runs 100% offline pixel/distance-field Telugu glyph/word shape validation.
   Future<void> _evaluateDrawing(Size canvasSize) async {
     if (_evaluating || _strokes.isEmpty) return;
     setState(() => _evaluating = true);
     try {
+      final fontSize = _effectiveFontSize(canvasSize.width);
       final result = await GlyphShapeEvaluator.evaluateCanvas(
         targetGlyph: widget.targetGlyph,
         strokes: _strokes,
         canvasSize: canvasSize,
         alignFreehand: !_showGuide,
+        fontSize: fontSize,
       );
       if (!mounted) return;
       setState(() {
@@ -140,7 +164,8 @@ class _TeluguHandwritingPadState extends State<TeluguHandwritingPad> {
               crossAxisAlignment: WrapCrossAlignment.center,
               children: [
                 Text(
-                  'రాయండి — Practice "${widget.targetGlyph}"',
+                  widget.headerTitle ??
+                      'రాయండి — Practice "${widget.targetGlyph}"',
                   style: Theme.of(context).textTheme.titleMedium?.copyWith(
                         fontWeight: FontWeight.bold,
                         color: AppTheme.deepIndigo,
@@ -169,6 +194,7 @@ class _TeluguHandwritingPadState extends State<TeluguHandwritingPad> {
             LayoutBuilder(
               builder: (context, constraints) {
                 final canvasSize = Size(constraints.maxWidth, 230);
+                final fontSize = _effectiveFontSize(canvasSize.width);
                 return Column(
                   children: [
                     Container(
@@ -212,7 +238,7 @@ class _TeluguHandwritingPadState extends State<TeluguHandwritingPad> {
                                     child: Text(
                                       widget.targetGlyph,
                                       style: TextStyle(
-                                        fontSize: 128,
+                                        fontSize: fontSize,
                                         height: 1.25,
                                         color: AppTheme.deepIndigo
                                             .withValues(alpha: 0.14),

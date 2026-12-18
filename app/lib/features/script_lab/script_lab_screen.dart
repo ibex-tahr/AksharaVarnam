@@ -6,9 +6,10 @@ import '../../core/data/curriculum_repository.dart';
 import '../../core/fsrs/fsrs_engine.dart';
 import '../../core/theme/app_theme.dart';
 import '../handwriting/handwriting_pad.dart';
+import '../handwriting/word_scribe_pad_screen.dart';
 
-/// Interactive Script Lab: Varnamala Explorer, Gunintalu Matrix, AP SCERT
-/// Padabandham Box Combinatorics, and 4-Line Handwriting Canvas.
+/// Interactive Script Lab: Varnamala Explorer, Word Scribe Pad, Gunintalu
+/// Matrix, AP SCERT Padabandham Box Combinatorics, and 4-Line Handwriting Canvas.
 class ScriptLabScreen extends ConsumerStatefulWidget {
   const ScriptLabScreen({super.key, required this.bundle});
 
@@ -19,7 +20,7 @@ class ScriptLabScreen extends ConsumerStatefulWidget {
 }
 
 class _ScriptLabScreenState extends ConsumerState<ScriptLabScreen> {
-  int _mode = 0; // 0: Varnamala + Write, 1: Gunintalu Matrix, 2: Padabandham
+  int _mode = 0; // 0: Varnamala + Write, 3: Word Scribe Pad, 1: Gunintalu, 2: Padabandham
   String _selectedGlyph = 'ప';
   String _selectedTranslit = 'pa';
   int _selectedConsonantIdx = 0;
@@ -39,19 +40,38 @@ class _ScriptLabScreenState extends ConsumerState<ScriptLabScreen> {
           : const AlwaysScrollableScrollPhysics(),
       padding: const EdgeInsets.all(16),
       children: [
-        SegmentedButton<int>(
-          segments: const [
-            ButtonSegment(value: 0, label: Text('వర్ణమాల'), icon: Icon(Icons.abc)),
-            ButtonSegment(
-                value: 1, label: Text('గుణింతాలు'), icon: Icon(Icons.grid_view)),
-            ButtonSegment(
-                value: 2, label: Text('పదబంధం'), icon: Icon(Icons.view_module)),
-          ],
-          selected: {_mode},
-          onSelectionChanged: (s) => setState(() => _mode = s.first),
+        SingleChildScrollView(
+          scrollDirection: Axis.horizontal,
+          child: SegmentedButton<int>(
+            segments: const [
+              ButtonSegment(
+                  value: 0, label: Text('వర్ణమాల'), icon: Icon(Icons.abc)),
+              ButtonSegment(
+                  value: 3,
+                  label: Text('పద లేఖనం (Words)'),
+                  icon: Icon(Icons.edit_note)),
+              ButtonSegment(
+                  value: 1,
+                  label: Text('గుణింతాలు'),
+                  icon: Icon(Icons.grid_view)),
+              ButtonSegment(
+                  value: 2,
+                  label: Text('పదబంధం'),
+                  icon: Icon(Icons.view_module)),
+            ],
+            selected: {_mode},
+            onSelectionChanged: (s) => setState(() => _mode = s.first),
+          ),
         ),
         const SizedBox(height: 16),
-        if (_mode == 0) ...[
+        if (_mode == 3) ...[
+          WordScribePadView(
+            cards: widget.bundle.pictureWords,
+            embedded: true,
+            onDrawingChanged: (drawing) =>
+                setState(() => _isDrawingCanvas = drawing),
+          ),
+        ] else if (_mode == 0) ...[
           // Achulu
           Text(
             'అచ్చులు (Vowels) — Tap to Listen & Practice Writing',

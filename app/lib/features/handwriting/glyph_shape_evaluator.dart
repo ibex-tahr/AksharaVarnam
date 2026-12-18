@@ -47,7 +47,8 @@ class GlyphEvaluationResult {
 class GlyphShapeEvaluator {
   static const int gridSize = 72;
 
-  /// Evaluates learner [strokes] against [targetGlyph] rendered inside [canvasSize].
+  /// Evaluates learner [strokes] against [targetGlyph] (single letter or short
+  /// Telugu word) rendered inside [canvasSize].
   ///
   /// When [alignFreehand] is true (Guide turned OFF), aligns the user's drawn
   /// bounding box to the target glyph's bounding box before scoring shape.
@@ -56,6 +57,7 @@ class GlyphShapeEvaluator {
     required List<List<Offset>> strokes,
     required Size canvasSize,
     bool alignFreehand = false,
+    double fontSize = 128,
   }) async {
     final nonEmpty = strokes.where((s) => s.isNotEmpty).toList();
     if (nonEmpty.isEmpty) {
@@ -65,16 +67,21 @@ class GlyphShapeEvaluator {
         precisionPct: 0,
         strokeAccuracies: [],
         missingOverlayPoints: [],
-        feedback: 'Draw the letter first!',
+        feedback: 'Write the Telugu text first!',
         tip: 'Trace over the guide inside the 4 lines.',
       );
     }
 
+    // Use a wider raster grid for multi-letter words so horizontal detail stays sharp
+    final evalW = fontSize < 110 ? 112 : gridSize;
+    final evalH = gridSize;
+
     final targetMask = await _rasterizeGlyphMask(
       targetGlyph: targetGlyph,
       canvasSize: canvasSize,
-      gridW: gridSize,
-      gridH: gridSize,
+      gridW: evalW,
+      gridH: evalH,
+      fontSize: fontSize,
     );
 
     final targetHasPixels = targetMask.any((v) => v == 1);
@@ -85,21 +92,21 @@ class GlyphShapeEvaluator {
 
     // Optional freehand bounding-box normalization when Guide is hidden
     final mappedStrokes = alignFreehand
-        ? _alignStrokesToTargetBounds(nonEmpty, targetMask, canvasSize, gridSize, gridSize)
+        ? _alignStrokesToTargetBounds(nonEmpty, targetMask, canvasSize, evalW, evalH)
         : nonEmpty;
 
     final userMask = await _rasterizeStrokesMask(
       strokes: mappedStrokes,
       canvasSize: canvasSize,
-      gridW: gridSize,
-      gridH: gridSize,
+      gridW: evalW,
+      gridH: evalH,
     );
 
     return evaluateMasks(
       targetMask: targetMask,
       userMask: userMask,
-      gridW: gridSize,
-      gridH: gridSize,
+      gridW: evalW,
+      gridH: evalH,
       strokes: mappedStrokes,
       originalStrokes: nonEmpty,
       canvasSize: canvasSize,
@@ -346,6 +353,7 @@ class GlyphShapeEvaluator {
     required Size canvasSize,
     required int gridW,
     required int gridH,
+    double fontSize = 128,
   }) async {
     final recorder = ui.PictureRecorder();
     final canvas = Canvas(recorder);
@@ -354,10 +362,10 @@ class GlyphShapeEvaluator {
     final tp = TextPainter(
       text: TextSpan(
         text: targetGlyph,
-        style: const TextStyle(
-          fontSize: 128,
+        style: TextStyle(
+          fontSize: fontSize,
           height: 1.25,
-          color: Color(0xFF000000),
+          color: const Color(0xFF000000),
           fontWeight: FontWeight.w500,
         ),
       ),

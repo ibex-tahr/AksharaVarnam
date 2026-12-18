@@ -28,6 +28,8 @@ class CurriculumRepository {
         await rootBundle.loadString('assets/curriculum/assessments.json');
     final grammarRaw =
         await rootBundle.loadString('assets/curriculum/grammar_labs.json');
+    final padyaRaw =
+        await rootBundle.loadString('assets/curriculum/padya_ratnalu.json');
 
     final graphNodes = (jsonDecode(graphRaw) as List)
         .map((e) => LearningGraphNode.fromJson(e as Map<String, dynamic>))
@@ -49,6 +51,9 @@ class CurriculumRepository {
         .toList();
     final grammarLabs =
         GrammarLabsData.fromJson(jsonDecode(grammarRaw) as Map<String, dynamic>);
+    final padyaRatnalu = (jsonDecode(padyaRaw) as List)
+        .map((e) => PadyaRatnam.fromJson(e as Map<String, dynamic>))
+        .toList();
 
     return CurriculumBundle(
       graphNodes: graphNodes,
@@ -57,6 +62,7 @@ class CurriculumRepository {
       pictureWords: pictureWords,
       assessments: assessments,
       grammarLabs: grammarLabs,
+      padyaRatnalu: padyaRatnalu,
     );
   }
 }

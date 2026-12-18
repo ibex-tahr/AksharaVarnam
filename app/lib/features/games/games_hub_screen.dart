@@ -5,13 +5,14 @@ import '../../core/data/curriculum_models.dart';
 import '../../core/data/curriculum_repository.dart';
 import '../dictionary/dictionary_screen.dart';
 import '../grammar/grammar_labs_screen.dart';
+import '../padya/padya_ratnalu_screen.dart';
 import 'akshara_rain_game.dart';
 import 'crossword_game_screen.dart';
 import 'picture_word_game_screen.dart';
 
-/// Unified Games, Dictionary & Grammar Labs Hub:
-/// Crosswords (L1–5), Picture–Word Match, Dictionary & Random 4-Option Quiz,
-/// Akshara Rain, and Grade 3–10 Grammar Labs.
+/// Unified Games, Padya Ratnalu, Dictionary & Grammar Labs Hub:
+/// Crosswords (L1–5), Picture–Word Match, Padya Ratnalu Sing-Along,
+/// Dictionary & Random 4-Option Quiz, Akshara Rain, and Grade 3–10 Grammar Labs.
 class GamesHubScreen extends ConsumerStatefulWidget {
   const GamesHubScreen({super.key, required this.bundle});
 
@@ -51,6 +52,11 @@ class _GamesHubScreenState extends ConsumerState<GamesHubScreen> {
                   icon: Icon(Icons.image_search),
                 ),
                 ButtonSegment(
+                  value: 5,
+                  label: Text('పద్య రత్నాలు'),
+                  icon: Icon(Icons.music_note),
+                ),
+                ButtonSegment(
                   value: 2,
                   label: Text('Dictionary & Quiz'),
                   icon: Icon(Icons.menu_book),
@@ -78,6 +84,7 @@ class _GamesHubScreenState extends ConsumerState<GamesHubScreen> {
                           1 => 'Games · Match Picture to Word',
                           2 => 'Dictionary & Random 4-Option Quiz',
                           3 => 'Games · Akshara Rain',
+                          5 => 'పద్య రత్నాలు · Padya Ratnalu Sing-Along',
                           _ => 'Grammar Labs · Sentence Train & Sandhi',
                         },
                       ),
@@ -92,6 +99,7 @@ class _GamesHubScreenState extends ConsumerState<GamesHubScreen> {
             1 => PictureWordGameScreen(cards: mergedPictureWords),
             2 => const DictionaryScreen(),
             3 => AksharaRainGame(varnamala: widget.bundle.varnamala),
+            5 => PadyaRatnaluScreen(verses: widget.bundle.padyaRatnalu),
             _ => GrammarLabsScreen(labs: widget.bundle.grammarLabs),
           },
         ),

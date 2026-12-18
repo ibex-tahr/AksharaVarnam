@@ -6,7 +6,7 @@ import 'app_update_service_io.dart'
 
 class AppBuildInfo {
   static const String version =
-      String.fromEnvironment('APP_VERSION', defaultValue: '0.8.0');
+      String.fromEnvironment('APP_VERSION', defaultValue: '0.9.0');
   static const String buildId =
       String.fromEnvironment('APP_BUILD_ID', defaultValue: 'dev');
 }

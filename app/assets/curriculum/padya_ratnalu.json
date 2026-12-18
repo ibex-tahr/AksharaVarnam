@@ -1,0 +1,1122 @@
+[
+  {
+    "id": "padya_01",
+    "number": 1,
+    "page": 94,
+    "poet_te": "యోగి వేమన",
+    "poet_en": "Yogi Vemana",
+    "title_te": "గంగిగోవుపాలు",
+    "title_en": "Pure Cow's Milk & Devotion",
+    "image_asset": "assets/textbook_pictures/padya_01.webp",
+    "meaning_te": "మంచి ఆవు పాలు ఒక్క గరిటెడు అయినా చాలు; గాడిద పాలు కడవెడు ఉన్నా ప్రయోజనం లేదు. అలాగే ప్రేమతో, భక్తితో పెట్టే అన్నం పట్టెడైనా సంతోషాన్ని ఇస్తుంది.",
+    "meaning_en": "Even a single ladle of pure cow's milk is enough; of what use is a whole pot of donkey's milk? Likewise, even a handful of food offered with love and devotion is plenty.",
+    "lines": [
+      {
+        "text": "గంగిగోవుపాలు గరిటెడైనను చాలు",
+        "translit": "gaṅgigōvupālu gariṭeḍainanu cālu",
+        "duration_ms": 6000,
+        "words": [
+          {
+            "text": "గంగిగోవుపాలు",
+            "spoken": "గంగిగోవుపాలు",
+            "start_ms": 100,
+            "end_ms": 2658,
+            "word_duration_ms": 3408
+          },
+          {
+            "text": "గరిటెడైనను",
+            "spoken": "గరిటెడైనను",
+            "start_ms": 2658,
+            "end_ms": 4837,
+            "word_duration_ms": 2976
+          },
+          {
+            "text": "చాలు",
+            "spoken": "చాలు",
+            "start_ms": 4837,
+            "end_ms": 5879,
+            "word_duration_ms": 2064
+          }
+        ]
+      },
+      {
+        "text": "కడివెడైన నేమి ఖరము పాలు",
+        "translit": "kaḍiveḍaina nēmi kharamu pālu",
+        "duration_ms": 5184,
+        "words": [
+          {
+            "text": "కడివెడైన",
+            "spoken": "కడివెడైన",
+            "start_ms": 100,
+            "end_ms": 1914,
+            "word_duration_ms": 2640
+          },
+          {
+            "text": "నేమి",
+            "spoken": "నేమి",
+            "start_ms": 1914,
+            "end_ms": 2964,
+            "word_duration_ms": 2016
+          },
+          {
+            "text": "ఖరము",
+            "spoken": "ఖరము",
+            "start_ms": 2964,
+            "end_ms": 4014,
+            "word_duration_ms": 2160
+          },
+          {
+            "text": "పాలు",
+            "spoken": "పాలు",
+            "start_ms": 4014,
+            "end_ms": 5064,
+            "word_duration_ms": 2016
+          }
+        ]
+      },
+      {
+        "text": "భక్తిగలుగు కూడు పట్టెడైనను చాలు",
+        "translit": "bhaktigalugu kūḍu paṭṭeḍainanu cālu",
+        "duration_ms": 6000,
+        "words": [
+          {
+            "text": "భక్తిగలుగు",
+            "spoken": "భక్తిగలుగు",
+            "start_ms": 100,
+            "end_ms": 2055,
+            "word_duration_ms": 2976
+          },
+          {
+            "text": "కూడు",
+            "spoken": "కూడు",
+            "start_ms": 2055,
+            "end_ms": 2990,
+            "word_duration_ms": 1872
+          },
+          {
+            "text": "పట్టెడైనను",
+            "spoken": "పట్టెడైనను",
+            "start_ms": 2990,
+            "end_ms": 4945,
+            "word_duration_ms": 2640
+          },
+          {
+            "text": "చాలు",
+            "spoken": "చాలు",
+            "start_ms": 4945,
+            "end_ms": 5880,
+            "word_duration_ms": 2064
+          }
+        ]
+      },
+      {
+        "text": "విశ్వదాభిరామ వినురవేమ!",
+        "translit": "viśvadābhirāma vinuravēma!",
+        "duration_ms": 4800,
+        "words": [
+          {
+            "text": "విశ్వదాభిరామ",
+            "spoken": "విశ్వదాభిరామ",
+            "start_ms": 100,
+            "end_ms": 2788,
+            "word_duration_ms": 3456
+          },
+          {
+            "text": "వినురవేమ!",
+            "spoken": "వినురవేమ",
+            "start_ms": 2788,
+            "end_ms": 4680,
+            "word_duration_ms": 2736
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "padya_02",
+    "number": 2,
+    "page": 94,
+    "poet_te": "యోగి వేమన",
+    "poet_en": "Yogi Vemana",
+    "title_te": "నిక్కమైన మంచి నీలమొక్కటి చాలు",
+    "title_en": "One Genuine Sapphire",
+    "image_asset": "assets/textbook_pictures/padya_02.webp",
+    "meaning_te": "అసలైన మంచి నీలమణి ఒక్కటి చాలు; మెరిసే సాధారణ రాళ్ళు తట్టెడు ఎందుకు? అలాగే అర్థం గ్రహించి చదివే మంచి పద్యం ఒక్కటైనా చాలు.",
+    "meaning_en": "One genuine sapphire is enough; why keep a whole basket of glittery pebbles? Similarly, truly understanding even one noble verse is enough.",
+    "lines": [
+      {
+        "text": "నిక్కమైన మంచి నీలమొక్కటి చాలు",
+        "translit": "nikkamaina mañci nīlamokkaṭi cālu",
+        "duration_ms": 6000,
+        "words": [
+          {
+            "text": "నిక్కమైన",
+            "spoken": "నిక్కమైన",
+            "start_ms": 100,
+            "end_ms": 1816,
+            "word_duration_ms": 2688
+          },
+          {
+            "text": "మంచి",
+            "spoken": "మంచి",
+            "start_ms": 1816,
+            "end_ms": 2809,
+            "word_duration_ms": 2208
+          },
+          {
+            "text": "నీలమొక్కటి",
+            "spoken": "నీలమొక్కటి",
+            "start_ms": 2809,
+            "end_ms": 4886,
+            "word_duration_ms": 3072
+          },
+          {
+            "text": "చాలు",
+            "spoken": "చాలు",
+            "start_ms": 4886,
+            "end_ms": 5879,
+            "word_duration_ms": 2064
+          }
+        ]
+      },
+      {
+        "text": "తళుకు బెళుకు రాళ్ళు తట్టెడేల?",
+        "translit": "taḷuku beḷuku rāḷḷu taṭṭeḍēla?",
+        "duration_ms": 5088,
+        "words": [
+          {
+            "text": "తళుకు",
+            "spoken": "తళుకు",
+            "start_ms": 100,
+            "end_ms": 1121,
+            "word_duration_ms": 2016
+          },
+          {
+            "text": "బెళుకు",
+            "spoken": "బెళుకు",
+            "start_ms": 1121,
+            "end_ms": 2299,
+            "word_duration_ms": 2160
+          },
+          {
+            "text": "రాళ్ళు",
+            "spoken": "రాళ్ళు",
+            "start_ms": 2299,
+            "end_ms": 3477,
+            "word_duration_ms": 2208
+          },
+          {
+            "text": "తట్టెడేల?",
+            "spoken": "తట్టెడేల",
+            "start_ms": 3477,
+            "end_ms": 4969,
+            "word_duration_ms": 2544
+          }
+        ]
+      },
+      {
+        "text": "చదువ పద్యమరయ చాలదా యొక్కటి",
+        "translit": "caduva padyamaraya cāladā yokkaṭi",
+        "duration_ms": 5856,
+        "words": [
+          {
+            "text": "చదువ",
+            "spoken": "చదువ",
+            "start_ms": 100,
+            "end_ms": 1169,
+            "word_duration_ms": 2112
+          },
+          {
+            "text": "పద్యమరయ",
+            "spoken": "పద్యమరయ",
+            "start_ms": 1169,
+            "end_ms": 2821,
+            "word_duration_ms": 2688
+          },
+          {
+            "text": "చాలదా",
+            "spoken": "చాలదా",
+            "start_ms": 2821,
+            "end_ms": 4084,
+            "word_duration_ms": 2352
+          },
+          {
+            "text": "యొక్కటి",
+            "spoken": "యొక్కటి",
+            "start_ms": 4084,
+            "end_ms": 5736,
+            "word_duration_ms": 2352
+          }
+        ]
+      },
+      {
+        "text": "విశ్వదాభిరామ వినుర వేమ!",
+        "translit": "viśvadābhirāma vinura vēma!",
+        "duration_ms": 4944,
+        "words": [
+          {
+            "text": "విశ్వదాభిరామ",
+            "spoken": "విశ్వదాభిరామ",
+            "start_ms": 100,
+            "end_ms": 2703,
+            "word_duration_ms": 3456
+          },
+          {
+            "text": "వినుర",
+            "spoken": "వినుర",
+            "start_ms": 2703,
+            "end_ms": 3956,
+            "word_duration_ms": 2016
+          },
+          {
+            "text": "వేమ!",
+            "spoken": "వేమ",
+            "start_ms": 3956,
+            "end_ms": 4824,
+            "word_duration_ms": 2016
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "padya_03",
+    "number": 3,
+    "page": 94,
+    "poet_te": "యోగి వేమన",
+    "poet_en": "Yogi Vemana",
+    "title_te": "వాక్కు వలన గలుగు",
+    "title_en": "The Power of Kind Speech",
+    "image_asset": "assets/textbook_pictures/padya_03.webp",
+    "meaning_te": "మంచి మాట వల్లే మోక్షం లభిస్తుంది, భూమిపై గొప్ప గౌరవం కలుగుతుంది, సకల ఐశ్వర్యాలు సిద్ధిస్తాయి.",
+    "meaning_en": "Through noble speech comes liberation, greatness on this earth, and abundant prosperity.",
+    "lines": [
+      {
+        "text": "వాక్కు వలన గలుగు వరమగు మోక్షంబు",
+        "translit": "vākku valana galugu varamagu mōkṣambu",
+        "duration_ms": 6720,
+        "words": [
+          {
+            "text": "వాక్కు",
+            "spoken": "వాక్కు",
+            "start_ms": 100,
+            "end_ms": 1513,
+            "word_duration_ms": 2400
+          },
+          {
+            "text": "వలన",
+            "spoken": "వలన",
+            "start_ms": 1513,
+            "end_ms": 2361,
+            "word_duration_ms": 2160
+          },
+          {
+            "text": "గలుగు",
+            "spoken": "గలుగు",
+            "start_ms": 2361,
+            "end_ms": 3586,
+            "word_duration_ms": 2256
+          },
+          {
+            "text": "వరమగు",
+            "spoken": "వరమగు",
+            "start_ms": 3586,
+            "end_ms": 4811,
+            "word_duration_ms": 2448
+          },
+          {
+            "text": "మోక్షంబు",
+            "spoken": "మోక్షంబు",
+            "start_ms": 4811,
+            "end_ms": 6601,
+            "word_duration_ms": 2736
+          }
+        ]
+      },
+      {
+        "text": "వాక్కు వలన గలుగు వసుధ ఘనత",
+        "translit": "vākku valana galugu vasudha ghanata",
+        "duration_ms": 6096,
+        "words": [
+          {
+            "text": "వాక్కు",
+            "spoken": "వాక్కు",
+            "start_ms": 100,
+            "end_ms": 1646,
+            "word_duration_ms": 2400
+          },
+          {
+            "text": "వలన",
+            "spoken": "వలన",
+            "start_ms": 1646,
+            "end_ms": 2574,
+            "word_duration_ms": 2160
+          },
+          {
+            "text": "గలుగు",
+            "spoken": "గలుగు",
+            "start_ms": 2574,
+            "end_ms": 3914,
+            "word_duration_ms": 2256
+          },
+          {
+            "text": "వసుధ",
+            "spoken": "వసుధ",
+            "start_ms": 3914,
+            "end_ms": 5048,
+            "word_duration_ms": 2256
+          },
+          {
+            "text": "ఘనత",
+            "spoken": "ఘనత",
+            "start_ms": 5048,
+            "end_ms": 5976,
+            "word_duration_ms": 2352
+          }
+        ]
+      },
+      {
+        "text": "వాక్కు వలన గలుగు నెక్కుడైశ్వర్యముల్",
+        "translit": "vākku valana galugu nekkuḍaiśvaryamul",
+        "duration_ms": 6192,
+        "words": [
+          {
+            "text": "వాక్కు",
+            "spoken": "వాక్కు",
+            "start_ms": 100,
+            "end_ms": 1279,
+            "word_duration_ms": 2400
+          },
+          {
+            "text": "వలన",
+            "spoken": "వలన",
+            "start_ms": 1279,
+            "end_ms": 1986,
+            "word_duration_ms": 2160
+          },
+          {
+            "text": "గలుగు",
+            "spoken": "గలుగు",
+            "start_ms": 1986,
+            "end_ms": 3008,
+            "word_duration_ms": 2256
+          },
+          {
+            "text": "నెక్కుడైశ్వర్యముల్",
+            "spoken": "నెక్కుడైశ్వర్యముల్",
+            "start_ms": 3008,
+            "end_ms": 6073,
+            "word_duration_ms": 3600
+          }
+        ]
+      },
+      {
+        "text": "విశ్వదాభిరామ వినురవేమ!",
+        "translit": "viśvadābhirāma vinuravēma!",
+        "duration_ms": 4800,
+        "words": [
+          {
+            "text": "విశ్వదాభిరామ",
+            "spoken": "విశ్వదాభిరామ",
+            "start_ms": 100,
+            "end_ms": 2788,
+            "word_duration_ms": 3456
+          },
+          {
+            "text": "వినురవేమ!",
+            "spoken": "వినురవేమ",
+            "start_ms": 2788,
+            "end_ms": 4680,
+            "word_duration_ms": 2736
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "padya_04",
+    "number": 4,
+    "page": 94,
+    "poet_te": "యోగి వేమన",
+    "poet_en": "Yogi Vemana",
+    "title_te": "అల్పు డెపుడు బల్కు",
+    "title_en": "Gold vs. Clanging Bronze",
+    "image_asset": "assets/textbook_pictures/padya_04.webp",
+    "meaning_te": "తెలివి తక్కువవాడు ఎప్పుడూ ఆర్భాటంగా గొప్పలు చెప్పుకుంటాడు; మంచివాడు ప్రశాంతంగా, మృదువుగా మాట్లాడతాడు. కంచు మోగినట్లు బంగారం గట్టిగా మోగదు కదా!",
+    "meaning_en": "A shallow person always speaks boastfully, while a noble person speaks calmly and gently — does pure gold ever clang as loudly as bronze?",
+    "lines": [
+      {
+        "text": "అల్పు డెపుడు బల్కు నాడంబరముగాను",
+        "translit": "alpu ḍepuḍu balku nāḍambaramugānu",
+        "duration_ms": 5568,
+        "words": [
+          {
+            "text": "అల్పు",
+            "spoken": "అల్పు",
+            "start_ms": 100,
+            "end_ms": 1122,
+            "word_duration_ms": 1920
+          },
+          {
+            "text": "డెపుడు",
+            "spoken": "డెపుడు",
+            "start_ms": 1122,
+            "end_ms": 2302,
+            "word_duration_ms": 2112
+          },
+          {
+            "text": "బల్కు",
+            "spoken": "బల్కు",
+            "start_ms": 2302,
+            "end_ms": 3324,
+            "word_duration_ms": 2160
+          },
+          {
+            "text": "నాడంబరముగాను",
+            "spoken": "నాడంబరముగాను",
+            "start_ms": 3324,
+            "end_ms": 5447,
+            "word_duration_ms": 3312
+          }
+        ]
+      },
+      {
+        "text": "సజ్జనుండు బల్కు చల్లగాను",
+        "translit": "sajjanuṇḍu balku callagānu",
+        "duration_ms": 4992,
+        "words": [
+          {
+            "text": "సజ్జనుండు",
+            "spoken": "సజ్జనుండు",
+            "start_ms": 100,
+            "end_ms": 1991,
+            "word_duration_ms": 2832
+          },
+          {
+            "text": "బల్కు",
+            "spoken": "బల్కు",
+            "start_ms": 1991,
+            "end_ms": 3161,
+            "word_duration_ms": 2160
+          },
+          {
+            "text": "చల్లగాను",
+            "spoken": "చల్లగాను",
+            "start_ms": 3161,
+            "end_ms": 4872,
+            "word_duration_ms": 2592
+          }
+        ]
+      },
+      {
+        "text": "కంచు మ్రోగునట్లు కనకంబు మ్రోగునా",
+        "translit": "kañcu mrōgunaṭlu kanakambu mrōgunā",
+        "duration_ms": 6240,
+        "words": [
+          {
+            "text": "కంచు",
+            "spoken": "కంచు",
+            "start_ms": 100,
+            "end_ms": 1046,
+            "word_duration_ms": 2160
+          },
+          {
+            "text": "మ్రోగునట్లు",
+            "spoken": "మ్రోగునట్లు",
+            "start_ms": 1046,
+            "end_ms": 3196,
+            "word_duration_ms": 2832
+          },
+          {
+            "text": "కనకంబు",
+            "spoken": "కనకంబు",
+            "start_ms": 3196,
+            "end_ms": 4486,
+            "word_duration_ms": 2544
+          },
+          {
+            "text": "మ్రోగునా",
+            "spoken": "మ్రోగునా",
+            "start_ms": 4486,
+            "end_ms": 6120,
+            "word_duration_ms": 2496
+          }
+        ]
+      },
+      {
+        "text": "విశ్వదాభిరామ వినురవేమ!",
+        "translit": "viśvadābhirāma vinuravēma!",
+        "duration_ms": 4800,
+        "words": [
+          {
+            "text": "విశ్వదాభిరామ",
+            "spoken": "విశ్వదాభిరామ",
+            "start_ms": 100,
+            "end_ms": 2788,
+            "word_duration_ms": 3456
+          },
+          {
+            "text": "వినురవేమ!",
+            "spoken": "వినురవేమ",
+            "start_ms": 2788,
+            "end_ms": 4680,
+            "word_duration_ms": 2736
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "padya_05",
+    "number": 5,
+    "page": 95,
+    "poet_te": "యోగి వేమన",
+    "poet_en": "Yogi Vemana",
+    "title_te": "నీళ్లలోన మొసలి",
+    "title_en": "Strength of Place (The Crocodile)",
+    "image_asset": "assets/textbook_pictures/padya_05.webp",
+    "meaning_te": "నీటిలో ఉన్నప్పుడు మొసలి ఏనుగునైనా పట్టుకోగలదు, కానీ బయటకు వస్తే కుక్క చేతిలో ఓడిపోతుంది. అది ఉన్న స్థానం ఇచ్చే బలం మాత్రమే, తన సొంత బలం కాదు.",
+    "meaning_en": "In water a crocodile can overpower even an elephant, yet on land it is defeated by a dog — that strength belongs to its place, not to itself.",
+    "lines": [
+      {
+        "text": "నీళ్లలోన మొసలి నిగిడి ఏనుగుబట్టు",
+        "translit": "nīḷḷalōna mosali nigiḍi ēnugubaṭṭu",
+        "duration_ms": 6288,
+        "words": [
+          {
+            "text": "నీళ్లలోన",
+            "spoken": "నీళ్లలోన",
+            "start_ms": 100,
+            "end_ms": 1747,
+            "word_duration_ms": 2640
+          },
+          {
+            "text": "మొసలి",
+            "spoken": "మొసలి",
+            "start_ms": 1747,
+            "end_ms": 2874,
+            "word_duration_ms": 2304
+          },
+          {
+            "text": "నిగిడి",
+            "spoken": "నిగిడి",
+            "start_ms": 2874,
+            "end_ms": 4174,
+            "word_duration_ms": 2064
+          },
+          {
+            "text": "ఏనుగుబట్టు",
+            "spoken": "ఏనుగుబట్టు",
+            "start_ms": 4174,
+            "end_ms": 6168,
+            "word_duration_ms": 2832
+          }
+        ]
+      },
+      {
+        "text": "బయట కుక్క చేత భంగపడును",
+        "translit": "bayaṭa kukka cēta bhaṅgapaḍunu",
+        "duration_ms": 5280,
+        "words": [
+          {
+            "text": "బయట",
+            "spoken": "బయట",
+            "start_ms": 100,
+            "end_ms": 1011,
+            "word_duration_ms": 2208
+          },
+          {
+            "text": "కుక్క",
+            "spoken": "కుక్క",
+            "start_ms": 1011,
+            "end_ms": 2327,
+            "word_duration_ms": 1968
+          },
+          {
+            "text": "చేత",
+            "spoken": "చేత",
+            "start_ms": 2327,
+            "end_ms": 3238,
+            "word_duration_ms": 2064
+          },
+          {
+            "text": "భంగపడును",
+            "spoken": "భంగపడును",
+            "start_ms": 3238,
+            "end_ms": 5161,
+            "word_duration_ms": 2832
+          }
+        ]
+      },
+      {
+        "text": "స్థానబలిమి కాని తన బల్మి గాదయా",
+        "translit": "sthānabalimi kāni tana balmi gādayā",
+        "duration_ms": 6384,
+        "words": [
+          {
+            "text": "స్థానబలిమి",
+            "spoken": "స్థానబలిమి",
+            "start_ms": 100,
+            "end_ms": 2216,
+            "word_duration_ms": 3072
+          },
+          {
+            "text": "కాని",
+            "spoken": "కాని",
+            "start_ms": 2216,
+            "end_ms": 3228,
+            "word_duration_ms": 2016
+          },
+          {
+            "text": "తన",
+            "spoken": "తన",
+            "start_ms": 3228,
+            "end_ms": 3872,
+            "word_duration_ms": 1680
+          },
+          {
+            "text": "బల్మి",
+            "spoken": "బల్మి",
+            "start_ms": 3872,
+            "end_ms": 5068,
+            "word_duration_ms": 2160
+          },
+          {
+            "text": "గాదయా",
+            "spoken": "గాదయా",
+            "start_ms": 5068,
+            "end_ms": 6264,
+            "word_duration_ms": 2352
+          }
+        ]
+      },
+      {
+        "text": "విశ్వదాభిరామ వినుర వేమ!",
+        "translit": "viśvadābhirāma vinura vēma!",
+        "duration_ms": 4944,
+        "words": [
+          {
+            "text": "విశ్వదాభిరామ",
+            "spoken": "విశ్వదాభిరామ",
+            "start_ms": 100,
+            "end_ms": 2703,
+            "word_duration_ms": 3456
+          },
+          {
+            "text": "వినుర",
+            "spoken": "వినుర",
+            "start_ms": 2703,
+            "end_ms": 3956,
+            "word_duration_ms": 2016
+          },
+          {
+            "text": "వేమ!",
+            "spoken": "వేమ",
+            "start_ms": 3956,
+            "end_ms": 4824,
+            "word_duration_ms": 2016
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "padya_06",
+    "number": 6,
+    "page": 95,
+    "poet_te": "యోగి వేమన",
+    "poet_en": "Yogi Vemana",
+    "title_te": "కొండ అద్దమందు",
+    "title_en": "Mountain in a Small Mirror",
+    "image_asset": "assets/textbook_pictures/padya_06.webp",
+    "meaning_te": "తగని చోట మనమే గొప్పవారమని గర్వపడకూడదు; అణకువగా ఉండటం లోపం కాదు. పెద్ద కొండ కూడా చిన్న అద్దంలో చిన్నదిగానే కనిపిస్తుంది కదా!",
+    "meaning_en": "Never boast of superiority in the wrong place; humility is never a shortcoming — does not a huge mountain look tiny inside a small mirror?",
+    "lines": [
+      {
+        "text": "అనువుగాని చోట నధికులమనరాదు",
+        "translit": "anuvugāni cōṭa nadhikulamanarādu",
+        "duration_ms": 5424,
+        "words": [
+          {
+            "text": "అనువుగాని",
+            "spoken": "అనువుగాని",
+            "start_ms": 100,
+            "end_ms": 2017,
+            "word_duration_ms": 2496
+          },
+          {
+            "text": "చోట",
+            "spoken": "చోట",
+            "start_ms": 2017,
+            "end_ms": 2839,
+            "word_duration_ms": 2064
+          },
+          {
+            "text": "నధికులమనరాదు",
+            "spoken": "నధికులమనరాదు",
+            "start_ms": 2839,
+            "end_ms": 5304,
+            "word_duration_ms": 3456
+          }
+        ]
+      },
+      {
+        "text": "కొంచెముండుటెల్ల కొదువ కాదు",
+        "translit": "koñcemuṇḍuṭella koduva kādu",
+        "duration_ms": 4896,
+        "words": [
+          {
+            "text": "కొంచెముండుటెల్ల",
+            "spoken": "కొంచెముండుటెల్ల",
+            "start_ms": 100,
+            "end_ms": 2807,
+            "word_duration_ms": 3360
+          },
+          {
+            "text": "కొదువ",
+            "spoken": "కొదువ",
+            "start_ms": 2807,
+            "end_ms": 3873,
+            "word_duration_ms": 2064
+          },
+          {
+            "text": "కాదు",
+            "spoken": "కాదు",
+            "start_ms": 3873,
+            "end_ms": 4775,
+            "word_duration_ms": 1920
+          }
+        ]
+      },
+      {
+        "text": "కొండ అద్దమందు కొంచమై ఉండదా!",
+        "translit": "koṇḍa addamandu koñcamai uṇḍadā!",
+        "duration_ms": 5136,
+        "words": [
+          {
+            "text": "కొండ",
+            "spoken": "కొండ",
+            "start_ms": 100,
+            "end_ms": 1032,
+            "word_duration_ms": 1968
+          },
+          {
+            "text": "అద్దమందు",
+            "spoken": "అద్దమందు",
+            "start_ms": 1032,
+            "end_ms": 2642,
+            "word_duration_ms": 2448
+          },
+          {
+            "text": "కొంచమై",
+            "spoken": "కొంచమై",
+            "start_ms": 2642,
+            "end_ms": 3913,
+            "word_duration_ms": 2400
+          },
+          {
+            "text": "ఉండదా!",
+            "spoken": "ఉండదా",
+            "start_ms": 3913,
+            "end_ms": 5015,
+            "word_duration_ms": 2112
+          }
+        ]
+      },
+      {
+        "text": "విశ్వదాభిరామ వినురవేమ!",
+        "translit": "viśvadābhirāma vinuravēma!",
+        "duration_ms": 4800,
+        "words": [
+          {
+            "text": "విశ్వదాభిరామ",
+            "spoken": "విశ్వదాభిరామ",
+            "start_ms": 100,
+            "end_ms": 2788,
+            "word_duration_ms": 3456
+          },
+          {
+            "text": "వినురవేమ!",
+            "spoken": "వినురవేమ",
+            "start_ms": 2788,
+            "end_ms": 4680,
+            "word_duration_ms": 2736
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "padya_07",
+    "number": 7,
+    "page": 95,
+    "poet_te": "యోగి వేమన",
+    "poet_en": "Yogi Vemana",
+    "title_te": "అన్ని దానములను నన్నదానమె గొప్ప",
+    "title_en": "Food, Parents & The Guru",
+    "image_asset": "assets/textbook_pictures/padya_07.webp",
+    "meaning_te": "అన్ని దానాలలో అన్నదానమే అత్యంత గొప్పది. కన్న తల్లిదండ్రుల కంటే గొప్పవారు లేరు. విద్య నేర్పే గురువు కంటే ఉన్నతులు ఎవరూ లేరు.",
+    "meaning_en": "Among all forms of charity, giving food is the greatest; none are nobler than one's parents, and none stand higher than one's teacher.",
+    "lines": [
+      {
+        "text": "అన్ని దానములను నన్నదానమె గొప్ప",
+        "translit": "anni dānamulanu nannadāname goppa",
+        "duration_ms": 5568,
+        "words": [
+          {
+            "text": "అన్ని",
+            "spoken": "అన్ని",
+            "start_ms": 100,
+            "end_ms": 1153,
+            "word_duration_ms": 1824
+          },
+          {
+            "text": "దానములను",
+            "spoken": "దానములను",
+            "start_ms": 1153,
+            "end_ms": 2693,
+            "word_duration_ms": 2784
+          },
+          {
+            "text": "నన్నదానమె",
+            "spoken": "నన్నదానమె",
+            "start_ms": 2693,
+            "end_ms": 4395,
+            "word_duration_ms": 2784
+          },
+          {
+            "text": "గొప్ప",
+            "spoken": "గొప్ప",
+            "start_ms": 4395,
+            "end_ms": 5448,
+            "word_duration_ms": 2112
+          }
+        ]
+      },
+      {
+        "text": "కన్నవారి కంటె ఘనులు లేరు",
+        "translit": "kannavāri kaṇṭe ghanulu lēru",
+        "duration_ms": 4848,
+        "words": [
+          {
+            "text": "కన్నవారి",
+            "spoken": "కన్నవారి",
+            "start_ms": 100,
+            "end_ms": 1728,
+            "word_duration_ms": 2592
+          },
+          {
+            "text": "కంటె",
+            "spoken": "కంటె",
+            "start_ms": 1728,
+            "end_ms": 2671,
+            "word_duration_ms": 2064
+          },
+          {
+            "text": "ఘనులు",
+            "spoken": "ఘనులు",
+            "start_ms": 2671,
+            "end_ms": 3785,
+            "word_duration_ms": 2208
+          },
+          {
+            "text": "లేరు",
+            "spoken": "లేరు",
+            "start_ms": 3785,
+            "end_ms": 4728,
+            "word_duration_ms": 1920
+          }
+        ]
+      },
+      {
+        "text": "ఎన్న గురుని కన్న ఎక్కువ లేరయా",
+        "translit": "enna guruni kanna ekkuva lērayā",
+        "duration_ms": 5664,
+        "words": [
+          {
+            "text": "ఎన్న",
+            "spoken": "ఎన్న",
+            "start_ms": 100,
+            "end_ms": 1021,
+            "word_duration_ms": 1872
+          },
+          {
+            "text": "గురుని",
+            "spoken": "గురుని",
+            "start_ms": 1021,
+            "end_ms": 2277,
+            "word_duration_ms": 2160
+          },
+          {
+            "text": "కన్న",
+            "spoken": "కన్న",
+            "start_ms": 2277,
+            "end_ms": 3198,
+            "word_duration_ms": 1968
+          },
+          {
+            "text": "ఎక్కువ",
+            "spoken": "ఎక్కువ",
+            "start_ms": 3198,
+            "end_ms": 4454,
+            "word_duration_ms": 2112
+          },
+          {
+            "text": "లేరయా",
+            "spoken": "లేరయా",
+            "start_ms": 4454,
+            "end_ms": 5543,
+            "word_duration_ms": 2304
+          }
+        ]
+      },
+      {
+        "text": "విశ్వదాభిరామ వినుర వేమ!",
+        "translit": "viśvadābhirāma vinura vēma!",
+        "duration_ms": 4944,
+        "words": [
+          {
+            "text": "విశ్వదాభిరామ",
+            "spoken": "విశ్వదాభిరామ",
+            "start_ms": 100,
+            "end_ms": 2703,
+            "word_duration_ms": 3456
+          },
+          {
+            "text": "వినుర",
+            "spoken": "వినుర",
+            "start_ms": 2703,
+            "end_ms": 3956,
+            "word_duration_ms": 2016
+          },
+          {
+            "text": "వేమ!",
+            "spoken": "వేమ",
+            "start_ms": 3956,
+            "end_ms": 4824,
+            "word_duration_ms": 2016
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "padya_08",
+    "number": 8,
+    "page": 95,
+    "poet_te": "యోగి వేమన",
+    "poet_en": "Yogi Vemana",
+    "title_te": "అంతరంగమందు నపరాధములు చేసి",
+    "title_en": "Inner Truth & Integrity",
+    "image_asset": "assets/textbook_pictures/padya_08.webp",
+    "meaning_te": "మనసులో తప్పులు చేస్తూ బయటకు మంచివాడిలా నటించే మనిషిని ఇతరులు గుర్తించకపోయినా, అంతర్యామి అయిన దేవుడు మాత్రం తప్పక తెలుసుకుంటాడు.",
+    "meaning_en": "A person who commits wrongs inwardly while pretending to be good may hide it from others, yet the all-knowing Divine surely sees the truth.",
+    "lines": [
+      {
+        "text": "అంతరంగమందు నపరాధములు చేసి",
+        "translit": "antaraṅgamandu naparādhamulu cēsi",
+        "duration_ms": 5616,
+        "words": [
+          {
+            "text": "అంతరంగమందు",
+            "spoken": "అంతరంగమందు",
+            "start_ms": 100,
+            "end_ms": 2357,
+            "word_duration_ms": 3120
+          },
+          {
+            "text": "నపరాధములు",
+            "spoken": "నపరాధములు",
+            "start_ms": 2357,
+            "end_ms": 4417,
+            "word_duration_ms": 3072
+          },
+          {
+            "text": "చేసి",
+            "spoken": "చేసి",
+            "start_ms": 4417,
+            "end_ms": 5496,
+            "word_duration_ms": 2112
+          }
+        ]
+      },
+      {
+        "text": "మంచివాని వలెనె మనుజుడుండు",
+        "translit": "mañcivāni valene manujuḍuṇḍu",
+        "duration_ms": 5040,
+        "words": [
+          {
+            "text": "మంచివాని",
+            "spoken": "మంచివాని",
+            "start_ms": 100,
+            "end_ms": 1765,
+            "word_duration_ms": 2736
+          },
+          {
+            "text": "వలెనె",
+            "spoken": "వలెనె",
+            "start_ms": 1765,
+            "end_ms": 2904,
+            "word_duration_ms": 2112
+          },
+          {
+            "text": "మనుజుడుండు",
+            "spoken": "మనుజుడుండు",
+            "start_ms": 2904,
+            "end_ms": 4920,
+            "word_duration_ms": 2832
+          }
+        ]
+      },
+      {
+        "text": "నితరు లెరుగకున్న నీశ్వరుడెరుగడా",
+        "translit": "nitaru lerugakunna nīśvaruḍerugaḍā",
+        "duration_ms": 5952,
+        "words": [
+          {
+            "text": "నితరు",
+            "spoken": "నితరు",
+            "start_ms": 100,
+            "end_ms": 1212,
+            "word_duration_ms": 2064
+          },
+          {
+            "text": "లెరుగకున్న",
+            "spoken": "లెరుగకున్న",
+            "start_ms": 1212,
+            "end_ms": 3180,
+            "word_duration_ms": 2736
+          },
+          {
+            "text": "నీశ్వరుడెరుగడా",
+            "spoken": "నీశ్వరుడెరుగడా",
+            "start_ms": 3180,
+            "end_ms": 5832,
+            "word_duration_ms": 3696
+          }
+        ]
+      },
+      {
+        "text": "విశ్వదాభిరామ వినురవేమ!",
+        "translit": "viśvadābhirāma vinuravēma!",
+        "duration_ms": 4800,
+        "words": [
+          {
+            "text": "విశ్వదాభిరామ",
+            "spoken": "విశ్వదాభిరామ",
+            "start_ms": 100,
+            "end_ms": 2788,
+            "word_duration_ms": 3456
+          },
+          {
+            "text": "వినురవేమ!",
+            "spoken": "వినురవేమ",
+            "start_ms": 2788,
+            "end_ms": 4680,
+            "word_duration_ms": 2736
+          }
+        ]
+      }
+    ]
+  }
+]

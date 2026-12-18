@@ -43,6 +43,16 @@ def collect_telugu_phrases() -> Set[str]:
         for item in tb_pws:
             phrases.add(item["word"])
 
+    padya_path = CURR_DIR / "padya_ratnalu.json"
+    if padya_path.exists():
+        padyas = json.loads(padya_path.read_text(encoding="utf-8"))
+        for p in padyas:
+            for line in p["lines"]:
+                phrases.add(line["text"].strip())
+                for w in line["words"]:
+                    if w.get("spoken"):
+                        phrases.add(w["spoken"])
+
     cws = json.loads((CURR_DIR / "crosswords.json").read_text(encoding="utf-8"))
     for cw in cws:
         for cl in cw["clues"]:

@@ -143,3 +143,22 @@ def test_textbook_picture_quiz_assets() -> None:
         traps = item["trap_words"]
         assert len(traps) == 3, f"Expected 3 distractors for {item['word']}"
         assert item["word"] not in traps, f"Answer leaked into trap_words for {item['word']}"
+
+
+def test_padya_ratnalu_assets() -> None:
+    padya_path = OUTPUT_DIR / "padya_ratnalu.json"
+    verses = json.loads(padya_path.read_text(encoding="utf-8"))
+    assert len(verses) == 8, f"Expected 8 Padya Ratnalu verses, got {len(verses)}"
+    manifest = json.loads((OUTPUT_DIR / "audio_manifest.json").read_text(encoding="utf-8"))
+    app_dir = OUTPUT_DIR.parent.parent
+    for v in verses:
+        img_file = app_dir / v["image_asset"]
+        assert img_file.exists() and img_file.stat().st_size > 200, f"Missing Padya art: {img_file}"
+        assert len(v["lines"]) == 4, f"Expected 4 lines in {v['id']}"
+        for line in v["lines"]:
+            assert line["text"].strip() in manifest, f"Missing line audio for {line['text']}"
+            assert line["duration_ms"] >= 400
+            assert len(line["words"]) >= 2
+            for w in line["words"]:
+                if w["spoken"]:
+                    assert w["spoken"] in manifest, f"Missing word audio for {w['spoken']}"
