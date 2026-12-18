@@ -18,7 +18,7 @@ class AksharaApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Akshara (అక్షర) — Telugu Self-Learning',
+      title: 'AksharaVarnam (అక్షరవర్ణం) — Telugu Self-Learning',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.light(),
       home: const AksharaHomeShell(),
@@ -46,17 +46,17 @@ class _AksharaHomeShellState extends ConsumerState<AksharaHomeShell> {
         title: const Row(
           children: [
             Text(
-              'అక్షర',
+              'అక్షరవర్ణం',
               style: TextStyle(
                 fontWeight: FontWeight.w800,
-                fontSize: 24,
+                fontSize: 22,
                 color: AppTheme.terracotta,
               ),
             ),
             SizedBox(width: 8),
             Text(
-              'Akshara Telugu',
-              style: TextStyle(fontWeight: FontWeight.w700, fontSize: 18),
+              'AksharaVarnam',
+              style: TextStyle(fontWeight: FontWeight.w700, fontSize: 17),
             ),
           ],
         ),

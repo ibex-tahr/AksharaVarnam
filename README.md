@@ -1,4 +1,4 @@
-# Akshara (అక్షర) — Grade 1–10 Telugu Self-Learning App
+# AksharaVarnam (అక్షరవర్ణం) — Grade 1–10 Telugu Self-Learning App
 
 An offline-first, cross-device **Flutter** application (Android, iOS, Web, Desktop) for self-learning Telugu reading, writing, and grammar across **Grades 1–10** (aligned with AP SCERT *Telugu Thota* & *Sadhana* progression).
 

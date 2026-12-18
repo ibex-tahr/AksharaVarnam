@@ -1,7 +1,7 @@
-# Telugu Self-Learning App — Product Plan, Curriculum Roadmap & Technical Architecture
+# AksharaVarnam (అక్షరవర్ణం) — Product Plan, Curriculum Roadmap & Technical Architecture
 
 > [!NOTE]
-> **Working Name Ideas:** **Akshara (అక్షర)**, **Varnam (వర్ణం)**, or **TeluguSetu (తెలుగుసేతు)**. This blueprint defines the product vision, adaptive pedagogy, cross-device Flutter architecture, and phased roadmap before scaffolding the codebase.
+> **App Name:** **AksharaVarnam (అక్షరవర్ణం)**. This blueprint defines the product vision, adaptive Grade 1–10 pedagogy, cross-device Flutter architecture, and phased implementation roadmap.
 
 ---
 
