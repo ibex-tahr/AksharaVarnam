@@ -228,7 +228,7 @@ void main() {
   });
 
   testWidgets(
-      'PictureWordGameScreen loads all 95 Class 1 Textbook pictures, filters by section, and reveals hint only when tapped',
+      'PictureWordGameScreen loads all 162 Class 1 Textbook pictures, filters by section, and reveals hint only when tapped',
       (WidgetTester tester) async {
     SharedPreferences.setMockInitialValues({});
     tester.view.physicalSize = const Size(1024, 1400);
@@ -242,7 +242,7 @@ void main() {
     expect(bundle, isNotNull);
     final textbookCards =
         bundle!.pictureWords.where((c) => c.mode == 0).toList();
-    expect(textbookCards.length, 95);
+    expect(textbookCards.length, 162);
 
     await tester.pumpWidget(
       ProviderScope(
@@ -255,14 +255,14 @@ void main() {
     );
     await tester.pumpAndSettle();
 
-    // Defaults to the 95-card Class 1 Textbook Picture Quiz
-    expect(find.text('📖 Textbook Pictures (95)'), findsOneWidget);
-    expect(find.text('Card 1 / 95'), findsOneWidget);
+    // Defaults to the 162-card Class 1 Textbook Picture Quiz
+    expect(find.text('📖 Textbook Pictures (162)'), findsOneWidget);
+    expect(find.text('Card 1 / 162'), findsOneWidget);
 
     // Switch to Book Order so card 1 is అమ్మ (page 10)
     await tester.tap(find.text('Shuffled'));
     await tester.pumpAndSettle();
-    expect(find.byKey(const Key('textbook_picture_tb1_01')), findsOneWidget);
+    expect(find.byKey(const Key('textbook_picture_tb1_001')), findsOneWidget);
     expect(find.text('Class 1 Textbook · p.10'), findsOneWidget);
 
     // English hint is hidden initially

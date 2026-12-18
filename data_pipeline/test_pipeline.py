@@ -133,7 +133,7 @@ def test_build_outputs_valid_json() -> None:
 def test_textbook_picture_quiz_assets() -> None:
     tb_path = OUTPUT_DIR / "textbook_picture_quiz.json"
     items = json.loads(tb_path.read_text(encoding="utf-8"))
-    assert len(items) == 95, f"Expected 95 Class 1 textbook picture cards, got {len(items)}"
+    assert len(items) == 162, f"Expected 162 Class 1 textbook picture cards, got {len(items)}"
     app_dir = OUTPUT_DIR.parent.parent
     for item in items:
         img_file = app_dir / item["image_asset"]
