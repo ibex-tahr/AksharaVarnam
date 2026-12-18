@@ -4,10 +4,12 @@ import 'package:material_ui/material_ui.dart';
 import 'core/data/curriculum_repository.dart';
 import 'core/roles/role_models.dart';
 import 'core/services/app_update_service.dart';
+import 'core/services/feedback_delivery_service.dart';
 import 'core/theme/app_theme.dart';
 import 'features/ai_copilot/ai_copilot_screen.dart';
 import 'features/assessments/four_skill_test_screen.dart';
 import 'features/dictionary/dictionary_screen.dart';
+import 'features/feedback/feedback_screen.dart';
 import 'features/games/games_hub_screen.dart';
 import 'features/learning_graph/learning_graph_screen.dart';
 import 'features/script_lab/script_lab_screen.dart';
@@ -25,6 +27,10 @@ class AksharaApp extends StatelessWidget {
       title: 'AksharaVarnam (అక్షరవర్ణం) — Telugu Self-Learning',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.light(),
+      builder: (context, child) => RepaintBoundary(
+        key: appScreenshotBoundaryKey,
+        child: child ?? const SizedBox.shrink(),
+      ),
       home: const AksharaHomeShell(),
     );
   }
@@ -39,6 +45,21 @@ class AksharaHomeShell extends ConsumerStatefulWidget {
 
 class _AksharaHomeShellState extends ConsumerState<AksharaHomeShell> {
   int _tabIndex = 0;
+
+  String _areaForCurrentTab(String activityLabel) {
+    final lower = activityLabel.toLowerCase();
+    if (lower.contains('crossword')) return 'Crosswords';
+    if (lower.contains('picture')) return 'Picture-Word';
+    if (lower.contains('dictionary')) return 'Dictionary & Quiz';
+    if (lower.contains('grammar')) return 'Grammar Labs';
+    return switch (_tabIndex) {
+      0 => 'Learning Graph',
+      1 => 'Script & Handwriting',
+      2 => 'Crosswords',
+      3 => '4-Skill Tests',
+      _ => 'AI & Roles',
+    };
+  }
 
   void _selectTab(int idx) {
     setState(() => _tabIndex = idx);
@@ -86,14 +107,38 @@ class _AksharaHomeShellState extends ConsumerState<AksharaHomeShell> {
         ),
         actions: [
           Tooltip(
+            message: 'Feedback, Screen Markup & Suggest Content',
+            child: IconButton(
+              key: const Key('open_feedback_btn'),
+              onPressed: () => openFeedbackStudio(
+                context,
+                currentActivity: progress.resume.activityLabel,
+                suggestedArea:
+                    _areaForCurrentTab(progress.resume.activityLabel),
+              ),
+              icon: const Icon(Icons.rate_review_outlined, size: 22),
+            ),
+          ),
+          Tooltip(
             message: 'English → Telugu Dictionary & Random Quiz',
             child: IconButton(
               onPressed: () {
                 Navigator.of(context).push(
                   MaterialPageRoute<void>(
-                    builder: (_) => Scaffold(
+                    builder: (routeCtx) => Scaffold(
                       appBar: AppBar(
                         title: const Text('నిఘంటువు — English → Telugu'),
+                        actions: [
+                          IconButton(
+                            tooltip: 'Feedback & Suggest Content',
+                            onPressed: () => openFeedbackStudio(
+                              routeCtx,
+                              currentActivity: 'English → Telugu Dictionary',
+                              suggestedArea: 'Dictionary & Quiz',
+                            ),
+                            icon: const Icon(Icons.rate_review_outlined),
+                          ),
+                        ],
                       ),
                       body: const DictionaryScreen(),
                     ),
