@@ -8,9 +8,9 @@ import 'app_update_service.dart';
 
 /// Web / iPadOS Safari PWA update backend.
 ///
-/// Checks `version.json` with `cache: no-store`, pings active Service Worker
-/// registrations, and clears ONLY `window.caches` (asset cache) before reload
-/// so saved learner progress in `localStorage` is 100% preserved.
+/// Checks `version.json` with `cache: no-store` and clears ONLY `window.caches`
+/// before navigating to a cache-busted URL (`?v=<buildId>`) so Safari fetches
+/// the fresh bundle while preserving `localStorage` learner progress.
 class PlatformUpdateBackend {
   bool _listenerRegistered = false;
 
@@ -30,9 +30,6 @@ class PlatformUpdateBackend {
   }
 
   Future<RemoteVersionInfo?> fetchRemoteVersion() async {
-    // Ask browser to check for an updated service worker in parallel.
-    _pingServiceWorkers();
-
     try {
       final ts = DateTime.now().millisecondsSinceEpoch;
       final url = Uri.base.resolve('version.json?t=$ts').toString();
@@ -53,19 +50,10 @@ class PlatformUpdateBackend {
     }
   }
 
-  Future<void> _pingServiceWorkers() async {
-    try {
-      final sw = web.window.navigator.serviceWorker;
-      final regs = (await sw.getRegistrations().toDart).toDart;
-      for (final reg in regs) {
-        reg.update();
-      }
-    } catch (_) {}
-  }
-
   /// Clears ONLY CacheStorage asset caches and unregisters old service workers,
-  /// then reloads the PWA. `localStorage` (user progress) is NEVER cleared.
-  Future<void> clearAssetCachesAndReload() async {
+  /// then navigates to a cache-busted URL so Safari bypasses HTTP cache.
+  /// `localStorage` (user progress) is NEVER cleared.
+  Future<void> clearAssetCachesAndReload({required String targetBuild}) async {
     try {
       final cacheKeys = (await web.window.caches.keys().toDart).toDart;
       for (final key in cacheKeys) {
@@ -86,7 +74,12 @@ class PlatformUpdateBackend {
     }
 
     try {
-      web.window.location.reload();
-    } catch (_) {}
+      final nextUri = Uri.base.replace(queryParameters: {'v': targetBuild});
+      web.window.location.replace(nextUri.toString());
+    } catch (_) {
+      try {
+        web.window.location.reload();
+      } catch (_) {}
+    }
   }
 }

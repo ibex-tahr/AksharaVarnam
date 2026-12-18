@@ -8,5 +8,5 @@ class PlatformUpdateBackend {
 
   Future<RemoteVersionInfo?> fetchRemoteVersion() async => null;
 
-  Future<void> clearAssetCachesAndReload() async {}
+  Future<void> clearAssetCachesAndReload({required String targetBuild}) async {}
 }

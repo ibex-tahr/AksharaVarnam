@@ -6,7 +6,7 @@ import 'app_update_service_io.dart'
 
 class AppBuildInfo {
   static const String version =
-      String.fromEnvironment('APP_VERSION', defaultValue: '0.2.0');
+      String.fromEnvironment('APP_VERSION', defaultValue: '0.3.1');
   static const String buildId =
       String.fromEnvironment('APP_BUILD_ID', defaultValue: 'dev');
 }
@@ -28,7 +28,7 @@ class AppUpdateState {
     this.checking = false,
     this.updateAvailable = false,
     this.applying = false,
-    this.autoUpdateEnabled = true,
+    this.autoUpdateEnabled = false,
     this.remoteVersion,
     this.remoteBuildId,
     this.statusMessage = '',
@@ -67,21 +67,23 @@ class AppUpdateNotifier extends StateNotifier<AppUpdateState> {
     _init();
   }
 
-  static const _kAutoUpdate = 'aksharavarnam_auto_update';
+  static const _kAutoUpdate = 'aksharavarnam_auto_update_v2';
+  static const _kLastAttemptedBuild = 'aksharavarnam_last_attempted_build';
   final PlatformUpdateBackend _backend = PlatformUpdateBackend();
 
   Future<void> _init() async {
     try {
       final prefs = await SharedPreferences.getInstance();
-      final enabled = prefs.getBool(_kAutoUpdate) ?? true;
+      final enabled = prefs.getBool(_kAutoUpdate) ?? false;
       state = state.copyWith(autoUpdateEnabled: enabled);
     } catch (_) {}
 
+    // On resume from background, check quietly and show the Upgrade banner
+    // (never trap the user in an automatic reload loop).
     _backend.registerResumeListener(() {
       checkForUpdates(autoApply: state.autoUpdateEnabled);
     });
 
-    // Check automatically shortly after launch (auto-applies if newer build exists)
     await checkForUpdates(autoApply: state.autoUpdateEnabled);
   }
 
@@ -93,7 +95,8 @@ class AppUpdateNotifier extends StateNotifier<AppUpdateState> {
     } catch (_) {}
   }
 
-  /// Checks `version.json` (cache-busted) & Service Worker for newer builds.
+  /// Checks `version.json` (cache-busted) for newer builds with a strict
+  /// single-attempt loop guard per remote build ID.
   Future<void> checkForUpdates({bool autoApply = false}) async {
     if (state.checking || state.applying) return;
     state = state.copyWith(checking: true, statusMessage: 'Checking for updates…');
@@ -123,8 +126,13 @@ class AppUpdateNotifier extends StateNotifier<AppUpdateState> {
           statusMessage:
               'Update ready: v${remote.version} (${remote.buildId})',
         );
+
+        // Strict loop guard: NEVER auto-reload more than once for the same build ID.
         if (autoApply) {
-          await applyUpdateNow();
+          final alreadyTried = await _alreadyAttemptedBuild(remote.buildId);
+          if (!alreadyTried) {
+            await applyUpdateNow();
+          }
         }
       } else {
         state = state.copyWith(
@@ -144,15 +152,32 @@ class AppUpdateNotifier extends StateNotifier<AppUpdateState> {
     }
   }
 
-  /// Clears stale PWA asset caches & reloads into the latest release without
-  /// touching saved user progress in `localStorage` / `SharedPreferences`.
+  Future<bool> _alreadyAttemptedBuild(String targetBuildId) async {
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      return prefs.getString(_kLastAttemptedBuild) == targetBuildId;
+    } catch (_) {
+      return true;
+    }
+  }
+
+  /// Clears stale PWA asset caches & navigates with a cache-busting query
+  /// parameter so Safari fetches fresh JS/HTML without touching `localStorage`.
   Future<void> applyUpdateNow() async {
     if (state.applying) return;
+    final targetBuild = state.remoteBuildId ??
+        DateTime.now().millisecondsSinceEpoch.toString();
+
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      await prefs.setString(_kLastAttemptedBuild, targetBuild);
+    } catch (_) {}
+
     state = state.copyWith(
       applying: true,
       statusMessage: 'Upgrading AksharaVarnam (progress preserved)…',
     );
-    await _backend.clearAssetCachesAndReload();
+    await _backend.clearAssetCachesAndReload(targetBuild: targetBuild);
   }
 }
 
