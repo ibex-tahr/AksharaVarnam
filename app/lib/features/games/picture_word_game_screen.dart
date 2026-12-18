@@ -28,6 +28,7 @@ class _PictureWordGameScreenState extends ConsumerState<PictureWordGameScreen> {
   int _cardIdx = 0;
   int _streak = 0;
   String? _selectedAnswer;
+  bool _isSpeaking = false;
 
   List<PictureWordCard> get _modeCards =>
       widget.cards.where((c) => c.mode == _selectedMode).toList();
@@ -39,6 +40,18 @@ class _PictureWordGameScreenState extends ConsumerState<PictureWordGameScreen> {
     final list = [card.word, ...card.trapWords];
     list.sort((a, b) => a.hashCode.compareTo(b.hashCode));
     return list;
+  }
+
+  void _playHint(PictureWordCard card, {bool slow = true}) {
+    ref.read(speechServiceProvider).speak(
+          card.word,
+          slow: slow,
+          fallbackTranslit: card.translit,
+        );
+    setState(() => _isSpeaking = true);
+    Future<void>.delayed(const Duration(milliseconds: 900), () {
+      if (mounted) setState(() => _isSpeaking = false);
+    });
   }
 
   void _pickAnswer(String choice) {
@@ -53,7 +66,7 @@ class _PictureWordGameScreenState extends ConsumerState<PictureWordGameScreen> {
           'word',
           correct ? FsrsRating.good : FsrsRating.again,
         );
-    ref.read(speechServiceProvider).speak(_currentCard.word);
+    _playHint(_currentCard, slow: false);
   }
 
   void _nextCard() {
@@ -66,7 +79,6 @@ class _PictureWordGameScreenState extends ConsumerState<PictureWordGameScreen> {
   @override
   Widget build(BuildContext context) {
     final progress = ref.watch(progressProvider);
-    final speech = ref.read(speechServiceProvider);
     final card = _currentCard;
     final options = _optionsFor(card);
 
@@ -125,11 +137,22 @@ class _PictureWordGameScreenState extends ConsumerState<PictureWordGameScreen> {
                       ),
                   textAlign: TextAlign.center,
                 ),
-                const SizedBox(height: 6),
-                TextButton.icon(
-                  onPressed: () => speech.speak(card.word, slow: true),
-                  icon: const Icon(Icons.volume_up),
-                  label: const Text('Listen Hint'),
+                const SizedBox(height: 10),
+                Wrap(
+                  spacing: 8,
+                  alignment: WrapAlignment.center,
+                  children: [
+                    FilledButton.tonalIcon(
+                      onPressed: () => _playHint(card, slow: false),
+                      icon: Icon(_isSpeaking ? Icons.graphic_eq : Icons.volume_up),
+                      label: Text(_isSpeaking ? 'Playing…' : 'Listen Hint'),
+                    ),
+                    OutlinedButton.icon(
+                      onPressed: () => _playHint(card, slow: true),
+                      icon: const Icon(Icons.slow_motion_video, size: 18),
+                      label: const Text('Slow'),
+                    ),
+                  ],
                 ),
                 const SizedBox(height: 16),
                 ...options.map((opt) {

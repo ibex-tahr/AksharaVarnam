@@ -472,6 +472,7 @@ final speechServiceProvider = Provider<TeluguSpeechService>((ref) {
 });
 
 final curriculumProvider = FutureProvider<CurriculumBundle>((ref) async {
+  await ref.read(speechServiceProvider).preloadManifest();
   return CurriculumRepository().loadAll();
 });
 
