@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 
 import 'core/data/curriculum_repository.dart';
 import 'core/roles/role_models.dart';
+import 'core/services/app_update_service.dart';
 import 'core/theme/app_theme.dart';
 import 'features/ai_copilot/ai_copilot_screen.dart';
 import 'features/assessments/four_skill_test_screen.dart';
@@ -58,6 +59,7 @@ class _AksharaHomeShellState extends ConsumerState<AksharaHomeShell> {
   Widget build(BuildContext context) {
     final bundleAsync = ref.watch(curriculumProvider);
     final progress = ref.watch(progressProvider);
+    final updateState = ref.watch(appUpdateProvider);
 
     return Scaffold(
       appBar: AppBar(
@@ -118,27 +120,67 @@ class _AksharaHomeShellState extends ConsumerState<AksharaHomeShell> {
           ),
         ],
       ),
-      body: bundleAsync.when(
-        loading: () => const Center(child: CircularProgressIndicator()),
-        error: (err, _) => Center(
-          child: Padding(
-            padding: const EdgeInsets.all(24),
-            child: Text('Failed to load Telugu curriculum: $err'),
-          ),
-        ),
-        data: (bundle) => IndexedStack(
-          index: _tabIndex,
-          children: [
-            LearningGraphScreen(
-              bundle: bundle,
-              onJumpToTab: _selectTab,
+      body: Column(
+        children: [
+          if (updateState.updateAvailable || updateState.applying)
+            Material(
+              color: AppTheme.leafGreen,
+              child: Padding(
+                padding:
+                    const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
+                child: Row(
+                  children: [
+                    const Icon(Icons.system_update, color: Colors.white),
+                    const SizedBox(width: 10),
+                    Expanded(
+                      child: Text(
+                        updateState.applying
+                            ? 'Upgrading AksharaVarnam… your progress is saved.'
+                            : 'New version available (${updateState.remoteBuildId ?? "latest"})!',
+                        style: const TextStyle(
+                            color: Colors.white, fontWeight: FontWeight.w600),
+                      ),
+                    ),
+                    if (!updateState.applying)
+                      FilledButton(
+                        style: FilledButton.styleFrom(
+                          backgroundColor: Colors.white,
+                          foregroundColor: AppTheme.leafGreen,
+                        ),
+                        onPressed: () => ref
+                            .read(appUpdateProvider.notifier)
+                            .applyUpdateNow(),
+                        child: const Text('Upgrade Now'),
+                      ),
+                  ],
+                ),
+              ),
             ),
-            ScriptLabScreen(bundle: bundle),
-            GamesHubScreen(bundle: bundle),
-            FourSkillTestScreen(assessments: bundle.assessments),
-            AiAndRolesHubScreen(bundle: bundle),
-          ],
-        ),
+          Expanded(
+            child: bundleAsync.when(
+              loading: () => const Center(child: CircularProgressIndicator()),
+              error: (err, _) => Center(
+                child: Padding(
+                  padding: const EdgeInsets.all(24),
+                  child: Text('Failed to load Telugu curriculum: $err'),
+                ),
+              ),
+              data: (bundle) => IndexedStack(
+                index: _tabIndex,
+                children: [
+                  LearningGraphScreen(
+                    bundle: bundle,
+                    onJumpToTab: _selectTab,
+                  ),
+                  ScriptLabScreen(bundle: bundle),
+                  GamesHubScreen(bundle: bundle),
+                  FourSkillTestScreen(assessments: bundle.assessments),
+                  AiAndRolesHubScreen(bundle: bundle),
+                ],
+              ),
+            ),
+          ),
+        ],
       ),
       bottomNavigationBar: NavigationBar(
         selectedIndex: _tabIndex,

@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../core/data/curriculum_models.dart';
 import '../../core/data/curriculum_repository.dart';
 import '../../core/roles/role_models.dart';
+import '../../core/services/app_update_service.dart';
 import '../../core/telugu/akshara_utils.dart';
 import '../../core/theme/app_theme.dart';
 
@@ -121,8 +122,79 @@ class _RolePortalScreenState extends ConsumerState<RolePortalScreen> {
         ],
 
         const SizedBox(height: 16),
+        _buildAppUpdateCard(context),
+        const SizedBox(height: 14),
         _buildBackupCard(context, notifier),
       ],
+    );
+  }
+
+  Widget _buildAppUpdateCard(BuildContext context) {
+    final updateState = ref.watch(appUpdateProvider);
+    final updateNotifier = ref.read(appUpdateProvider.notifier);
+
+    return Card(
+      child: Padding(
+        padding: const EdgeInsets.all(16),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Row(
+              children: [
+                const Icon(Icons.system_update_alt, color: AppTheme.deepIndigo),
+                const SizedBox(width: 8),
+                Expanded(
+                  child: Text(
+                    'App Updates (v${AppBuildInfo.version} · ${AppBuildInfo.buildId})',
+                    style: Theme.of(context).textTheme.titleMedium?.copyWith(
+                          fontWeight: FontWeight.bold,
+                          color: AppTheme.deepIndigo,
+                        ),
+                  ),
+                ),
+              ],
+            ),
+            const SizedBox(height: 6),
+            Text(
+              updateState.statusMessage.isEmpty
+                  ? 'Installed iPad/Mac PWA automatically checks for upgrades while preserving all saved progress.'
+                  : updateState.statusMessage,
+            ),
+            SwitchListTile(
+              contentPadding: EdgeInsets.zero,
+              title: const Text('Auto-Update Installed App'),
+              subtitle: const Text(
+                'Automatically apply new releases on launch or resume',
+              ),
+              value: updateState.autoUpdateEnabled,
+              onChanged: updateNotifier.setAutoUpdate,
+            ),
+            Wrap(
+              spacing: 8,
+              runSpacing: 8,
+              children: [
+                OutlinedButton.icon(
+                  onPressed: updateState.checking
+                      ? null
+                      : () => updateNotifier.checkForUpdates(autoApply: false),
+                  icon: const Icon(Icons.refresh, size: 18),
+                  label: Text(
+                      updateState.checking ? 'Checking…' : 'Check for Updates'),
+                ),
+                FilledButton.icon(
+                  onPressed: updateState.applying
+                      ? null
+                      : updateNotifier.applyUpdateNow,
+                  icon: const Icon(Icons.download_done, size: 18),
+                  label: Text(updateState.updateAvailable
+                      ? 'Install Update Now'
+                      : 'Force Refresh App'),
+                ),
+              ],
+            ),
+          ],
+        ),
+      ),
     );
   }
 

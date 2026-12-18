@@ -45,9 +45,23 @@ jobs:
           flutter analyze
           flutter test
 
-      - name: Build iPad / Web PWA (Release)
+      - name: Build iPad / Web PWA (Release with Version Stamp)
         working-directory: app
-        run: flutter build web --release --base-href "/AksharaVarnam/"
+        run: |
+          SHORT_SHA="${GITHUB_SHA::7}"
+          BUILT_AT="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          flutter build web --release \
+            --base-href "/AksharaVarnam/" \
+            --dart-define=APP_VERSION=0.2.0 \
+            --dart-define=APP_BUILD_ID="$SHORT_SHA"
+          cat > build/web/version.json <<EOF
+          {
+            "version": "0.2.0",
+            "build": "$SHORT_SHA",
+            "builtAt": "$BUILT_AT"
+          }
+          EOF
+          cat build/web/version.json
 
       - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@v3
