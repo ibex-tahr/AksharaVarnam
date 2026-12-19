@@ -162,3 +162,31 @@ def test_padya_ratnalu_assets() -> None:
             for w in line["words"]:
                 if w["spoken"]:
                     assert w["spoken"] in manifest, f"Missing word audio for {w['spoken']}"
+
+
+def test_voice_catalog_and_indic_pipeline() -> None:
+    from generate_indic_voices import (
+        CURATED_PARLER_PROFILES,
+        VOICE_CATALOG_PATH,
+        collect_phrases_for_scope,
+        sync_voice_catalog,
+    )
+
+    catalog = sync_voice_catalog()
+    assert VOICE_CATALOG_PATH.exists()
+    voice_ids = {v["id"] for v in catalog["voices"]}
+    assert "classic" in voice_ids
+    assert "device_system" in voice_ids
+    for p in CURATED_PARLER_PROFILES:
+        assert p.id in voice_ids, f"Missing AI4Bharat profile {p.id}"
+
+    core = collect_phrases_for_scope("core")
+    expanded = collect_phrases_for_scope("all", include_dictionary=250)
+    assert len(core) >= 500
+    assert len(expanded) == len(core) + 250
+
+    nb_path = Path(__file__).resolve().parent / "Generate_Indic_Telugu_Voices_Colab.ipynb"
+    nb = json.loads(nb_path.read_text(encoding="utf-8"))
+    assert nb["nbformat"] == 4
+    assert len(nb["cells"]) >= 5
+

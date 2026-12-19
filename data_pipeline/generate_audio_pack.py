@@ -12,8 +12,6 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 from typing import Dict, Set
 
-from gtts import gTTS
-
 ROOT = Path(__file__).resolve().parent.parent
 CURR_DIR = ROOT / "app" / "assets" / "curriculum"
 AUDIO_DIR = ROOT / "app" / "assets" / "audio"
@@ -95,6 +93,8 @@ def collect_telugu_phrases() -> Set[str]:
 
 
 def _synth_one(text: str) -> tuple[str, str]:
+    from gtts import gTTS
+
     digest = hashlib.sha1(text.encode("utf-8")).hexdigest()[:10]
     filename = f"te_{digest}.mp3"
     out_path = AUDIO_DIR / filename

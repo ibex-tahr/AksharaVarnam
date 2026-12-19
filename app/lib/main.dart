@@ -13,6 +13,7 @@ import 'features/feedback/feedback_screen.dart';
 import 'features/games/games_hub_screen.dart';
 import 'features/learning_graph/learning_graph_screen.dart';
 import 'features/script_lab/script_lab_screen.dart';
+import 'features/voice/voice_selector_sheet.dart';
 
 void main() {
   runApp(const ProviderScope(child: AksharaApp()));
@@ -107,6 +108,14 @@ class _AksharaHomeShellState extends ConsumerState<AksharaHomeShell> {
         ),
         actions: [
           Tooltip(
+            message: 'Select Telugu Voice & Speed (AI4Bharat / Offline)',
+            child: IconButton(
+              key: const Key('open_voice_selector_btn'),
+              onPressed: () => showTeluguVoiceSelector(context),
+              icon: const Icon(Icons.record_voice_over_outlined, size: 22),
+            ),
+          ),
+          Tooltip(
             message: 'Feedback, Screen Markup & Suggest Content',
             child: IconButton(
               key: const Key('open_feedback_btn'),
@@ -129,6 +138,11 @@ class _AksharaHomeShellState extends ConsumerState<AksharaHomeShell> {
                       appBar: AppBar(
                         title: const Text('నిఘంటువు — English → Telugu'),
                         actions: [
+                          IconButton(
+                            tooltip: 'Select Telugu Voice & Speed',
+                            onPressed: () => showTeluguVoiceSelector(routeCtx),
+                            icon: const Icon(Icons.record_voice_over_outlined),
+                          ),
                           IconButton(
                             tooltip: 'Feedback & Suggest Content',
                             onPressed: () => openFeedbackStudio(

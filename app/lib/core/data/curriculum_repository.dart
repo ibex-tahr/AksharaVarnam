@@ -73,6 +73,8 @@ class LearnerProgressState {
     this.activeRole = AppRole.student,
     this.track = LearnerTrack.beginner,
     this.showTransliteration = true,
+    this.selectedVoiceId = '',
+    this.speechRate = 1.0,
     this.xp = 0,
     this.streakDays = 1,
     this.lastStudyDate = '',
@@ -89,6 +91,8 @@ class LearnerProgressState {
   final AppRole activeRole;
   final LearnerTrack track;
   final bool showTransliteration;
+  final String selectedVoiceId;
+  final double speechRate;
   final int xp;
   final int streakDays;
   final String lastStudyDate;
@@ -138,6 +142,8 @@ class LearnerProgressState {
     AppRole? activeRole,
     LearnerTrack? track,
     bool? showTransliteration,
+    String? selectedVoiceId,
+    double? speechRate,
     int? xp,
     int? streakDays,
     String? lastStudyDate,
@@ -154,6 +160,8 @@ class LearnerProgressState {
         activeRole: activeRole ?? this.activeRole,
         track: track ?? this.track,
         showTransliteration: showTransliteration ?? this.showTransliteration,
+        selectedVoiceId: selectedVoiceId ?? this.selectedVoiceId,
+        speechRate: speechRate ?? this.speechRate,
         xp: xp ?? this.xp,
         streakDays: streakDays ?? this.streakDays,
         lastStudyDate: lastStudyDate ?? this.lastStudyDate,
@@ -172,6 +180,8 @@ class LearnerProgressState {
         'activeRole': activeRole.name,
         'track': track.name,
         'showTransliteration': showTransliteration,
+        'selectedVoiceId': selectedVoiceId,
+        'speechRate': speechRate,
         'xp': xp,
         'streakDays': streakDays,
         'lastStudyDate': lastStudyDate,
@@ -196,6 +206,8 @@ class LearnerProgressState {
           orElse: () => LearnerTrack.beginner,
         ),
         showTransliteration: (j['showTransliteration'] as bool?) ?? true,
+        selectedVoiceId: (j['selectedVoiceId'] as String?) ?? '',
+        speechRate: ((j['speechRate'] as num?) ?? 1.0).toDouble(),
         xp: (j['xp'] as int?) ?? 0,
         streakDays: (j['streakDays'] as int?) ?? 1,
         lastStudyDate: (j['lastStudyDate'] as String?) ?? '',
@@ -311,6 +323,16 @@ class ProgressNotifier extends StateNotifier<LearnerProgressState> {
 
   void toggleTransliteration() {
     state = state.copyWith(showTransliteration: !state.showTransliteration);
+    _persist();
+  }
+
+  void setSelectedVoice(String voiceId) {
+    state = state.copyWith(selectedVoiceId: voiceId);
+    _persist();
+  }
+
+  void setSpeechRate(double rate) {
+    state = state.copyWith(speechRate: rate.clamp(0.70, 1.25).toDouble());
     _persist();
   }
 
@@ -479,12 +501,20 @@ class ProgressNotifier extends StateNotifier<LearnerProgressState> {
 
 final speechServiceProvider = Provider<TeluguSpeechService>((ref) {
   final service = TeluguSpeechService();
+  ref.listen<LearnerProgressState>(progressProvider, (_, next) {
+    service.setVoice(next.selectedVoiceId);
+    service.setSpeechRate(next.speechRate);
+  });
   ref.onDispose(service.stop);
   return service;
 });
 
 final curriculumProvider = FutureProvider<CurriculumBundle>((ref) async {
-  await ref.read(speechServiceProvider).preloadManifest();
+  final speech = ref.read(speechServiceProvider);
+  await speech.preloadManifest();
+  final prefs = ref.read(progressProvider);
+  speech.setVoice(prefs.selectedVoiceId);
+  speech.setSpeechRate(prefs.speechRate);
   return CurriculumRepository().loadAll();
 });
 

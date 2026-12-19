@@ -7,6 +7,7 @@ import '../../core/data/curriculum_models.dart';
 import '../../core/data/curriculum_repository.dart';
 import '../../core/services/speech_service.dart';
 import '../../core/theme/app_theme.dart';
+import '../voice/voice_selector_sheet.dart';
 
 /// Interactive **పద్య రత్నాలు (Padya Ratnalu — Yogi Vemana Satakam)** Reciter &
 /// Sing-Along screen extracted from `1_Telugu_Textbook.pdf` pages 94–95.
@@ -363,6 +364,16 @@ class _PadyaRatnaluScreenState extends ConsumerState<PadyaRatnaluScreen> {
                       label: const Text('Slow Pace'),
                       selected: _slowPace,
                       onSelected: (v) => setState(() => _slowPace = v),
+                    ),
+                    ActionChip(
+                      key: const Key('padya_voice_btn'),
+                      avatar: const Icon(Icons.record_voice_over, size: 16),
+                      label: Text(_speech.activeVoice.name.split('·').first.trim()),
+                      onPressed: () async {
+                        _stopPlayback();
+                        await showTeluguVoiceSelector(context);
+                        if (mounted) setState(() {});
+                      },
                     ),
                   ],
                 ),

@@ -15,20 +15,26 @@ class PlatformSpeechBackend {
     _tts.setPitch(1.0).catchError((_) {});
   }
 
+  List<String> listDeviceTeluguVoices() => const [];
+
   void speak({
     required String text,
     String? assetPath,
     String? fallbackTranslit,
     bool slow = false,
+    double rate = 1.0,
+    bool forceSystemTts = false,
   }) {
     init();
-    _speakAsync(text, slow: slow);
+    final effectiveRate =
+        ((slow ? rate * 0.78 : rate) * 0.50).clamp(0.28, 0.70).toDouble();
+    _speakAsync(text, ttsRate: effectiveRate);
   }
 
-  Future<void> _speakAsync(String text, {required bool slow}) async {
+  Future<void> _speakAsync(String text, {required double ttsRate}) async {
     try {
       await _tts.stop();
-      await _tts.setSpeechRate(slow ? 0.38 : 0.50);
+      await _tts.setSpeechRate(ttsRate);
       await _tts.speak(text);
     } catch (e) {
       debugPrint('Native TTS fallback for "$text": $e');
