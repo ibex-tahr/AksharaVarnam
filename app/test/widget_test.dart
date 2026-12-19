@@ -228,6 +228,161 @@ void main() {
   });
 
   testWidgets(
+      'CrosswordGameScreen advances to adjacent cell in active direction and supports switching direction',
+      (WidgetTester tester) async {
+    SharedPreferences.setMockInitialValues({});
+    tester.view.physicalSize = const Size(1024, 1500);
+    tester.view.devicePixelRatio = 1.0;
+    addTearDown(() {
+      tester.view.resetPhysicalSize();
+      tester.view.resetDevicePixelRatio();
+    });
+
+    final bundle = await tester.runAsync(() => CurriculumRepository().loadAll());
+    expect(bundle, isNotNull);
+
+    final puzzle = bundle!.crosswords.first;
+    final acrossClue =
+        puzzle.clues.firstWhere((c) => c.direction == 'across');
+    final downClue = puzzle.clues.firstWhere((c) => c.direction == 'down');
+
+    // Find an intersection cell shared by an across clue and a down clue
+    (int, int)? intersection;
+    for (final a in puzzle.clues.where((c) => c.direction == 'across')) {
+      for (var i = 0; i < a.aksharas.length; i++) {
+        final ar = a.row;
+        final ac = a.col + i;
+        for (final d in puzzle.clues.where((c) => c.direction == 'down')) {
+          for (var j = 0; j < d.aksharas.length; j++) {
+            if (d.row + j == ar && d.col == ac) {
+              intersection = (ar, ac);
+              break;
+            }
+          }
+          if (intersection != null) break;
+        }
+        if (intersection != null) break;
+      }
+      if (intersection != null) break;
+    }
+
+    await tester.pumpWidget(
+      ProviderScope(
+        child: MaterialApp(
+          home: Scaffold(
+            body: CrosswordGameScreen(puzzles: [puzzle]),
+          ),
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+
+    // Active direction badge & cell arrow are visible right away
+    expect(find.byKey(const Key('cw_direction_indicator')), findsOneWidget);
+    expect(find.byKey(const Key('cw_cell_dir_arrow')), findsOneWidget);
+
+    // Select the first cell of the Across clue and type 2 tiles
+    await tester.tap(
+      find.byKey(Key('cw_cell_${acrossClue.row}_${acrossClue.col}')),
+    );
+    await tester.pumpAndSettle();
+    // Ensure direction is Across
+    if (tester
+        .widget<Text>(find.byKey(const Key('cw_direction_indicator')))
+        .data!
+        .contains('Down')) {
+      await tester.tap(find.byKey(const Key('crossword_direction_toggle')));
+      await tester.pumpAndSettle();
+    }
+    expect(
+      tester.widget<Text>(find.byKey(const Key('cw_direction_indicator'))).data,
+      contains('Across'),
+    );
+
+    final ak0 = acrossClue.aksharas[0];
+    final ak1 = acrossClue.aksharas[1];
+    await tester.tap(find.byKey(Key('cw_tile_$ak0')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(Key('cw_tile_$ak1')));
+    await tester.pumpAndSettle();
+
+    // First tile went into (row, col), second auto-advanced into adjacent (row, col + 1)
+    expect(
+      find.descendant(
+        of: find.byKey(Key('cw_cell_${acrossClue.row}_${acrossClue.col}')),
+        matching: find.text(ak0),
+      ),
+      findsOneWidget,
+    );
+    expect(
+      find.descendant(
+        of: find.byKey(Key('cw_cell_${acrossClue.row}_${acrossClue.col + 1}')),
+        matching: find.text(ak1),
+      ),
+      findsOneWidget,
+    );
+
+    // Toggle direction to Down via Switch button & verify Down adjacent advance
+    await tester.tap(find.byKey(const Key('crossword_direction_toggle')));
+    await tester.pumpAndSettle();
+    expect(
+      tester.widget<Text>(find.byKey(const Key('cw_direction_indicator'))).data,
+      contains('Down'),
+    );
+
+    // Tap start of Down clue and type 2 tiles -> fills (row, col) then (row + 1, col)
+    await tester.tap(
+      find.byKey(Key('cw_cell_${downClue.row}_${downClue.col}')),
+    );
+    await tester.pumpAndSettle();
+    if (!tester
+        .widget<Text>(find.byKey(const Key('cw_direction_indicator')))
+        .data!
+        .contains('Down')) {
+      await tester.tap(find.byKey(const Key('crossword_direction_toggle')));
+      await tester.pumpAndSettle();
+    }
+    final dak0 = downClue.aksharas[0];
+    final dak1 = downClue.aksharas[1];
+    await tester.tap(find.byKey(Key('cw_tile_$dak0')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(Key('cw_tile_$dak1')));
+    await tester.pumpAndSettle();
+
+    expect(
+      find.descendant(
+        of: find.byKey(Key('cw_cell_${downClue.row}_${downClue.col}')),
+        matching: find.text(dak0),
+      ),
+      findsOneWidget,
+    );
+    expect(
+      find.descendant(
+        of: find.byKey(Key('cw_cell_${downClue.row + 1}_${downClue.col}')),
+        matching: find.text(dak1),
+      ),
+      findsOneWidget,
+    );
+
+    // Re-tapping an intersection cell flips direction
+    if (intersection != null) {
+      final cellFinder =
+          find.byKey(Key('cw_cell_${intersection.$1}_${intersection.$2}'));
+      await tester.tap(cellFinder);
+      await tester.pumpAndSettle();
+      final dirBefore = tester
+          .widget<Text>(find.byKey(const Key('cw_direction_indicator')))
+          .data!;
+      await tester.tap(cellFinder);
+      await tester.pumpAndSettle();
+      final dirAfter = tester
+          .widget<Text>(find.byKey(const Key('cw_direction_indicator')))
+          .data!;
+      expect(dirAfter, isNot(equals(dirBefore)));
+    }
+  });
+
+  testWidgets(
       'PictureWordGameScreen loads all 162 Class 1 Textbook pictures, filters by section, and reveals hint only when tapped',
       (WidgetTester tester) async {
     SharedPreferences.setMockInitialValues({});
